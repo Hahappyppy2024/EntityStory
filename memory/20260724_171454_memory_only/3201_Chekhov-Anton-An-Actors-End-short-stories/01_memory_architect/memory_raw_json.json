@@ -1,0 +1,323 @@
+{
+  "scene_structure": [
+    {
+      "scene_id": "S1",
+      "title": "Shtchiptsov in Despair",
+      "description": "Shtchiptsov, a tall and thick-set old man, sits on a simple hotel bed propping his head on his fists in deep thought. His face is strikingly pale with dark smudges of stage paint under his eyes, and he has removed his theatrical beard. The dimly lit room emphasizes his physical exhaustion and profound despair as he stares blankly at the floor.",
+      "location": "Hotel room",
+      "time": "Afternoon",
+      "main_event": "Shtchiptsov sits in silent thought after his quarrel.",
+      "visual_focus": "Shtchiptsov's pale face with stage paint smudges and his exhausted posture."
+    },
+    {
+      "scene_id": "S2",
+      "title": "Sigaev's Medicine",
+      "description": "Sigaev, a fussy comic actor, stands beside the bed holding a small glass bottle of castor oil to Shtchiptsov's mouth. Shtchiptsov remains seated on the bed, looking strikingly pale with drops of sweat on his forehead and dark paint smudges under his lustreless eyes. The room is filled with a tense atmosphere as Sigaev leans in with a concerned, fluttering expression to force the medicine.",
+      "location": "Hotel room",
+      "time": "Afternoon",
+      "main_event": "Sigaev forces castor oil on the sick Shtchiptsov.",
+      "visual_focus": "Sigaev holding the castor-oil bottle to Shtchiptsov's mouth."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Brama-Glinsky at the Window",
+      "description": "Brama-Glinsky, an unkempt actor wearing prunella boots and a single glove, stands by the window smoking a cigar and gazing out at a dreary waste with a grey fence and dark factory. Shtchiptsov sits motionless on the bed in the shadowy background, his huge figure looking crushed and flattened in the evening dusk. The visual focus is on Brama-Glinsky's stylish yet disheveled silhouette against the bleak, lifeless window view.",
+      "location": "Hotel room",
+      "time": "Evening",
+      "main_event": "Brama-Glinsky looks out the window while Shtchiptsov sits silently.",
+      "visual_focus": "Brama-Glinsky's silhouette against the dreary window view."
+    },
+    {
+      "scene_id": "S4",
+      "title": "Tucking In",
+      "description": "Brama-Glinsky leans over the bed, carefully tucking Shtchiptsov under a heavy quilt and a thick overcoat to induce perspiration. Shtchiptsov sits on the edge of the bed like an automaton, his face blank and exhausted after mechanically drinking from a brandy bottle and a castor-oil bottle placed on the nearby table. The warm, dim lighting of the hotel room highlights the contrast between Brama-Glinsky's active care and Shtchiptsov's lifeless compliance.",
+      "location": "Hotel room",
+      "time": "Night",
+      "main_event": "Brama-Glinsky puts Shtchiptsov to bed after giving him brandy and oil.",
+      "visual_focus": "Brama-Glinsky tucking the quilt and overcoat around Shtchiptsov."
+    },
+    {
+      "scene_id": "S5",
+      "title": "Sleepless Night",
+      "description": "Shtchiptsov lies completely motionless in his bed, covered by the heavy quilt and overcoat, staring with open eyes at the dark ceiling. The pale light of the moon shines through the window, illuminating his pale, sweating face and casting long shadows across the sparse hotel room. The image captures his sleepless agony and silent longing in the quiet, shadowy atmosphere of the night.",
+      "location": "Hotel room",
+      "time": "Night",
+      "main_event": "Shtchiptsov lies awake staring at the moon.",
+      "visual_focus": "Shtchiptsov's pale face illuminated by moonlight in the dark room."
+    },
+    {
+      "scene_id": "S6",
+      "title": "Zhukov's Hysterical Visit",
+      "description": "Zhukov, the hysterical theatre manager, leans over Shtchiptsov's bed, kissing him and talking animatedly with a cackling, overly affectionate expression. Shtchiptsov lies silently under the quilt, looking weak, unresponsive, and strikingly pale in the bright morning light. The visual focus is on Zhukov's dramatic, exaggerated gestures contrasting with Shtchiptsov's still, crushed physical state.",
+      "location": "Hotel room",
+      "time": "Morning",
+      "main_event": "Zhukov visits and dramatically declares his affection.",
+      "visual_focus": "Zhukov's animated expression and gestures over the bed."
+    },
+    {
+      "scene_id": "S7",
+      "title": "Rigoletto's Treatment",
+      "description": "Rigoletto, the company hairdresser, leans over Shtchiptsov's bare, broad chest, deliberately applying glass suction cups from his open parcel of flasks. Shtchiptsov lies passively on the bed, his chest marked with crimson blood from the cups, while Rigoletto works with a tender, sympathetic expression. The medical paraphernalia and the stark contrast of the red blood against pale skin form the grim visual focus of the scene.",
+      "location": "Hotel room",
+      "time": "Day",
+      "main_event": "Rigoletto applies suction cups to Shtchiptsov's chest.",
+      "visual_focus": "The glass suction cups and crimson blood on Shtchiptsov's bare chest."
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Final Moments",
+      "description": "Sigaev sits beside the bed, gesturing soothingly and talking in a distracted, comforting manner to his dying friend. Shtchiptsov lies in a terrible condition, breathing in gasps and convulsively crushing the crumpled quilt in his hands while his eyes stray over the ceiling. The somber lighting and Shtchiptsov's desperate, weak grip on the bedding emphasize the tragic finality of the moment.",
+      "location": "Hotel room",
+      "time": "Morning",
+      "main_event": "Sigaev tries to comfort Shtchiptsov as he dies.",
+      "visual_focus": "Shtchiptsov's hands convulsively crushing the crumpled quilt."
+    }
+  ],
+  "main_character_cards": [
+    {
+      "name": "Shtchiptsov",
+      "description": "A tall, thick-set old man and actor, characterized by his exceptional physical strength, striking pallor, and smudges of stage paint on his face."
+    },
+    {
+      "name": "Sigaev",
+      "description": "A fussy and caring comic actor who smells of vodka, often seen gesturing animatedly and trying to comfort his sick friend."
+    },
+    {
+      "name": "Brama-Glinsky",
+      "description": "An unkempt but stylishly dressed jeune premier actor wearing prunella boots, a single glove, and smoking a cigar."
+    },
+    {
+      "name": "Zhukov",
+      "description": "The hysterical and overly affectionate theatre manager who cackles, talks animatedly, and is prone to dramatic swoons."
+    },
+    {
+      "name": "Rigoletto",
+      "description": "The company hairdresser and amateur medic who carries a parcel of glass suction cups and flasks to treat the sick with deliberate care."
+    }
+  ],
+  "supporting_character_cards": [],
+  "object_cards": [
+    {
+      "name": "Stage paint smudges",
+      "description": "Dark theatrical makeup smeared under the eyes and on the face of Shtchiptsov, indicating he forgot to wash it off after his performance."
+    },
+    {
+      "name": "Castor-oil bottle",
+      "description": "A small glass medicine bottle containing foul-tasting oil, repeatedly used by various actors to treat Shtchiptsov's illness."
+    },
+    {
+      "name": "Brandy bottle",
+      "description": "A glass bottle of liquor brought by Brama-Glinsky to induce sweating in the sick actor."
+    },
+    {
+      "name": "Quilt and overcoat",
+      "description": "Heavy bedding and a thick coat used to cover Shtchiptsov in bed to keep him warm and induce perspiration."
+    },
+    {
+      "name": "Suction cups and flasks",
+      "description": "A medical kit containing twenty glass cups and small flasks used by Rigoletto for bloodletting and alternative treatments."
+    },
+    {
+      "name": "Cigar",
+      "description": "A smoked cigar held by Brama-Glinsky, adding to his atmospheric and slightly unkempt persona."
+    }
+  ],
+  "entity_relations": [
+    {
+      "source": "Shtchiptsov",
+      "target": "Stage paint smudges",
+      "relation": "wears",
+      "description": "Shtchiptsov has dark stage paint smudges on his face throughout the story."
+    },
+    {
+      "source": "Sigaev",
+      "target": "Shtchiptsov",
+      "relation": "comforts",
+      "description": "Sigaev repeatedly visits Shtchiptsov to offer medicine and verbal comfort."
+    },
+    {
+      "source": "Brama-Glinsky",
+      "target": "Shtchiptsov",
+      "relation": "comforts",
+      "description": "Brama-Glinsky visits Shtchiptsov, brings him drinks, and tucks him into bed."
+    },
+    {
+      "source": "Rigoletto",
+      "target": "Suction cups and flasks",
+      "relation": "owns",
+      "description": "Rigoletto carries and uses the medical kit of suction cups and flasks."
+    },
+    {
+      "source": "Brama-Glinsky",
+      "target": "Cigar",
+      "relation": "holds",
+      "description": "Brama-Glinsky smokes and holds a cigar during his visit."
+    },
+    {
+      "source": "Shtchiptsov",
+      "target": "Quilt and overcoat",
+      "relation": "covered by",
+      "description": "Shtchiptsov is tucked into bed and covered by the quilt and overcoat."
+    }
+  ],
+  "scene_entity_matrix": {
+    "S1": {
+      "main_characters": [
+        "Shtchiptsov"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Stage paint smudges"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "sits on the bed propping his head on his fists in deep thought"
+      },
+      "spatial_layout": "Shtchiptsov is centered on the bed in the middle of the dimly lit hotel room.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Stage paint smudges"
+      ]
+    },
+    "S2": {
+      "main_characters": [
+        "Shtchiptsov",
+        "Sigaev"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Castor-oil bottle",
+        "Stage paint smudges"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "sits on the bed looking pale and sweating",
+        "Sigaev": "stands beside the bed holding a bottle of castor oil to Shtchiptsov's mouth"
+      },
+      "spatial_layout": "Sigaev stands to the side of the bed, leaning towards Shtchiptsov who is seated on the mattress.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Sigaev",
+        "Stage paint smudges",
+        "Castor-oil bottle"
+      ]
+    },
+    "S3": {
+      "main_characters": [
+        "Shtchiptsov",
+        "Brama-Glinsky"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Cigar"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "sits motionless on the bed in the background",
+        "Brama-Glinsky": "stands by the window smoking a cigar and gazing outside"
+      },
+      "spatial_layout": "Brama-Glinsky stands at the window in the foreground, while Shtchiptsov sits on the bed in the shadowy background.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Brama-Glinsky",
+        "Cigar"
+      ]
+    },
+    "S4": {
+      "main_characters": [
+        "Shtchiptsov",
+        "Brama-Glinsky"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Brandy bottle",
+        "Castor-oil bottle",
+        "Quilt and overcoat"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "sits on the edge of the bed looking blank and exhausted",
+        "Brama-Glinsky": "leans over the bed tucking Shtchiptsov under the covers"
+      },
+      "spatial_layout": "Brama-Glinsky stands beside the bed leaning over Shtchiptsov, with the table holding the bottles nearby.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Brama-Glinsky",
+        "Quilt and overcoat"
+      ]
+    },
+    "S5": {
+      "main_characters": [
+        "Shtchiptsov"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Quilt and overcoat"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "lies motionless in bed staring at the ceiling and moon"
+      },
+      "spatial_layout": "Shtchiptsov is centered in the bed, with the window and moonlight visible to the side.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Quilt and overcoat"
+      ]
+    },
+    "S6": {
+      "main_characters": [
+        "Shtchiptsov",
+        "Zhukov"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Quilt and overcoat"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "lies silently under the quilt looking weak",
+        "Zhukov": "leans over the bed kissing Shtchiptsov and talking animatedly"
+      },
+      "spatial_layout": "Zhukov leans over the bed from the side, hovering above Shtchiptsov who lies flat on the mattress.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Zhukov",
+        "Quilt and overcoat"
+      ]
+    },
+    "S7": {
+      "main_characters": [
+        "Shtchiptsov",
+        "Rigoletto"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Suction cups and flasks"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "lies passively on the bed with his bare chest exposed",
+        "Rigoletto": "leans over Shtchiptsov applying glass suction cups to his chest"
+      },
+      "spatial_layout": "Rigoletto stands beside the bed leaning over Shtchiptsov's exposed chest, with his medical parcel open on the bed or nearby.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Rigoletto",
+        "Suction cups and flasks"
+      ]
+    },
+    "S8": {
+      "main_characters": [
+        "Shtchiptsov",
+        "Sigaev"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Quilt and overcoat"
+      ],
+      "entity_actions": {
+        "Shtchiptsov": "lies in bed breathing in gasps and convulsively crushing the quilt",
+        "Sigaev": "sits beside the bed gesturing soothingly and talking"
+      },
+      "spatial_layout": "Sigaev sits on a chair beside the bed, while Shtchiptsov lies flat on the mattress clutching the bedding.",
+      "must_keep_consistent": [
+        "Shtchiptsov",
+        "Sigaev",
+        "Quilt and overcoat"
+      ]
+    }
+  }
+}

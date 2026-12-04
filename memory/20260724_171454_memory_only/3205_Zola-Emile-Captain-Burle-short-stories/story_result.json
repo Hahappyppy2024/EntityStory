@@ -1,0 +1,81 @@
+{
+  "story": "3205_Zola-Emile-Captain-Burle-short-stories",
+  "story_id": "3205_Zola-Emile-Captain-Burle-short-stories",
+  "status": "memory_completed",
+  "scenes": [
+    {
+      "scene_id": "S1",
+      "title": "The Cold Apartment",
+      "description": "Mme Burle sits rigidly in an old yellow velvet armchair near a dying fire of vine stocks in a vast, cold, and dark drawing room with mildewed hangings. Across the room, little Charles is dozing over his large lesson book at a table illuminated by the pale, gloomy light of an oil lamp. The red-tiled floor and threadbare rugs emphasize the poverty and chilling atmosphere of the November night. The visual focus is on the stark contrast between the stern, wakeful grandmother and the exhausted, sleeping child.",
+      "location": "Shabby, large drawing room with mildewed hangings and red tiles",
+      "time": "Night, November rain",
+      "main_event": "Charles falls asleep while studying under his grandmother's strict supervision",
+      "visual_focus": "The contrast between the stern, wakeful grandmother and the exhausted, sleeping child"
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Major's Warning",
+      "description": "Major Laguitte, dripping wet in his military uniform, stands furiously in the dimly lit apartment, gesturing angrily as he delivers terrible news. Mme Burle remains seated in her armchair, her face livid and her posture rigidly stiff as she absorbs the shock of her son's theft. In the background, Charles is fast asleep with his head resting on his open lesson book, oblivious to the adult crisis. The visual focus is on Laguitte's aggressive, wet presence contrasting with Mme Burle's frozen, stony reaction.",
+      "location": "The Burle apartment drawing room",
+      "time": "Night",
+      "main_event": "Major Laguitte informs Mme Burle of her son's embezzlement",
+      "visual_focus": "Laguitte's aggressive, wet presence contrasting with Mme Burle's frozen, stony reaction"
+    },
+    {
+      "scene_id": "S3",
+      "title": "The Cafe de Paris",
+      "description": "Inside the sham-leather divan room of the Cafe de Paris, the tall and plump Melanie Cartier playfully feeds grog from a small spoon to a bloated, dazed Captain Burle. Suddenly, Major Laguitte bursts through the doorway, soaking wet and furious, his face twisted in rage as he interrupts the degrading scene. The marble-topped tables and dim gas lighting create a seedy, intimate atmosphere that is violently shattered by the major's entrance. The visual focus is on the shocking intrusion of the angry, wet major upon the grotesque, infantilized captain and his opulent mistress.",
+      "location": "The divan room of the Cafe de Paris",
+      "time": "Night",
+      "main_event": "Major Laguitte catches Captain Burle being fed by his mistress",
+      "visual_focus": "The shocking intrusion of the angry major upon the infantilized captain and his mistress"
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Rainy Walk",
+      "description": "Major Laguitte and Captain Burle walk side by side through the deep mud and pouring rain of a dark, deserted street in Vauchamp. Laguitte leans heavily on his wooden walking stick, his face grim and resolute, while Burle walks silently with a defeated, soaked posture. The heavy downpour and liquid mud reflect the bleak, miserable consequences of the captain's actions. The visual focus is on the two drenched military figures trudging through the harsh, stormy night.",
+      "location": "Muddy, dark street in Vauchamp",
+      "time": "Night, heavy rain",
+      "main_event": "The two officers walk through the storm after leaving the cafe",
+      "visual_focus": "The two drenched military figures trudging through the harsh, stormy night"
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Family Dinner",
+      "description": "The Burle family sits around a dining table illuminated by a single oil lamp, sharing a modest meal in the large, gloomy room. Rose, the short and ugly ape-like maid, stands behind Captain Burle, offering him a plate of cheese with her long, strong arms. Major Laguitte stares at the maid with a mix of amusement and scrutiny, while Burle looks absent-minded and Mme Burle maintains her stern demeanor. The visual focus is on the grotesque appearance of the maid serving the oblivious captain under the watchful eyes of the major.",
+      "location": "The Burle apartment dining area",
+      "time": "Evening",
+      "main_event": "Major Laguitte dines with the family and observes the new maid",
+      "visual_focus": "The grotesque appearance of the maid serving the oblivious captain"
+    },
+    {
+      "scene_id": "S6",
+      "title": "The Dark Staircase",
+      "description": "Major Laguitte stands in the pitch-black, narrow staircase of the apartment building, illuminated only by a faint ray of light spilling from an ajar attic door. He leans heavily on his walking stick, his face showing a mixture of horror, disgust, and realization as he listens to the secret conversation inside. The deep shadows and claustrophobic space emphasize the dark, shameful secret he has just uncovered. The visual focus is on the major's illuminated, horrified face in the otherwise completely dark stairwell.",
+      "location": "Narrow, dark staircase leading to the attic",
+      "time": "Night",
+      "main_event": "Major Laguitte overhears Captain Burle's illicit affair with the maid",
+      "visual_focus": "The major's illuminated, horrified face in the dark stairwell"
+    },
+    {
+      "scene_id": "S7",
+      "title": "The Duel",
+      "description": "In the bright sunlight of the barrack yard, Major Laguitte stands firmly on his infirm legs and thrusts his gleaming fencing sword into the chest of Captain Burle. Burle is falling backward, his puffy face showing shock and defeat, while Laguitte's expression is implacable, desperate, and filled with tragic duty. The low wall and open yard provide a stark, military backdrop for the fatal execution. The visual focus is on the fatal strike of the sword and the contrasting expressions of the executioner and the dying man.",
+      "location": "Barrack yard behind a low wall",
+      "time": "Morning, bright sun",
+      "main_event": "Major Laguitte kills Captain Burle in a sword duel to save the family's honor",
+      "visual_focus": "The fatal strike of the sword and the contrasting expressions of the two men"
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Mourning",
+      "description": "On a lonely, sunlit street, a pale and physically weakened Major Laguitte meets Mme Burle and little Charles, who are both dressed in deep black mourning clothes. Mme Burle extends her hand to the major with a harsh, rigid, and unforgiving expression, while Charles stands beside her, looking pale, frightened, and fragile. The bright daylight contrasts sharply with the somber mourning attire and the heavy emotional weight of the encounter. The visual focus is on the tense, silent handshake between the grieving, rigid grandmother and the guilt-ridden major.",
+      "location": "Lonely sunlit street in Vauchamp",
+      "time": "Day",
+      "main_event": "Major Laguitte encounters the mourning grandmother and grandson",
+      "visual_focus": "The tense handshake between the rigid grandmother and the guilt-ridden major"
+    }
+  ],
+  "memory_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3205_Zola-Emile-Captain-Burle-short-stories\\01_memory_architect\\entity_memory.json",
+  "scene_structure_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3205_Zola-Emile-Captain-Burle-short-stories\\scene_structure.json"
+}

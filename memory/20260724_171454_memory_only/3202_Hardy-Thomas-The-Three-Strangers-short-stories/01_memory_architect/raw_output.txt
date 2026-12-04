@@ -1,0 +1,379 @@
+{
+  "scene_structure": [
+    {
+      "scene_id": "S1",
+      "title": "The Lonely Cottage in the Storm",
+      "description": "Higher Crowstairs, a solitary, undefended cottage, stands exposed on a high, grassy down during a violent night rainstorm. The level rain smites the wet-stained gable-end and flapping eavesdroppings, while the dark, gloomy sky looms above. The visual focus is on the isolated, weather-beaten dwelling surrounded by the harsh, sweeping elements of the agricultural English landscape.",
+      "location": "High grassy down",
+      "time": "Night",
+      "main_event": "The cottage stands alone in the heavy rain.",
+      "visual_focus": "The isolated, weather-beaten cottage in the storm."
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Christening Party",
+      "description": "Inside the cozy, candle-lit living room of the cottage, Shepherd Fennel and his wife host a lively christening party for their second daughter. Guests in bright gowns sit along the walls, while a young fiddler boy and Elijah New playing a large brass serpent provide music near the blazing thorn fire. Highly-polished sheep crooks hang ornamentally over the fireplace, and the warm, golden candlelight contrasts with the boisterous, cheerful atmosphere of the rustic gathering.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The guests celebrate the christening with music and dancing.",
+      "visual_focus": "The warm, crowded, and cheerful interior of the cottage."
+    },
+    {
+      "scene_id": "S3",
+      "title": "The First Stranger Arrives",
+      "description": "The tall, gaunt first stranger, dressed in wet fustian clothes and hobnailed boots, stands on the straw-woven door-mat just inside the cottage entrance. Shepherd Fennel rises from his seat, snuffing a candle, to warmly welcome the dark-complexioned, shaggy-headed man out of the heavy rain. The visual focus is on the contrast between the drenched, cautious traveler and the bright, inviting warmth of the crowded hearth behind the host.",
+      "location": "Doorway of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The first stranger enters the cottage and is welcomed.",
+      "visual_focus": "The wet stranger standing at the door facing the welcoming host."
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Second Stranger Drinks",
+      "description": "The jovial second stranger, wearing a cinder-gray suit and a drab greatcoat, sits at the table and greedily drinks from the huge, inscribed brown mug of strong mead. In the adjacent chimney-corner, the first stranger stretches his legs and calmly smokes a long clay pipe, watching his new companion. The warm firelight illuminates the second stranger's flabby, grog-blossomed face and the polished metal seals dangling from his fob.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The second stranger drinks mead while the first stranger smokes.",
+      "visual_focus": "The two strangers relaxing by the fire and table."
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Hangman's Song",
+      "description": "The second stranger stands with one thumb in his waistcoat arm-hole, waving his hand as he sings his grim song about his trade as a hangman. The surrounding guests, including the women in bright gowns and the men on the settle, lean back with expressions of shock, horror, and suppressed exclamations. In the chimney-corner, the first stranger calmly puffs his clay pipe and joins in the deep bass chorus, completely unbothered by the room's terror.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The hangman sings his song, horrifying the guests.",
+      "visual_focus": "The singing hangman and the shocked reactions of the party guests."
+    },
+    {
+      "scene_id": "S6",
+      "title": "The Third Stranger Flees",
+      "description": "The short, fair-complexioned third stranger stands frozen in the open doorway, his face a picture of abject terror with white parted lips and trembling knees. He stares in horror at the singing hangman and his own brother, the first stranger, who sits calmly in the chimney-corner. The heavy rain and dark night are visible behind him, emphasizing his panicked, trapped posture before he turns to flee into the storm.",
+      "location": "Doorway of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The third stranger sees his brother and the hangman, and flees in terror.",
+      "visual_focus": "The terrified third stranger framed in the doorway."
+    },
+    {
+      "scene_id": "S7",
+      "title": "The Search Party on the Downs",
+      "description": "A group of local men, led by the constable, navigate the dark, wet, and treacherous grassy slopes of the high down in pursuit of the fugitive. They carry glowing horn lanterns that cast eerie, warm light on the rain-slicked grass and their determined, rugged faces. The visual focus is on the atmospheric, shadowy procession of men holding wooden staves and pitchforks against the vast, gloomy expanse of the nighttime landscape.",
+      "location": "High grassy down",
+      "time": "Night",
+      "main_event": "The search party pursues the fugitive across the dark downs.",
+      "visual_focus": "The men with glowing lanterns navigating the dark, wet slopes."
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Capture at the Ash Tree",
+      "description": "The search party forms a tight circle with their staves raised, surrounding the short third stranger who stands motionless beside a solitary, ancient ash tree. The third stranger appears calm and resigned, his outline sharply defined against the dark, cloudy sky. The glowing lanterns held by the constable and the other men illuminate the rough bark of the tree and the tense, confrontational spatial layout of the capture.",
+      "location": "Beside a solitary ash tree on the down",
+      "time": "Night",
+      "main_event": "The search party captures the third stranger under the tree.",
+      "visual_focus": "The surrounded third stranger standing calmly by the illuminated ash tree."
+    },
+    {
+      "scene_id": "S9",
+      "title": "The Revelation in the Cottage",
+      "description": "Back inside the brightly lit cottage, the third stranger steps forward to explain his identity to the local constable and the gathered jail officers. Shepherd Fennel and his wife watch with keen interest from the side of the room. The visual focus is on the emotional, earnest expression of the third stranger as he gestures, surrounded by the authoritative figures in the warm, candle-lit room.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The third stranger reveals his identity and his brother's secret.",
+      "visual_focus": "The third stranger explaining his story to the authorities."
+    }
+  ],
+  "entity_cards": {
+    "main_characters": [
+      {
+        "name": "Shepherd Fennel",
+        "description": "A cheerful, hospitable rustic man in his middle years, wearing practical 19th-century shepherd's clothing, acting as the welcoming host of the cottage."
+      },
+      {
+        "name": "Mrs. Fennel",
+        "description": "The frugal, practical, and somewhat anxious wife of the shepherd, wearing a bright-colored gown, managing the party's food, drink, and social dynamics."
+      },
+      {
+        "name": "First Stranger",
+        "description": "A tall, gaunt, dark-complexioned man in his forties with a shaggy head, wearing wet fustian clothes and hobnailed boots, secretly the condemned clockmaker."
+      },
+      {
+        "name": "Second Stranger",
+        "description": "An older, jovial, full-faced man with frosted hair and bristly eyebrows, wearing a cinder-gray suit and a drab greatcoat, who is the local hangman."
+      },
+      {
+        "name": "Third Stranger",
+        "description": "A short, small, fair-complexioned man in a decent suit of dark clothes, who is the terrified brother of the condemned man."
+      }
+    ],
+    "supporting_characters": [
+      {
+        "name": "The Constable",
+        "description": "An engaged man of about fifty, acting as the local sworn officer, wearing rustic clothes and carrying a painted wooden staff to enforce the law."
+      },
+      {
+        "name": "Fiddler Boy",
+        "description": "A twelve-year-old local boy with small, short fingers, enthusiastically playing the fiddle to provide music for the dancing party."
+      },
+      {
+        "name": "Elijah New",
+        "description": "The parish-clerk, an older man who thoughtfully brings and plays a large, booming brass serpent instrument to accompany the fiddler."
+      }
+    ],
+    "objects": [
+      {
+        "name": "Higher Crowstairs",
+        "description": "A solitary, undefended, and weather-beaten cottage standing exposed on a high, grassy down, featuring a wet-stained gable-end and flapping eavesdroppings."
+      },
+      {
+        "name": "Large Brown Mug",
+        "description": "A huge, rotund brown ware mug with a worn upper edge and yellow lettering, used for serving the strong mead to the guests."
+      },
+      {
+        "name": "Clay Pipe",
+        "description": "A long, white clay pipe smoked by the first stranger, drawing the candle flame into its bowl when lit."
+      },
+      {
+        "name": "Lanterns",
+        "description": "Glowing horn lanterns carried by the search party, casting warm, eerie light across the dark, wet downs."
+      },
+      {
+        "name": "Constable's Staff",
+        "description": "A wooden staff painted with the king's crown, lion, and unicorn in yellow and gold, carried by the constable as a symbol of lawful authority."
+      },
+      {
+        "name": "Serpent Instrument",
+        "description": "A large, curving brass musical instrument played by Elijah New, providing a booming ground-bass for the party's music."
+      }
+    ]
+  },
+  "entity_relations": [
+    {
+      "source": "Shepherd Fennel",
+      "target": "Mrs. Fennel",
+      "relation": "husband and wife",
+      "description": "They are the co-hosts of the christening party and share the cottage."
+    },
+    {
+      "source": "First Stranger",
+      "target": "Third Stranger",
+      "relation": "brothers",
+      "description": "They share a secret bond and physical resemblance, with the third stranger trying to visit his condemned brother."
+    },
+    {
+      "source": "Second Stranger",
+      "target": "First Stranger",
+      "relation": "executioner and condemned prisoner",
+      "description": "The second stranger is the hangman assigned to execute the first stranger, though they unknowingly share a drink and song."
+    },
+    {
+      "source": "Second Stranger",
+      "target": "Large Brown Mug",
+      "relation": "drinks from",
+      "description": "The second stranger greedily drains the large mug of strong mead."
+    },
+    {
+      "source": "First Stranger",
+      "target": "Clay Pipe",
+      "relation": "smokes",
+      "description": "The first stranger calmly smokes the clay pipe in the chimney-corner throughout the party."
+    },
+    {
+      "source": "The Constable",
+      "target": "Constable's Staff",
+      "relation": "carries",
+      "description": "The constable carries the painted staff as a symbol of his authority and refuses to act without it."
+    },
+    {
+      "source": "Elijah New",
+      "target": "Serpent Instrument",
+      "relation": "plays",
+      "description": "Elijah New plays the large brass instrument to provide music for the dancers."
+    }
+  ],
+  "scene_entity_matrix": {
+    "S1": {
+      "main_characters": [],
+      "supporting_characters": [],
+      "objects": [
+        "Higher Crowstairs"
+      ],
+      "entity_actions": {},
+      "spatial_layout": "The cottage stands alone in the center of the high, grassy down, surrounded by sweeping rain and dark skies.",
+      "must_keep_consistent": [
+        "Higher Crowstairs"
+      ]
+    },
+    "S2": {
+      "main_characters": [
+        "Shepherd Fennel",
+        "Mrs. Fennel"
+      ],
+      "supporting_characters": [
+        "Fiddler Boy",
+        "Elijah New"
+      ],
+      "objects": [
+        "Serpent Instrument"
+      ],
+      "entity_actions": {
+        "Shepherd Fennel": "hosting the party and socializing",
+        "Mrs. Fennel": "managing the guests and observing the dancers",
+        "Fiddler Boy": "playing the fiddle enthusiastically",
+        "Elijah New": "playing the large brass serpent instrument"
+      },
+      "spatial_layout": "The musicians are near the blazing hearth, while Shepherd Fennel and his wife are mingling among the guests seated along the walls and window-bench.",
+      "must_keep_consistent": [
+        "Shepherd Fennel",
+        "Mrs. Fennel",
+        "Fiddler Boy",
+        "Elijah New",
+        "Serpent Instrument"
+      ]
+    },
+    "S3": {
+      "main_characters": [
+        "Shepherd Fennel",
+        "First Stranger"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "Shepherd Fennel": "rising to snuff a candle and welcome the guest",
+        "First Stranger": "standing on the door-mat, dripping wet and looking around the room"
+      },
+      "spatial_layout": "The first stranger stands at the doorway in the foreground, while Shepherd Fennel approaches him from the warmly lit interior.",
+      "must_keep_consistent": [
+        "Shepherd Fennel",
+        "First Stranger"
+      ]
+    },
+    "S4": {
+      "main_characters": [
+        "First Stranger",
+        "Second Stranger"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Large Brown Mug",
+        "Clay Pipe"
+      ],
+      "entity_actions": {
+        "First Stranger": "stretching his legs and calmly smoking his pipe",
+        "Second Stranger": "sitting at the table and greedily drinking from the large mug"
+      },
+      "spatial_layout": "The second stranger sits at the table in the center, while the first stranger is tucked into the chimney-corner to the side, both illuminated by the fire.",
+      "must_keep_consistent": [
+        "First Stranger",
+        "Second Stranger",
+        "Large Brown Mug",
+        "Clay Pipe"
+      ]
+    },
+    "S5": {
+      "main_characters": [
+        "First Stranger",
+        "Second Stranger"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Clay Pipe"
+      ],
+      "entity_actions": {
+        "First Stranger": "puffing his pipe and joining the song's chorus",
+        "Second Stranger": "standing and waving his hand while singing his grim song"
+      },
+      "spatial_layout": "The second stranger stands prominently near the table, while the first stranger remains seated in the chimney-corner, with the shocked guests forming a background circle.",
+      "must_keep_consistent": [
+        "First Stranger",
+        "Second Stranger",
+        "Clay Pipe"
+      ]
+    },
+    "S6": {
+      "main_characters": [
+        "First Stranger",
+        "Second Stranger",
+        "Third Stranger"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "First Stranger": "sitting calmly in the corner",
+        "Second Stranger": "singing and holding his cup",
+        "Third Stranger": "standing frozen in the doorway with a terrified expression"
+      },
+      "spatial_layout": "The third stranger is in the foreground at the open door, looking inward at the second stranger in the center and the first stranger in the background corner.",
+      "must_keep_consistent": [
+        "First Stranger",
+        "Second Stranger",
+        "Third Stranger"
+      ]
+    },
+    "S7": {
+      "main_characters": [],
+      "supporting_characters": [
+        "The Constable"
+      ],
+      "objects": [
+        "Lanterns",
+        "Constable's Staff"
+      ],
+      "entity_actions": {
+        "The Constable": "leading the men and holding his staff and a lantern"
+      },
+      "spatial_layout": "The constable is at the front of the group, with the other men spread out behind him on the dark, wet slopes, holding their glowing lanterns high.",
+      "must_keep_consistent": [
+        "The Constable",
+        "Lanterns",
+        "Constable's Staff"
+      ]
+    },
+    "S8": {
+      "main_characters": [
+        "Third Stranger"
+      ],
+      "supporting_characters": [
+        "The Constable"
+      ],
+      "objects": [
+        "Lanterns",
+        "Constable's Staff"
+      ],
+      "entity_actions": {
+        "Third Stranger": "standing motionless and calmly resigning to capture",
+        "The Constable": "pointing his staff and demanding surrender"
+      },
+      "spatial_layout": "The third stranger stands beside the solitary ash tree in the center, surrounded by the constable and the search party holding lanterns in a tight circle.",
+      "must_keep_consistent": [
+        "Third Stranger",
+        "The Constable",
+        "Lanterns",
+        "Constable's Staff"
+      ]
+    },
+    "S9": {
+      "main_characters": [
+        "Shepherd Fennel",
+        "Mrs. Fennel",
+        "Third Stranger"
+      ],
+      "supporting_characters": [
+        "The Constable"
+      ],
+      "objects": [],
+      "entity_actions": {
+        "Third Stranger": "stepping forward and gesturing earnestly as he speaks",
+        "Shepherd Fennel": "watching attentively from the side",
+        "Mrs. Fennel": "observing with keen interest",
+        "The Constable": "standing authoritatively and listening"
+      },
+      "spatial_layout": "The third stranger is in the center facing the constable, while Shepherd Fennel and his wife watch from the periphery of the candle-lit room.",
+      "must_keep_consistent": [
+        "Shepherd Fennel",
+        "Mrs. Fennel",
+        "Third Stranger",
+        "The Constable"
+      ]
+    }
+  }
+}

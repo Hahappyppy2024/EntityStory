@@ -1,0 +1,19 @@
+Resolved target scene:
+{scene_description}
+
+Previous authoritative prompt:
+{previous_prompt}
+
+Verifier feedback:
+{verification_feedback}
+
+Required corrections:
+{correction_requirements}
+
+Accepted user constraints:
+{user_constraints}
+
+Visual style:
+{style_description}
+
+Rewrite the complete text-to-image prompt for full-scene regeneration. Preserve every already-correct required entity and relation, explicitly correct each reported failure, and do not add unrequested entities. Return only one complete prompt.

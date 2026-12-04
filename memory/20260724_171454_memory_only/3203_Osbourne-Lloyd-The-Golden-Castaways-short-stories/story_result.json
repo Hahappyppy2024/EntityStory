@@ -1,0 +1,81 @@
+{
+  "story": "3203_Osbourne-Lloyd-The-Golden-Castaways-short-stories",
+  "story_id": "3203_Osbourne-Lloyd-The-Golden-Castaways-short-stories",
+  "status": "memory_completed",
+  "scenes": [
+    {
+      "scene_id": "S1",
+      "title": "Yacht Cabin Aftermath",
+      "description": "Hermann Grossensteck sits in the center of a cozy yacht cabin, wearing a thick plush dressing-gown and drinking hot Scotch with an emotional, grateful expression. Hugo Dundonald stands nearby in his dry, modest clothes, looking slightly awkward and humble. Mrs. Grossensteck and Teresa Grossensteck flank the older man, their faces tearful and overjoyed as they look at Hugo. The cabin is warmly lit, emphasizing the intimate, relieved atmosphere of the aftermath of a rescue.",
+      "location": "Yacht cabin",
+      "time": "Night",
+      "main_event": "Hermann recovers from his near-drowning while his family expresses overwhelming gratitude to Hugo.",
+      "visual_focus": "Hermann in his plush gown and the emotional, tearful gratitude of his family toward Hugo."
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Gold Medal on the Veranda",
+      "description": "Hugo Dundonald sits on the wooden veranda of a boarding-house, laughing heartily as he holds up a massive, thick solid gold medal attached to a blue satin ribbon. A crowd of excited boarders surrounds him, leaning in to admire the heavy, shining object in his hands. The bright daylight illuminates Hugo's grey hair and the gleaming gold of the medal. The visual focus is on Hugo's amused expression and the oversized, extravagant gold medal.",
+      "location": "Boarding-house veranda",
+      "time": "Day",
+      "main_event": "Hugo receives and displays the extravagant gold medal from the Grossenstecks.",
+      "visual_focus": "Hugo's amused expression and the massive, gleaming gold medal with its blue ribbon."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Evening by the Log Fire",
+      "description": "Hugo Dundonald, Hermann Grossensteck, Mrs. Grossensteck, and Teresa Grossensteck sit comfortably in a circle around a glowing log fire in a grand, opulent parlor. Hermann talks animatedly with a warm smile, while his jolly wife and pretty, chic daughter listen with fond, intimate expressions. Hugo relaxes in his chair, looking at ease among the wealthy but simple family. The warm firelight casts a cozy, golden glow over the marble-halled room, highlighting their close, friendly bond.",
+      "location": "Grand house parlor",
+      "time": "Evening",
+      "main_event": "Hugo and the Grossensteck family share an intimate, friendly evening by the fire.",
+      "visual_focus": "The warm, golden firelight illuminating the relaxed and affectionate faces of the four characters."
+    },
+    {
+      "scene_id": "S4",
+      "title": "Redecorating the House",
+      "description": "Hugo Dundonald and Teresa Grossensteck stand side-by-side in a newly decorated, elegant living room, examining a modern American painting hanging on the wall. Teresa looks clever and deeply engaged, while Hugo points at the artwork with an appreciative, refined gesture. The room features tasteful, high-quality furnishings and soft, natural daylight streaming through large windows. The visual focus is on their shared intellectual connection and the beautiful, refined art they are admiring.",
+      "location": "Elegant living room",
+      "time": "Day",
+      "main_event": "Hugo and Teresa bond over their shared taste in art while redecorating the house.",
+      "visual_focus": "Hugo and Teresa's shared focus on the modern painting in the beautifully lit, tasteful room."
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Smoking-Room Confrontation",
+      "description": "Hugo Dundonald sits in a plush chair in a dimly lit, luxurious smoking-room, smoking a cigar with a defensive and contemplative expression. Teresa Grossensteck stands near him, looking pale, serious, and deeply distressed under the room's soft lamplight. The atmosphere is tense and intimate, with shadows clinging to the corners of the richly furnished room. The visual focus is on the emotional distance between them, contrasting Hugo's relaxed posture with Teresa's rigid, upset stance.",
+      "location": "Smoking-room",
+      "time": "Evening",
+      "main_event": "Teresa confronts Hugo about borrowing money from her father and demands he leave.",
+      "visual_focus": "The tense emotional contrast between Hugo smoking calmly and Teresa standing pale and distressed."
+    },
+    {
+      "scene_id": "S6",
+      "title": "The Farewell in the Hall",
+      "description": "Hugo Dundonald stands at the bottom of a grand staircase near the front door, slowly putting on his hat and overcoat with a heavy, sorrowful expression. Teresa Grossensteck stands further back in the dimly lit hallway, her girlish figure partially hidden in the shadow of a large potted palm. She watches him leave with a poignant, steadfast gaze, illuminated faintly by the hall's ambient light. The visual focus is on the physical and emotional distance between them as Hugo prepares to walk out into the night.",
+      "location": "Grand hallway",
+      "time": "Night",
+      "main_event": "Hugo departs the Grossensteck house after his final argument with Teresa.",
+      "visual_focus": "The physical distance between Hugo at the door and Teresa watching from the shadows of the palm."
+    },
+    {
+      "scene_id": "S7",
+      "title": "The Snowy Street Meeting",
+      "description": "Teresa Grossensteck stands on a dark, snowy city street at night, shivering violently in a beautiful, bare-armed ballgown and a warm opera cloak. Hugo Dundonald stands close to her, looking surprised and concerned as he gently holds her arm to steady her. Snowflakes fall around them, catching the dim glow of the streetlamps and highlighting Teresa's pale, veiled face. The visual focus is on the stark contrast between her elegant, freezing attire and the harsh, snowy winter environment.",
+      "location": "Snowy city street",
+      "time": "Night",
+      "main_event": "Teresa waits in the freezing snow to intercept Hugo, leading to their reunion.",
+      "visual_focus": "Teresa shivering in her elegant ballgown and cloak amidst the falling snow and dim streetlights."
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Carriage Confession",
+      "description": "Inside the dark, enclosed cabin of a horse-drawn carriage, Hugo Dundonald and Teresa Grossensteck embrace closely and tenderly. Teresa rests her head against Hugo's chest, crying softly, while he holds her protectively in his arms. The interior is dimly lit by the intermittent, warm glow of passing streetlights shining through the carriage window. The visual focus is on their intimate, emotional reunion and the deep affection visible in their close embrace.",
+      "location": "Carriage interior",
+      "time": "Night",
+      "main_event": "Hugo and Teresa confess their love for each other while riding in the carriage.",
+      "visual_focus": "Their tender, emotional embrace illuminated by the soft, passing glow of streetlights."
+    }
+  ],
+  "memory_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3203_Osbourne-Lloyd-The-Golden-Castaways-short-stories\\01_memory_architect\\entity_memory.json",
+  "scene_structure_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3203_Osbourne-Lloyd-The-Golden-Castaways-short-stories\\scene_structure.json"
+}

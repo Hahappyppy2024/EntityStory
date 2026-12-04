@@ -1,0 +1,371 @@
+{
+  "raw_memory": "{\n  \"scene_structure\": [\n    {\n      \"scene_id\": \"S1\",\n      \"title\": \"The Cold Apartment\",\n      \"description\": \"Mme Burle sits rigidly in an old yellow velvet armchair near a dying fire of vine stocks in a vast, cold, and dark drawing room with mildewed hangings. Across the room, little Charles is dozing over his large lesson book at a table illuminated by the pale, gloomy light of an oil lamp. The red-tiled floor and threadbare rugs emphasize the poverty and chilling atmosphere of the November night. The visual focus is on the stark contrast between the stern, wakeful grandmother and the exhausted, sleeping child.\",\n      \"location\": \"Shabby, large drawing room with mildewed hangings and red tiles\",\n      \"time\": \"Night, November rain\",\n      \"main_event\": \"Charles falls asleep while studying under his grandmother's strict supervision\",\n      \"visual_focus\": \"The contrast between the stern, wakeful grandmother and the exhausted, sleeping child\"\n    },\n    {\n      \"scene_id\": \"S2\",\n      \"title\": \"The Major's Warning\",\n      \"description\": \"Major Laguitte, dripping wet in his military uniform, stands furiously in the dimly lit apartment, gesturing angrily as he delivers terrible news. Mme Burle remains seated in her armchair, her face livid and her posture rigidly stiff as she absorbs the shock of her son's theft. In the background, Charles is fast asleep with his head resting on his open lesson book, oblivious to the adult crisis. The visual focus is on Laguitte's aggressive, wet presence contrasting with Mme Burle's frozen, stony reaction.\",\n      \"location\": \"The Burle apartment drawing room\",\n      \"time\": \"Night\",\n      \"main_event\": \"Major Laguitte informs Mme Burle of her son's embezzlement\",\n      \"visual_focus\": \"Laguitte's aggressive, wet presence contrasting with Mme Burle's frozen, stony reaction\"\n    },\n    {\n      \"scene_id\": \"S3\",\n      \"title\": \"The Cafe de Paris\",\n      \"description\": \"Inside the sham-leather divan room of the Cafe de Paris, the tall and plump Melanie Cartier playfully feeds grog from a small spoon to a bloated, dazed Captain Burle. Suddenly, Major Laguitte bursts through the doorway, soaking wet and furious, his face twisted in rage as he interrupts the degrading scene. The marble-topped tables and dim gas lighting create a seedy, intimate atmosphere that is violently shattered by the major's entrance. The visual focus is on the shocking intrusion of the angry, wet major upon the grotesque, infantilized captain and his opulent mistress.\",\n      \"location\": \"The divan room of the Cafe de Paris\",\n      \"time\": \"Night\",\n      \"main_event\": \"Major Laguitte catches Captain Burle being fed by his mistress\",\n      \"visual_focus\": \"The shocking intrusion of the angry major upon the infantilized captain and his mistress\"\n    },\n    {\n      \"scene_id\": \"S4\",\n      \"title\": \"The Rainy Walk\",\n      \"description\": \"Major Laguitte and Captain Burle walk side by side through the deep mud and pouring rain of a dark, deserted street in Vauchamp. Laguitte leans heavily on his wooden walking stick, his face grim and resolute, while Burle walks silently with a defeated, soaked posture. The heavy downpour and liquid mud reflect the bleak, miserable consequences of the captain's actions. The visual focus is on the two drenched military figures trudging through the harsh, stormy night.\",\n      \"location\": \"Muddy, dark street in Vauchamp\",\n      \"time\": \"Night, heavy rain\",\n      \"main_event\": \"The two officers walk through the storm after leaving the cafe\",\n      \"visual_focus\": \"The two drenched military figures trudging through the harsh, stormy night\"\n    },\n    {\n      \"scene_id\": \"S5\",\n      \"title\": \"The Family Dinner\",\n      \"description\": \"The Burle family sits around a dining table illuminated by a single oil lamp, sharing a modest meal in the large, gloomy room. Rose, the short and ugly ape-like maid, stands behind Captain Burle, offering him a plate of cheese with her long, strong arms. Major Laguitte stares at the maid with a mix of amusement and scrutiny, while Burle looks absent-minded and Mme Burle maintains her stern demeanor. The visual focus is on the grotesque appearance of the maid serving the oblivious captain under the watchful eyes of the major.\",\n      \"location\": \"The Burle apartment dining area\",\n      \"time\": \"Evening\",\n      \"main_event\": \"Major Laguitte dines with the family and observes the new maid\",\n      \"visual_focus\": \"The grotesque appearance of the maid serving the oblivious captain\"\n    },\n    {\n      \"scene_id\": \"S6\",\n      \"title\": \"The Dark Staircase\",\n      \"description\": \"Major Laguitte stands in the pitch-black, narrow staircase of the apartment building, illuminated only by a faint ray of light spilling from an ajar attic door. He leans heavily on his walking stick, his face showing a mixture of horror, disgust, and realization as he listens to the secret conversation inside. The deep shadows and claustrophobic space emphasize the dark, shameful secret he has just uncovered. The visual focus is on the major's illuminated, horrified face in the otherwise completely dark stairwell.\",\n      \"location\": \"Narrow, dark staircase leading to the attic\",\n      \"time\": \"Night\",\n      \"main_event\": \"Major Laguitte overhears Captain Burle's illicit affair with the maid\",\n      \"visual_focus\": \"The major's illuminated, horrified face in the dark stairwell\"\n    },\n    {\n      \"scene_id\": \"S7\",\n      \"title\": \"The Duel\",\n      \"description\": \"In the bright sunlight of the barrack yard, Major Laguitte stands firmly on his infirm legs and thrusts his gleaming fencing sword into the chest of Captain Burle. Burle is falling backward, his puffy face showing shock and defeat, while Laguitte's expression is implacable, desperate, and filled with tragic duty. The low wall and open yard provide a stark, military backdrop for the fatal execution. The visual focus is on the fatal strike of the sword and the contrasting expressions of the executioner and the dying man.\",\n      \"location\": \"Barrack yard behind a low wall\",\n      \"time\": \"Morning, bright sun\",\n      \"main_event\": \"Major Laguitte kills Captain Burle in a sword duel to save the family's honor\",\n      \"visual_focus\": \"The fatal strike of the sword and the contrasting expressions of the two men\"\n    },\n    {\n      \"scene_id\": \"S8\",\n      \"title\": \"The Mourning\",\n      \"description\": \"On a lonely, sunlit street, a pale and physically weakened Major Laguitte meets Mme Burle and little Charles, who are both dressed in deep black mourning clothes. Mme Burle extends her hand to the major with a harsh, rigid, and unforgiving expression, while Charles stands beside her, looking pale, frightened, and fragile. The bright daylight contrasts sharply with the somber mourning attire and the heavy emotional weight of the encounter. The visual focus is on the tense, silent handshake between the grieving, rigid grandmother and the guilt-ridden major.\",\n      \"location\": \"Lonely sunlit street in Vauchamp\",\n      \"time\": \"Day\",\n      \"main_event\": \"Major Laguitte encounters the mourning grandmother and grandson\",\n      \"visual_focus\": \"The tense handshake between the rigid grandmother and the guilt-ridden major\"\n    }\n  ],\n  \"entity_cards\": {\n    \"main_characters\": [\n      {\n        \"name\": \"Mme Burle\",\n        \"description\": \"Mme Burle is a tall, rigid, and stern elderly woman with a long face and thin lips, wearing dark, austere clothing that reflects her strict military discipline and unyielding nature.\"\n      },\n      {\n        \"name\": \"Captain Burle\",\n        \"description\": \"Captain Burle is a short, dumpy, and bloated military officer with a puffy face and tiny sunken eyes, wearing a French army uniform that looks sloppy on his degraded, lazy frame.\"\n      },\n      {\n        \"name\": \"Major Laguitte\",\n        \"description\": \"Major Laguitte is a brave, aging, and slightly lame military officer with a fierce, honest expression, wearing a French army uniform and carrying a heavy walking stick to support his wounded leg.\"\n      },\n      {\n        \"name\": \"Charles\",\n        \"description\": \"Charles is a delicate, pale, and thin twelve-year-old boy with large clear eyes and long fair hair, wearing modest clothing and exhibiting a frightened, submissive posture.\"\n      },\n      {\n        \"name\": \"Melanie Cartier\",\n        \"description\": \"Melanie Cartier is a tall, plump, and statuesque widow with large coarse features and dark hair falling low over her forehead, wearing engaging cafe attire that highlights her opulent and manipulative presence.\"\n      }\n    ],\n    \"supporting_characters\": [\n      {\n        \"name\": \"Rose\",\n        \"description\": \"Rose is a seventeen-year-old maid who is very short, dark, and slightly deformed with an ape-like face, flat nose, huge mouth, and narrow greenish eyes, possessing a broad back and long arms that indicate great physical strength.\"\n      }\n    ],\n    \"objects\": [\n      {\n        \"name\": \"Lesson Book\",\n        \"description\": \"The lesson book is a large, heavy, open dictionary with worn pages, serving as the focal point of Charles's tedious and exhausting nightly studies.\"\n      },\n      {\n        \"name\": \"Walking Stick\",\n        \"description\": \"The walking stick is a sturdy, heavy wooden cane used by Major Laguitte to support his lame leg and express his aggressive, emphatic gestures.\"\n      },\n      {\n        \"name\": \"Fencing Sword\",\n        \"description\": \"The fencing sword is a slender, gleaming steel blade with a protective hilt, used as the fatal instrument in the regimental duel between the two officers.\"\n      },\n      {\n        \"name\": \"Grog Glass and Spoon\",\n        \"description\": \"The grog glass and spoon are small, delicate cafe items used by Melanie to patronizingly feed alcohol to the degraded Captain Burle.\"\n      },\n      {\n        \"name\": \"Oil Lamp\",\n        \"description\": \"The oil lamp is a simple, pale-glowing household light that casts long, gloomy shadows across the vast, poverty-stricken rooms of the Burle apartment.\"\n      }\n    ]\n  },\n  \"entity_relations\": [\n    {\n      \"source\": \"Mme Burle\",\n      \"target\": \"Charles\",\n      \"relation\": \"Grandmother and strict guardian\",\n      \"description\": \"Mme Burle constantly watches over Charles and forces him to study late into the night to mold him into a soldier.\"\n    },\n    {\n      \"source\": \"Mme Burle\",\n      \"target\": \"Captain Burle\",\n      \"relation\": \"Mother and disappointed parent\",\n      \"description\": \"Mme Burle maintains a rigid, silent judgment over her son's shameful behavior and financial ruin.\"\n    },\n    {\n      \"source\": \"Major Laguitte\",\n      \"target\": \"Captain Burle\",\n      \"relation\": \"Old military comrade and executioner\",\n      \"description\": \"Major Laguitte is driven by a strict code of honor to kill his old friend to save the family's reputation and the army's honor.\"\n    },\n    {\n      \"source\": \"Melanie Cartier\",\n      \"target\": \"Captain Burle\",\n      \"relation\": \"Mistress and exploiter\",\n      \"description\": \"Melanie uses her physical charms to drain the captain's finances and reduce him to a submissive, infantilized state.\"\n    },\n    {\n      \"source\": \"Captain Burle\",\n      \"target\": \"Rose\",\n      \"relation\": \"Master and secret illicit lover\",\n      \"description\": \"Captain Burle engages in a degrading, secret affair with his ugly servant behind his family's back.\"\n    },\n    {\n      \"source\": \"Major Laguitte\",\n      \"target\": \"Walking Stick\",\n      \"relation\": \"Owner and user\",\n      \"description\": \"Major Laguitte relies on the heavy wooden cane for mobility due to his lame leg and wields it in moments of anger.\"\n    },\n    {\n      \"source\": \"Charles\",\n      \"target\": \"Lesson Book\",\n      \"relation\": \"Reluctant student\",\n      \"description\": \"Charles is forced to pore over the heavy dictionary under his grandmother's oppressive and exhausting supervision.\"\n    }\n  ],\n  \"scene_entity_matrix\": {\n    \"S1\": {\n      \"main_characters\": [\n        \"Mme Burle\",\n        \"Charles\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Oil Lamp\",\n        \"Lesson Book\"\n      ],\n      \"entity_actions\": {\n        \"Mme Burle\": \"Sitting rigidly in an armchair by the fire, watching the child.\",\n        \"Charles\": \"Dozing over his book at the table.\",\n        \"Oil Lamp\": \"Casting pale light on the table.\",\n        \"Lesson Book\": \"Lying open on the table under Charles's head.\"\n      },\n      \"spatial_layout\": \"Mme Burle is near the fireplace on one side of the vast room, while Charles is at a table on the far side, lit by the lamp.\",\n      \"must_keep_consistent\": [\n        \"Mme Burle\",\n        \"Charles\",\n        \"Oil Lamp\",\n        \"Lesson Book\"\n      ]\n    },\n    \"S2\": {\n      \"main_characters\": [\n        \"Mme Burle\",\n        \"Major Laguitte\",\n        \"Charles\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Oil Lamp\",\n        \"Lesson Book\"\n      ],\n      \"entity_actions\": {\n        \"Mme Burle\": \"Sitting rigidly with a livid, stiff face.\",\n        \"Major Laguitte\": \"Standing and gesturing angrily, dripping wet.\",\n        \"Charles\": \"Sleeping with his head on the book.\",\n        \"Oil Lamp\": \"Illuminating the table.\",\n        \"Lesson Book\": \"Resting under Charles's head.\"\n      },\n      \"spatial_layout\": \"Major Laguitte stands in the center of the room facing Mme Burle, who remains in her armchair, while Charles sleeps in the background.\",\n      \"must_keep_consistent\": [\n        \"Mme Burle\",\n        \"Major Laguitte\",\n        \"Charles\"\n      ]\n    },\n    \"S3\": {\n      \"main_characters\": [\n        \"Melanie Cartier\",\n        \"Captain Burle\",\n        \"Major Laguitte\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Grog Glass and Spoon\"\n      ],\n      \"entity_actions\": {\n        \"Melanie Cartier\": \"Playfully feeding grog to the captain.\",\n        \"Captain Burle\": \"Sitting dazed and sucking the spoon.\",\n        \"Major Laguitte\": \"Bursting through the door, yelling furiously.\",\n        \"Grog Glass and Spoon\": \"Held by Melanie to feed the captain.\"\n      },\n      \"spatial_layout\": \"Melanie and Burle are seated at a marble table in the inner room, while Laguitte stands aggressively in the doorway.\",\n      \"must_keep_consistent\": [\n        \"Melanie Cartier\",\n        \"Captain Burle\",\n        \"Major Laguitte\",\n        \"Grog Glass and Spoon\"\n      ]\n    },\n    \"S4\": {\n      \"main_characters\": [\n        \"Major Laguitte\",\n        \"Captain Burle\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Walking Stick\"\n      ],\n      \"entity_actions\": {\n        \"Major Laguitte\": \"Walking grimly, leaning on his stick.\",\n        \"Captain Burle\": \"Walking silently, looking defeated and soaked.\",\n        \"Walking Stick\": \"Supporting the major's weight in the mud.\"\n      },\n      \"spatial_layout\": \"The two men walk side by side through the muddy street, with Laguitte slightly ahead or matching pace.\",\n      \"must_keep_consistent\": [\n        \"Major Laguitte\",\n        \"Captain Burle\",\n        \"Walking Stick\"\n      ]\n    },\n    \"S5\": {\n      \"main_characters\": [\n        \"Mme Burle\",\n        \"Captain Burle\",\n        \"Major Laguitte\",\n        \"Charles\"\n      ],\n      \"supporting_characters\": [\n        \"Rose\"\n      ],\n      \"objects\": [\n        \"Oil Lamp\"\n      ],\n      \"entity_actions\": {\n        \"Mme Burle\": \"Sitting at the table with a stern demeanor.\",\n        \"Captain Burle\": \"Sitting absent-mindedly, receiving cheese.\",\n        \"Major Laguitte\": \"Staring at the maid with amusement.\",\n        \"Charles\": \"Sitting quietly at the table.\",\n        \"Rose\": \"Standing behind the captain, offering a plate of cheese.\",\n        \"Oil Lamp\": \"Lighting the dining table.\"\n      },\n      \"spatial_layout\": \"The family is seated around the central table, with Rose standing directly behind Captain Burle's chair.\",\n      \"must_keep_consistent\": [\n        \"Mme Burle\",\n        \"Captain Burle\",\n        \"Major Laguitte\",\n        \"Charles\",\n        \"Rose\"\n      ]\n    },\n    \"S6\": {\n      \"main_characters\": [\n        \"Major Laguitte\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Walking Stick\"\n      ],\n      \"entity_actions\": {\n        \"Major Laguitte\": \"Standing in the dark, listening with a horrified expression.\",\n        \"Walking Stick\": \"Held tightly by the major for support.\"\n      },\n      \"spatial_layout\": \"The major is positioned in the narrow, dark stairwell, facing the faintly lit attic door.\",\n      \"must_keep_consistent\": [\n        \"Major Laguitte\",\n        \"Walking Stick\"\n      ]\n    },\n    \"S7\": {\n      \"main_characters\": [\n        \"Major Laguitte\",\n        \"Captain Burle\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Fencing Sword\"\n      ],\n      \"entity_actions\": {\n        \"Major Laguitte\": \"Thrusting the sword forward with an implacable expression.\",\n        \"Captain Burle\": \"Falling backward with a shocked expression.\",\n        \"Fencing Sword\": \"Piercing the captain's chest.\"\n      },\n      \"spatial_layout\": \"The two men face each other in the center of the barrack yard, with Burle falling away from the major's thrust.\",\n      \"must_keep_consistent\": [\n        \"Major Laguitte\",\n        \"Captain Burle\",\n        \"Fencing Sword\"\n      ]\n    },\n    \"S8\": {\n      \"main_characters\": [\n        \"Major Laguitte\",\n        \"Mme Burle\",\n        \"Charles\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [],\n      \"entity_actions\": {\n        \"Major Laguitte\": \"Standing pale and weak, shaking hands.\",\n        \"Mme Burle\": \"Extending her hand with a harsh, rigid expression.\",\n        \"Charles\": \"Standing beside his grandmother, looking frightened.\"\n      },\n      \"spatial_layout\": \"The major stands on one side of the street, facing Mme Burle and Charles who stand together on the opposite side.\",\n      \"must_keep_consistent\": [\n        \"Major Laguitte\",\n        \"Mme Burle\",\n        \"Charles\"\n      ]\n    }\n  }\n}",
+  "scene_structure": [
+    {
+      "scene_id": "S1",
+      "title": "The Cold Apartment",
+      "description": "Mme Burle sits rigidly in an old yellow velvet armchair near a dying fire of vine stocks in a vast, cold, and dark drawing room with mildewed hangings. Across the room, little Charles is dozing over his large lesson book at a table illuminated by the pale, gloomy light of an oil lamp. The red-tiled floor and threadbare rugs emphasize the poverty and chilling atmosphere of the November night. The visual focus is on the stark contrast between the stern, wakeful grandmother and the exhausted, sleeping child.",
+      "location": "Shabby, large drawing room with mildewed hangings and red tiles",
+      "time": "Night, November rain",
+      "main_event": "Charles falls asleep while studying under his grandmother's strict supervision",
+      "visual_focus": "The contrast between the stern, wakeful grandmother and the exhausted, sleeping child"
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Major's Warning",
+      "description": "Major Laguitte, dripping wet in his military uniform, stands furiously in the dimly lit apartment, gesturing angrily as he delivers terrible news. Mme Burle remains seated in her armchair, her face livid and her posture rigidly stiff as she absorbs the shock of her son's theft. In the background, Charles is fast asleep with his head resting on his open lesson book, oblivious to the adult crisis. The visual focus is on Laguitte's aggressive, wet presence contrasting with Mme Burle's frozen, stony reaction.",
+      "location": "The Burle apartment drawing room",
+      "time": "Night",
+      "main_event": "Major Laguitte informs Mme Burle of her son's embezzlement",
+      "visual_focus": "Laguitte's aggressive, wet presence contrasting with Mme Burle's frozen, stony reaction"
+    },
+    {
+      "scene_id": "S3",
+      "title": "The Cafe de Paris",
+      "description": "Inside the sham-leather divan room of the Cafe de Paris, the tall and plump Melanie Cartier playfully feeds grog from a small spoon to a bloated, dazed Captain Burle. Suddenly, Major Laguitte bursts through the doorway, soaking wet and furious, his face twisted in rage as he interrupts the degrading scene. The marble-topped tables and dim gas lighting create a seedy, intimate atmosphere that is violently shattered by the major's entrance. The visual focus is on the shocking intrusion of the angry, wet major upon the grotesque, infantilized captain and his opulent mistress.",
+      "location": "The divan room of the Cafe de Paris",
+      "time": "Night",
+      "main_event": "Major Laguitte catches Captain Burle being fed by his mistress",
+      "visual_focus": "The shocking intrusion of the angry major upon the infantilized captain and his mistress"
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Rainy Walk",
+      "description": "Major Laguitte and Captain Burle walk side by side through the deep mud and pouring rain of a dark, deserted street in Vauchamp. Laguitte leans heavily on his wooden walking stick, his face grim and resolute, while Burle walks silently with a defeated, soaked posture. The heavy downpour and liquid mud reflect the bleak, miserable consequences of the captain's actions. The visual focus is on the two drenched military figures trudging through the harsh, stormy night.",
+      "location": "Muddy, dark street in Vauchamp",
+      "time": "Night, heavy rain",
+      "main_event": "The two officers walk through the storm after leaving the cafe",
+      "visual_focus": "The two drenched military figures trudging through the harsh, stormy night"
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Family Dinner",
+      "description": "The Burle family sits around a dining table illuminated by a single oil lamp, sharing a modest meal in the large, gloomy room. Rose, the short and ugly ape-like maid, stands behind Captain Burle, offering him a plate of cheese with her long, strong arms. Major Laguitte stares at the maid with a mix of amusement and scrutiny, while Burle looks absent-minded and Mme Burle maintains her stern demeanor. The visual focus is on the grotesque appearance of the maid serving the oblivious captain under the watchful eyes of the major.",
+      "location": "The Burle apartment dining area",
+      "time": "Evening",
+      "main_event": "Major Laguitte dines with the family and observes the new maid",
+      "visual_focus": "The grotesque appearance of the maid serving the oblivious captain"
+    },
+    {
+      "scene_id": "S6",
+      "title": "The Dark Staircase",
+      "description": "Major Laguitte stands in the pitch-black, narrow staircase of the apartment building, illuminated only by a faint ray of light spilling from an ajar attic door. He leans heavily on his walking stick, his face showing a mixture of horror, disgust, and realization as he listens to the secret conversation inside. The deep shadows and claustrophobic space emphasize the dark, shameful secret he has just uncovered. The visual focus is on the major's illuminated, horrified face in the otherwise completely dark stairwell.",
+      "location": "Narrow, dark staircase leading to the attic",
+      "time": "Night",
+      "main_event": "Major Laguitte overhears Captain Burle's illicit affair with the maid",
+      "visual_focus": "The major's illuminated, horrified face in the dark stairwell"
+    },
+    {
+      "scene_id": "S7",
+      "title": "The Duel",
+      "description": "In the bright sunlight of the barrack yard, Major Laguitte stands firmly on his infirm legs and thrusts his gleaming fencing sword into the chest of Captain Burle. Burle is falling backward, his puffy face showing shock and defeat, while Laguitte's expression is implacable, desperate, and filled with tragic duty. The low wall and open yard provide a stark, military backdrop for the fatal execution. The visual focus is on the fatal strike of the sword and the contrasting expressions of the executioner and the dying man.",
+      "location": "Barrack yard behind a low wall",
+      "time": "Morning, bright sun",
+      "main_event": "Major Laguitte kills Captain Burle in a sword duel to save the family's honor",
+      "visual_focus": "The fatal strike of the sword and the contrasting expressions of the two men"
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Mourning",
+      "description": "On a lonely, sunlit street, a pale and physically weakened Major Laguitte meets Mme Burle and little Charles, who are both dressed in deep black mourning clothes. Mme Burle extends her hand to the major with a harsh, rigid, and unforgiving expression, while Charles stands beside her, looking pale, frightened, and fragile. The bright daylight contrasts sharply with the somber mourning attire and the heavy emotional weight of the encounter. The visual focus is on the tense, silent handshake between the grieving, rigid grandmother and the guilt-ridden major.",
+      "location": "Lonely sunlit street in Vauchamp",
+      "time": "Day",
+      "main_event": "Major Laguitte encounters the mourning grandmother and grandson",
+      "visual_focus": "The tense handshake between the rigid grandmother and the guilt-ridden major"
+    }
+  ],
+  "main_character_cards": [
+    {
+      "name": "Mme Burle",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Captain Burle",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Major Laguitte",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Charles",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Melanie Cartier",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    }
+  ],
+  "supporting_character_cards": [
+    {
+      "name": "Rose",
+      "role": "",
+      "semantic_description": "",
+      "relationship_to_main": {},
+      "appearance": {},
+      "clothing": {},
+      "identity_cues": [],
+      "scene_presence": {}
+    }
+  ],
+  "object_cards": [
+    {
+      "name": "Lesson Book",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "Walking Stick",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "Fencing Sword",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "Grog Glass and Spoon",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "Oil Lamp",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    }
+  ],
+  "entity_relations": [
+    {
+      "description": "Mme Burle constantly watches over Charles and forces him to study late into the night to mold him into a soldier."
+    },
+    {
+      "description": "Mme Burle maintains a rigid, silent judgment over her son's shameful behavior and financial ruin."
+    },
+    {
+      "description": "Major Laguitte is driven by a strict code of honor to kill his old friend to save the family's reputation and the army's honor."
+    },
+    {
+      "description": "Melanie uses her physical charms to drain the captain's finances and reduce him to a submissive, infantilized state."
+    },
+    {
+      "description": "Captain Burle engages in a degrading, secret affair with his ugly servant behind his family's back."
+    },
+    {
+      "description": "Major Laguitte relies on the heavy wooden cane for mobility due to his lame leg and wields it in moments of anger."
+    },
+    {
+      "description": "Charles is forced to pore over the heavy dictionary under his grandmother's oppressive and exhausting supervision."
+    }
+  ],
+  "scene_entity_matrix": {
+    "S1": {
+      "scene_id": "S1",
+      "main_characters": [
+        "Mme Burle",
+        "Charles"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Oil Lamp",
+        "Lesson Book"
+      ],
+      "entity_actions": {
+        "Mme Burle": "Sitting rigidly in an armchair by the fire, watching the child.",
+        "Charles": "Dozing over his book at the table.",
+        "Oil Lamp": "Casting pale light on the table.",
+        "Lesson Book": "Lying open on the table under Charles's head."
+      },
+      "scene_environment": {}
+    },
+    "S2": {
+      "scene_id": "S2",
+      "main_characters": [
+        "Mme Burle",
+        "Major Laguitte",
+        "Charles"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Oil Lamp",
+        "Lesson Book"
+      ],
+      "entity_actions": {
+        "Mme Burle": "Sitting rigidly with a livid, stiff face.",
+        "Major Laguitte": "Standing and gesturing angrily, dripping wet.",
+        "Charles": "Sleeping with his head on the book.",
+        "Oil Lamp": "Illuminating the table.",
+        "Lesson Book": "Resting under Charles's head."
+      },
+      "scene_environment": {}
+    },
+    "S3": {
+      "scene_id": "S3",
+      "main_characters": [
+        "Melanie Cartier",
+        "Captain Burle",
+        "Major Laguitte"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Grog Glass and Spoon"
+      ],
+      "entity_actions": {
+        "Melanie Cartier": "Playfully feeding grog to the captain.",
+        "Captain Burle": "Sitting dazed and sucking the spoon.",
+        "Major Laguitte": "Bursting through the door, yelling furiously.",
+        "Grog Glass and Spoon": "Held by Melanie to feed the captain."
+      },
+      "scene_environment": {}
+    },
+    "S4": {
+      "scene_id": "S4",
+      "main_characters": [
+        "Major Laguitte",
+        "Captain Burle"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Walking Stick"
+      ],
+      "entity_actions": {
+        "Major Laguitte": "Walking grimly, leaning on his stick.",
+        "Captain Burle": "Walking silently, looking defeated and soaked.",
+        "Walking Stick": "Supporting the major's weight in the mud."
+      },
+      "scene_environment": {}
+    },
+    "S5": {
+      "scene_id": "S5",
+      "main_characters": [
+        "Mme Burle",
+        "Captain Burle",
+        "Major Laguitte",
+        "Charles"
+      ],
+      "supporting_characters": [
+        "Rose"
+      ],
+      "objects": [
+        "Oil Lamp"
+      ],
+      "entity_actions": {
+        "Mme Burle": "Sitting at the table with a stern demeanor.",
+        "Captain Burle": "Sitting absent-mindedly, receiving cheese.",
+        "Major Laguitte": "Staring at the maid with amusement.",
+        "Charles": "Sitting quietly at the table.",
+        "Rose": "Standing behind the captain, offering a plate of cheese.",
+        "Oil Lamp": "Lighting the dining table."
+      },
+      "scene_environment": {}
+    },
+    "S6": {
+      "scene_id": "S6",
+      "main_characters": [
+        "Major Laguitte"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Walking Stick"
+      ],
+      "entity_actions": {
+        "Major Laguitte": "Standing in the dark, listening with a horrified expression.",
+        "Walking Stick": "Held tightly by the major for support."
+      },
+      "scene_environment": {}
+    },
+    "S7": {
+      "scene_id": "S7",
+      "main_characters": [
+        "Major Laguitte",
+        "Captain Burle"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Fencing Sword"
+      ],
+      "entity_actions": {
+        "Major Laguitte": "Thrusting the sword forward with an implacable expression.",
+        "Captain Burle": "Falling backward with a shocked expression.",
+        "Fencing Sword": "Piercing the captain's chest."
+      },
+      "scene_environment": {}
+    },
+    "S8": {
+      "scene_id": "S8",
+      "main_characters": [
+        "Major Laguitte",
+        "Mme Burle",
+        "Charles"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "Major Laguitte": "Standing pale and weak, shaking hands.",
+        "Mme Burle": "Extending her hand with a harsh, rigid expression.",
+        "Charles": "Standing beside his grandmother, looking frightened."
+      },
+      "scene_environment": {}
+    }
+  }
+}

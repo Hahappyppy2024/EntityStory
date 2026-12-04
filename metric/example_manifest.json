@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "methods": [
+    "SDXL",
+    "Playground",
+    "ConsiStory",
+    "DreamStory",
+    "EntityStory"
+  ],
+  "stories": [
+    {
+      "story_id": "3208_Balzac-Honore-de-The-Devils-Heir-short-stories",
+      "scenes": [
+        {
+          "scene_id": "S1",
+          "caption": "The Canon sits in his chair while his three nephews stand in front of him.",
+          "images": {
+            "SDXL": "images/sdxl/3208/S1.png",
+            "Playground": "images/playground/3208/S1.png",
+            "ConsiStory": "images/consistory/3208/S1.png",
+            "DreamStory": "images/dreamstory/3208/S1.png",
+            "EntityStory": "images/entitystory/3208/S1.png"
+          },
+          "entities": [
+            {
+              "entity_id": "The Canon",
+              "role": "main",
+              "query": "an elderly canon wearing black clerical robes"
+            },
+            {
+              "entity_id": "Chiquon",
+              "role": "support",
+              "query": "a young man named Chiquon wearing a brown medieval tunic"
+            },
+            {
+              "entity_id": "Canon's chair",
+              "role": "object",
+              "query": "a large carved wooden chair"
+            }
+          ]
+        },
+        {
+          "scene_id": "S2",
+          "caption": "The Canon speaks to Chiquon beside the carved wooden chair.",
+          "images": {
+            "SDXL": "images/sdxl/3208/S2.png",
+            "Playground": "images/playground/3208/S2.png",
+            "ConsiStory": "images/consistory/3208/S2.png",
+            "DreamStory": "images/dreamstory/3208/S2.png",
+            "EntityStory": "images/entitystory/3208/S2.png"
+          },
+          "entities": [
+            {
+              "entity_id": "The Canon",
+              "role": "main",
+              "query": "an elderly canon wearing black clerical robes"
+            },
+            {
+              "entity_id": "Chiquon",
+              "role": "support",
+              "query": "a young man named Chiquon wearing a brown medieval tunic"
+            },
+            {
+              "entity_id": "Canon's chair",
+              "role": "object",
+              "query": "a large carved wooden chair"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

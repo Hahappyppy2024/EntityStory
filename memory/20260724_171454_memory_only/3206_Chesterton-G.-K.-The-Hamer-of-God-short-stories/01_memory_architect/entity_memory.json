@@ -1,0 +1,262 @@
+{
+  "raw_memory": "{\n  \"scene_structure\": [\n    {\n      \"scene_id\": \"S1\",\n      \"title\": \"Dawn at the Crossway\",\n      \"description\": \"In the silver and leaden light of dawn, the devout curate Wilfred Bohun, dressed in austere black clerical clothes, stands at a cobbled crossway facing his dissolute elder brother, Colonel Norman Bohun. Norman is lounging outside the village inn in evening dress, a pale yellow coat, and an incongruous bright green broad-brimmed hat. The tall spire of the village church looms in the background, while the red fires of the blacksmith's smithy glow nearby. The visual focus is on the stark contrast between the two brothers' attire and demeanors.\",\n      \"location\": \"Cobbled crossway between the church, smithy, and inn\",\n      \"time\": \"Dawn\",\n      \"main_event\": \"The two brothers meet and exchange tense words at the start of the day.\",\n      \"visual_focus\": \"The stark visual contrast between Wilfred's austere black clerical clothes and Norman's eccentric evening dress and green hat.\"\n    },\n    {\n      \"scene_id\": \"S2\",\n      \"title\": \"The Idiot in the Church\",\n      \"description\": \"Inside the cool, shadowy twilight of the tall Gothic church, Wilfred Bohun stands frozen in surprise near the doorway as the village idiot, Mad Joe, hastily rises from a kneeling position. Mad Joe is a strong, slouching lad with a heavy white face, dark straight hair, and an open mouth, looking blankly ahead. Sunlight streams through the doorway, illuminating the dust and the colorful blue stained-glass window depicting an angel with lilies in the background. The focus is on Wilfred's shocked expression and Mad Joe's vacant, moon-calf countenance.\",\n      \"location\": \"Inside the village church\",\n      \"time\": \"Early morning\",\n      \"main_event\": \"Wilfred discovers the village idiot praying inside the empty church.\",\n      \"visual_focus\": \"Wilfred's shocked expression contrasting with Mad Joe's vacant face in the shadowy, stained-glass-lit church interior.\"\n    },\n    {\n      \"scene_id\": \"S3\",\n      \"title\": \"Pennies for the Idiot\",\n      \"description\": \"Outside the church in the bright morning sunshine, Colonel Norman Bohun stands laughing cruelly as he tosses pennies toward the open mouth of Mad Joe. Norman's deep-set eyes gleam with malicious amusement, and his bright green hat stands out against the rustic village background. Mad Joe stands slouching with his mouth wide open, oblivious to the mockery. Wilfred Bohun watches from the shadowed church doorway, his face showing deep distress and disapproval.\",\n      \"location\": \"Outside the church doorway\",\n      \"time\": \"Morning\",\n      \"main_event\": \"Colonel Norman cruelly mocks Mad Joe by throwing pennies at him.\",\n      \"visual_focus\": \"Norman's cruel amusement and Mad Joe's oblivious, open-mouthed stance in the bright sunlight.\"\n    },\n    {\n      \"scene_id\": \"S4\",\n      \"title\": \"The Smithy Yard Tragedy\",\n      \"description\": \"In the sunlit yard of the smithy, the lifeless body of Colonel Norman Bohun lies spread-eagled on the ground in his evening dress, his skull horribly smashed and his bright green hat shattered nearby. A small, light iron hammer stained with blood and yellow hair lies close to the corpse. Wilfred Bohun stands pale and trembling, while the gigantic blacksmith Simeon Barnes, with his dark chin beard and deep sinister eyes, stands motionless holding a large hammer. In the background, the magnificent red-haired Mrs. Barnes sobs on a bench, and the short, stolid Father Brown calmly examines the small murder weapon.\",\n      \"location\": \"The blacksmith's yard\",\n      \"time\": \"Mid-morning\",\n      \"main_event\": \"The aftermath of the murder as the villagers and investigators gather around the corpse.\",\n      \"visual_focus\": \"The shattered green hat and the small bloody hammer next to the corpse, surrounded by the reacting villagers.\"\n    },\n    {\n      \"scene_id\": \"S5\",\n      \"title\": \"The Tower Confession\",\n      \"description\": \"High up on the dizzying stone balcony of the church tower, Wilfred Bohun and Father Brown stand against the vast, sunlit plain dotted with distant villages. Wilfred is in a state of febrile agitation, leaning dangerously over the stone parapet as if to throw himself into the void, while the calm and sturdy Father Brown firmly grabs him by the collar to pull him back. The monstrous, foreshortened Gothic stonework of the church plunges downward beneath them, emphasizing the terrifying height. The visual focus is on the intense psychological confrontation and the dramatic vertical perspective of the drop.\",\n      \"location\": \"The high stone balcony of the church tower\",\n      \"time\": \"Late morning\",\n      \"main_event\": \"Father Brown confronts Wilfred with the truth of the murder and stops him from jumping.\",\n      \"visual_focus\": \"The intense physical and psychological struggle on the high parapet, with the dizzying vertical drop of the Gothic stonework below.\"\n    }\n  ],\n  \"entity_cards\": {\n    \"main_characters\": [\n      {\n        \"name\": \"Wilfred Bohun\",\n        \"description\": \"The devout and nervous village curate is a clean-shaven man with yellow hair, always buttoned up to the chin in austere black clerical clothes.\"\n      },\n      {\n        \"name\": \"Colonel Norman Bohun\",\n        \"description\": \"The dissolute and sneering elder brother is a tall, elderly man with startlingly yellow hair, deep-set blue eyes that look black, long yellow moustaches, and a furrowed face, wearing evening dress under a pale yellow coat.\"\n      },\n      {\n        \"name\": \"Father Brown\",\n        \"description\": \"The calm and observant Catholic priest is a short, stolid man with stubbly brown hair, a round face, and large grey ox-like eyes.\"\n      },\n      {\n        \"name\": \"Simeon Barnes\",\n        \"description\": \"The gigantic and bony village blacksmith is a formidable man with deep, dark, sinister eyes and a dark chin beard, often carrying his heavy tools.\"\n      },\n      {\n        \"name\": \"Mad Joe\",\n        \"description\": \"The village idiot is a dark, strong, slouching young lad with a heavy white face, dark straight hair, and a mouth that is always hanging open.\"\n      },\n      {\n        \"name\": \"Mrs. Barnes\",\n        \"description\": \"The blacksmith's magnificent wife is a striking woman with splendid red-gold hair and an expressive, emotional face.\"\n      }\n    ],\n    \"supporting_characters\": [],\n    \"objects\": [\n      {\n        \"name\": \"Small Hammer\",\n        \"description\": \"A remarkably small and light iron blacksmith's hammer, serving as the unexpected murder weapon, with its edge stained by blood and yellow hair.\"\n      },\n      {\n        \"name\": \"Green Hat\",\n        \"description\": \"An extraordinary, bright green, broad-brimmed oriental hat lined with steel, worn incongruously by Colonel Norman over his evening clothes.\"\n      },\n      {\n        \"name\": \"Large Hammer\",\n        \"description\": \"A heavy, standard-sized blacksmith's hammer carried on the shoulder of Simeon Barnes, contrasting sharply with the small murder weapon.\"\n      }\n    ]\n  },\n  \"entity_relations\": [\n    {\n      \"source\": \"Wilfred Bohun\",\n      \"target\": \"Colonel Norman Bohun\",\n      \"relation\": \"brothers\",\n      \"description\": \"They are brothers who share yellow hair but contrast sharply in moral character, demeanor, and attire.\"\n    },\n    {\n      \"source\": \"Colonel Norman Bohun\",\n      \"target\": \"Green Hat\",\n      \"relation\": \"wears\",\n      \"description\": \"Norman wears the hat as a symbol of his eccentric and dissolute nature, which is later shattered in the murder.\"\n    },\n    {\n      \"source\": \"Simeon Barnes\",\n      \"target\": \"Large Hammer\",\n      \"relation\": \"carries\",\n      \"description\": \"Simeon carries the large hammer on his shoulder, establishing his physical strength and profession.\"\n    },\n    {\n      \"source\": \"Simeon Barnes\",\n      \"target\": \"Mrs. Barnes\",\n      \"relation\": \"husband and wife\",\n      \"description\": \"They are husband and wife, with the blacksmith fiercely protective of his magnificent red-haired wife.\"\n    },\n    {\n      \"source\": \"Father Brown\",\n      \"target\": \"Small Hammer\",\n      \"relation\": \"investigates\",\n      \"description\": \"Father Brown investigates the small hammer, using it to deduce the physical impossibilities of the crime.\"\n    },\n    {\n      \"source\": \"Wilfred Bohun\",\n      \"target\": \"Small Hammer\",\n      \"relation\": \"wields\",\n      \"description\": \"Wilfred secretly wields the small hammer to commit the murder from the high church tower.\"\n    },\n    {\n      \"source\": \"Colonel Norman Bohun\",\n      \"target\": \"Mad Joe\",\n      \"relation\": \"mocks\",\n      \"description\": \"Norman mocks and torments the village idiot, highlighting the colonel's cruel and insolent nature.\"\n    }\n  ],\n  \"scene_entity_matrix\": {\n    \"S1\": {\n      \"main_characters\": [\n        \"Wilfred Bohun\",\n        \"Colonel Norman Bohun\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Green Hat\"\n      ],\n      \"entity_actions\": {\n        \"Wilfred Bohun\": \"stands austerely and frowns\",\n        \"Colonel Norman Bohun\": \"lounges on a bench and sneers\"\n      },\n      \"spatial_layout\": \"Wilfred and Norman face each other at the cobbled crossway, with the inn and smithy in the background.\",\n      \"must_keep_consistent\": [\n        \"Wilfred Bohun\",\n        \"Colonel Norman Bohun\",\n        \"Green Hat\"\n      ]\n    },\n    \"S2\": {\n      \"main_characters\": [\n        \"Wilfred Bohun\",\n        \"Mad Joe\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [],\n      \"entity_actions\": {\n        \"Wilfred Bohun\": \"stands frozen in surprise\",\n        \"Mad Joe\": \"rises hastily from a kneeling position\"\n      },\n      \"spatial_layout\": \"Wilfred is near the doorway; Mad Joe is in the aisle moving toward the light.\",\n      \"must_keep_consistent\": [\n        \"Wilfred Bohun\",\n        \"Mad Joe\"\n      ]\n    },\n    \"S3\": {\n      \"main_characters\": [\n        \"Colonel Norman Bohun\",\n        \"Mad Joe\",\n        \"Wilfred Bohun\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Green Hat\"\n      ],\n      \"entity_actions\": {\n        \"Colonel Norman Bohun\": \"laughs and throws pennies\",\n        \"Mad Joe\": \"stands slouching with mouth open\",\n        \"Wilfred Bohun\": \"watches from the shadows\"\n      },\n      \"spatial_layout\": \"Norman and Mad Joe are in the sunny street; Wilfred is in the shadowed church doorway.\",\n      \"must_keep_consistent\": [\n        \"Colonel Norman Bohun\",\n        \"Mad Joe\",\n        \"Wilfred Bohun\",\n        \"Green Hat\"\n      ]\n    },\n    \"S4\": {\n      \"main_characters\": [\n        \"Wilfred Bohun\",\n        \"Colonel Norman Bohun\",\n        \"Simeon Barnes\",\n        \"Mrs. Barnes\",\n        \"Father Brown\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"Small Hammer\",\n        \"Green Hat\",\n        \"Large Hammer\"\n      ],\n      \"entity_actions\": {\n        \"Wilfred Bohun\": \"stands pale and trembling\",\n        \"Colonel Norman Bohun\": \"lies dead and spread-eagled\",\n        \"Simeon Barnes\": \"stands motionless holding a large hammer\",\n        \"Mrs. Barnes\": \"sobs on a bench\",\n        \"Father Brown\": \"calmly examines the small hammer\"\n      },\n      \"spatial_layout\": \"Norman's body is in the center; the small hammer and shattered green hat are near him; Simeon and Wilfred stand nearby; Mrs. Barnes is on a bench in the background; Father Brown is crouched by the hammer.\",\n      \"must_keep_consistent\": [\n        \"Wilfred Bohun\",\n        \"Colonel Norman Bohun\",\n        \"Simeon Barnes\",\n        \"Mrs. Barnes\",\n        \"Father Brown\",\n        \"Small Hammer\",\n        \"Green Hat\",\n        \"Large Hammer\"\n      ]\n    },\n    \"S5\": {\n      \"main_characters\": [\n        \"Wilfred Bohun\",\n        \"Father Brown\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [],\n      \"entity_actions\": {\n        \"Wilfred Bohun\": \"leans over the parapet in agitation\",\n        \"Father Brown\": \"grabs his collar to pull him back\"\n      },\n      \"spatial_layout\": \"Both are on the high stone balcony, with the vast plain and the dizzying drop of the church wall below them.\",\n      \"must_keep_consistent\": [\n        \"Wilfred Bohun\",\n        \"Father Brown\"\n      ]\n    }\n  }\n}",
+  "scene_structure": [
+    {
+      "scene_id": "S1",
+      "title": "Dawn at the Crossway",
+      "description": "In the silver and leaden light of dawn, the devout curate Wilfred Bohun, dressed in austere black clerical clothes, stands at a cobbled crossway facing his dissolute elder brother, Colonel Norman Bohun. Norman is lounging outside the village inn in evening dress, a pale yellow coat, and an incongruous bright green broad-brimmed hat. The tall spire of the village church looms in the background, while the red fires of the blacksmith's smithy glow nearby. The visual focus is on the stark contrast between the two brothers' attire and demeanors.",
+      "location": "Cobbled crossway between the church, smithy, and inn",
+      "time": "Dawn",
+      "main_event": "The two brothers meet and exchange tense words at the start of the day.",
+      "visual_focus": "The stark visual contrast between Wilfred's austere black clerical clothes and Norman's eccentric evening dress and green hat."
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Idiot in the Church",
+      "description": "Inside the cool, shadowy twilight of the tall Gothic church, Wilfred Bohun stands frozen in surprise near the doorway as the village idiot, Mad Joe, hastily rises from a kneeling position. Mad Joe is a strong, slouching lad with a heavy white face, dark straight hair, and an open mouth, looking blankly ahead. Sunlight streams through the doorway, illuminating the dust and the colorful blue stained-glass window depicting an angel with lilies in the background. The focus is on Wilfred's shocked expression and Mad Joe's vacant, moon-calf countenance.",
+      "location": "Inside the village church",
+      "time": "Early morning",
+      "main_event": "Wilfred discovers the village idiot praying inside the empty church.",
+      "visual_focus": "Wilfred's shocked expression contrasting with Mad Joe's vacant face in the shadowy, stained-glass-lit church interior."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Pennies for the Idiot",
+      "description": "Outside the church in the bright morning sunshine, Colonel Norman Bohun stands laughing cruelly as he tosses pennies toward the open mouth of Mad Joe. Norman's deep-set eyes gleam with malicious amusement, and his bright green hat stands out against the rustic village background. Mad Joe stands slouching with his mouth wide open, oblivious to the mockery. Wilfred Bohun watches from the shadowed church doorway, his face showing deep distress and disapproval.",
+      "location": "Outside the church doorway",
+      "time": "Morning",
+      "main_event": "Colonel Norman cruelly mocks Mad Joe by throwing pennies at him.",
+      "visual_focus": "Norman's cruel amusement and Mad Joe's oblivious, open-mouthed stance in the bright sunlight."
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Smithy Yard Tragedy",
+      "description": "In the sunlit yard of the smithy, the lifeless body of Colonel Norman Bohun lies spread-eagled on the ground in his evening dress, his skull horribly smashed and his bright green hat shattered nearby. A small, light iron hammer stained with blood and yellow hair lies close to the corpse. Wilfred Bohun stands pale and trembling, while the gigantic blacksmith Simeon Barnes, with his dark chin beard and deep sinister eyes, stands motionless holding a large hammer. In the background, the magnificent red-haired Mrs. Barnes sobs on a bench, and the short, stolid Father Brown calmly examines the small murder weapon.",
+      "location": "The blacksmith's yard",
+      "time": "Mid-morning",
+      "main_event": "The aftermath of the murder as the villagers and investigators gather around the corpse.",
+      "visual_focus": "The shattered green hat and the small bloody hammer next to the corpse, surrounded by the reacting villagers."
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Tower Confession",
+      "description": "High up on the dizzying stone balcony of the church tower, Wilfred Bohun and Father Brown stand against the vast, sunlit plain dotted with distant villages. Wilfred is in a state of febrile agitation, leaning dangerously over the stone parapet as if to throw himself into the void, while the calm and sturdy Father Brown firmly grabs him by the collar to pull him back. The monstrous, foreshortened Gothic stonework of the church plunges downward beneath them, emphasizing the terrifying height. The visual focus is on the intense psychological confrontation and the dramatic vertical perspective of the drop.",
+      "location": "The high stone balcony of the church tower",
+      "time": "Late morning",
+      "main_event": "Father Brown confronts Wilfred with the truth of the murder and stops him from jumping.",
+      "visual_focus": "The intense physical and psychological struggle on the high parapet, with the dizzying vertical drop of the Gothic stonework below."
+    }
+  ],
+  "main_character_cards": [
+    {
+      "name": "Wilfred Bohun",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Colonel Norman Bohun",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Father Brown",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Simeon Barnes",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Mad Joe",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    },
+    {
+      "name": "Mrs. Barnes",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    }
+  ],
+  "supporting_character_cards": [],
+  "object_cards": [
+    {
+      "name": "Small Hammer",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "Green Hat",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "Large Hammer",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    }
+  ],
+  "entity_relations": [
+    {
+      "description": "They are brothers who share yellow hair but contrast sharply in moral character, demeanor, and attire."
+    },
+    {
+      "description": "Norman wears the hat as a symbol of his eccentric and dissolute nature, which is later shattered in the murder."
+    },
+    {
+      "description": "Simeon carries the large hammer on his shoulder, establishing his physical strength and profession."
+    },
+    {
+      "description": "They are husband and wife, with the blacksmith fiercely protective of his magnificent red-haired wife."
+    },
+    {
+      "description": "Father Brown investigates the small hammer, using it to deduce the physical impossibilities of the crime."
+    },
+    {
+      "description": "Wilfred secretly wields the small hammer to commit the murder from the high church tower."
+    },
+    {
+      "description": "Norman mocks and torments the village idiot, highlighting the colonel's cruel and insolent nature."
+    }
+  ],
+  "scene_entity_matrix": {
+    "S1": {
+      "scene_id": "S1",
+      "main_characters": [
+        "Wilfred Bohun",
+        "Colonel Norman Bohun"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Green Hat"
+      ],
+      "entity_actions": {
+        "Wilfred Bohun": "stands austerely and frowns",
+        "Colonel Norman Bohun": "lounges on a bench and sneers"
+      },
+      "scene_environment": {}
+    },
+    "S2": {
+      "scene_id": "S2",
+      "main_characters": [
+        "Wilfred Bohun",
+        "Mad Joe"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "Wilfred Bohun": "stands frozen in surprise",
+        "Mad Joe": "rises hastily from a kneeling position"
+      },
+      "scene_environment": {}
+    },
+    "S3": {
+      "scene_id": "S3",
+      "main_characters": [
+        "Colonel Norman Bohun",
+        "Mad Joe",
+        "Wilfred Bohun"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Green Hat"
+      ],
+      "entity_actions": {
+        "Colonel Norman Bohun": "laughs and throws pennies",
+        "Mad Joe": "stands slouching with mouth open",
+        "Wilfred Bohun": "watches from the shadows"
+      },
+      "scene_environment": {}
+    },
+    "S4": {
+      "scene_id": "S4",
+      "main_characters": [
+        "Wilfred Bohun",
+        "Colonel Norman Bohun",
+        "Simeon Barnes",
+        "Mrs. Barnes",
+        "Father Brown"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Small Hammer",
+        "Green Hat",
+        "Large Hammer"
+      ],
+      "entity_actions": {
+        "Wilfred Bohun": "stands pale and trembling",
+        "Colonel Norman Bohun": "lies dead and spread-eagled",
+        "Simeon Barnes": "stands motionless holding a large hammer",
+        "Mrs. Barnes": "sobs on a bench",
+        "Father Brown": "calmly examines the small hammer"
+      },
+      "scene_environment": {}
+    },
+    "S5": {
+      "scene_id": "S5",
+      "main_characters": [
+        "Wilfred Bohun",
+        "Father Brown"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "Wilfred Bohun": "leans over the parapet in agitation",
+        "Father Brown": "grabs his collar to pull him back"
+      },
+      "scene_environment": {}
+    }
+  }
+}

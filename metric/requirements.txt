@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+transformers>=4.53,<6
+pillow>=10
+numpy>=1.24,<3
+scipy>=1.11
+pandas>=2.1
+tqdm>=4.66
+dreamsim>=0.2.0
+open-clip-torch>=2.24
+

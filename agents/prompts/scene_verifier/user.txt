@@ -1,0 +1,24 @@
+Verify this candidate scene image.
+
+Scene ID:
+{scene_id}
+
+Resolved Scene Specification:
+{memory}
+
+Multimodal user constraints:
+{user_constraints}
+
+Authoritative natural-language prompt:
+{authoritative_prompt}
+
+Candidate image path:
+{image_path}
+
+Candidate metadata:
+{candidate_metadata}
+
+Identify all missing, invalid, duplicated, or incorrect entities and attributes.
+Return the smallest sufficient UNORDERED set of add/remove/modify/replace/regenerate operations.
+Do not assign priority, order, steps, or tools.
+Return JSON only.

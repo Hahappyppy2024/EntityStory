@@ -1,0 +1,81 @@
+{
+  "story": "3202_Hardy-Thomas-The-Three-Strangers-short-stories",
+  "story_id": "3202_Hardy-Thomas-The-Three-Strangers-short-stories",
+  "status": "memory_completed",
+  "scenes": [
+    {
+      "scene_id": "S1",
+      "title": "The Lonely Cottage in the Storm",
+      "description": "Higher Crowstairs, a solitary, undefended cottage, stands exposed on a high, grassy down during a violent night rainstorm. The level rain smites the wet-stained gable-end and flapping eavesdroppings, while the dark, gloomy sky looms above. The visual focus is on the isolated, weather-beaten dwelling surrounded by the harsh, sweeping elements of the agricultural English landscape.",
+      "location": "High grassy down",
+      "time": "Night",
+      "main_event": "The cottage stands alone in the heavy rain.",
+      "visual_focus": "The isolated, weather-beaten cottage in the storm."
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Christening Party",
+      "description": "Inside the cozy, candle-lit living room of the cottage, Shepherd Fennel and his wife host a lively christening party for their second daughter. Guests in bright gowns sit along the walls, while a young fiddler boy and Elijah New playing a large brass serpent provide music near the blazing thorn fire. Highly-polished sheep crooks hang ornamentally over the fireplace, and the warm, golden candlelight contrasts with the boisterous, cheerful atmosphere of the rustic gathering.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The guests celebrate the christening with music and dancing.",
+      "visual_focus": "The warm, crowded, and cheerful interior of the cottage."
+    },
+    {
+      "scene_id": "S3",
+      "title": "The First Stranger Arrives",
+      "description": "The tall, gaunt first stranger, dressed in wet fustian clothes and hobnailed boots, stands on the straw-woven door-mat just inside the cottage entrance. Shepherd Fennel rises from his seat, snuffing a candle, to warmly welcome the dark-complexioned, shaggy-headed man out of the heavy rain. The visual focus is on the contrast between the drenched, cautious traveler and the bright, inviting warmth of the crowded hearth behind the host.",
+      "location": "Doorway of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The first stranger enters the cottage and is welcomed.",
+      "visual_focus": "The wet stranger standing at the door facing the welcoming host."
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Second Stranger Drinks",
+      "description": "The jovial second stranger, wearing a cinder-gray suit and a drab greatcoat, sits at the table and greedily drinks from the huge, inscribed brown mug of strong mead. In the adjacent chimney-corner, the first stranger stretches his legs and calmly smokes a long clay pipe, watching his new companion. The warm firelight illuminates the second stranger's flabby, grog-blossomed face and the polished metal seals dangling from his fob.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The second stranger drinks mead while the first stranger smokes.",
+      "visual_focus": "The two strangers relaxing by the fire and table."
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Hangman's Song",
+      "description": "The second stranger stands with one thumb in his waistcoat arm-hole, waving his hand as he sings his grim song about his trade as a hangman. The surrounding guests, including the women in bright gowns and the men on the settle, lean back with expressions of shock, horror, and suppressed exclamations. In the chimney-corner, the first stranger calmly puffs his clay pipe and joins in the deep bass chorus, completely unbothered by the room's terror.",
+      "location": "Interior of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The hangman sings his song, horrifying the guests.",
+      "visual_focus": "The singing hangman and the shocked reactions of the party guests."
+    },
+    {
+      "scene_id": "S6",
+      "title": "The Third Stranger Flees",
+      "description": "The short, fair-complexioned third stranger stands frozen in the open doorway, his face a picture of abject terror with white parted lips and trembling knees. He stares in horror at the singing hangman and his own brother, the first stranger, who sits calmly in the chimney-corner. The heavy rain and dark night are visible behind him, emphasizing his panicked, trapped posture before he turns to flee into the storm.",
+      "location": "Doorway of Higher Crowstairs",
+      "time": "Night",
+      "main_event": "The third stranger sees his brother and the hangman, and flees in terror.",
+      "visual_focus": "The terrified third stranger framed in the doorway."
+    },
+    {
+      "scene_id": "S7",
+      "title": "The Search Party on the Downs",
+      "description": "A group of local men, led by the constable, navigate the dark, wet, and treacherous grassy slopes of the high down in pursuit of the fugitive. They carry glowing horn lanterns that cast eerie, warm light on the rain-slicked grass and their determined, rugged faces. The visual focus is on the atmospheric, shadowy procession of men holding wooden staves and pitchforks against the vast, gloomy expanse of the nighttime landscape.",
+      "location": "High grassy down",
+      "time": "Night",
+      "main_event": "The search party pursues the fugitive across the dark downs.",
+      "visual_focus": "The men with glowing lanterns navigating the dark, wet slopes."
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Capture at the Ash Tree",
+      "description": "The search party forms a tight circle with their staves raised, surrounding the short third stranger who stands motionless beside a solitary, ancient ash tree. The third stranger appears calm and resigned, his outline sharply defined against the dark, cloudy sky. The glowing lanterns held by the constable and the other men illuminate the rough bark of the tree and the tense, confrontational spatial layout of the capture.",
+      "location": "Beside a solitary ash tree on the down",
+      "time": "Night",
+      "main_event": "The search party captures the third stranger under the tree.",
+      "visual_focus": "The surrounded third stranger standing calmly by the illuminated ash tree."
+    }
+  ],
+  "memory_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3202_Hardy-Thomas-The-Three-Strangers-short-stories\\01_memory_architect\\entity_memory.json",
+  "scene_structure_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3202_Hardy-Thomas-The-Three-Strangers-short-stories\\scene_structure.json"
+}

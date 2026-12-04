@@ -1,0 +1,233 @@
+{
+  "raw_memory": "{\n  \"scene_structure\": [\n    {\n      \"scene_id\": \"S1\",\n      \"title\": \"Pleading for the Call\",\n      \"description\": \"A young, anxious woman sits in a dimly lit 1930s living room, her hands tightly clasped in prayer and her eyes squeezed shut in desperate pleading. A shiny black vintage rotary telephone sits on a small wooden table right in front of her. The visual focus is on her tense facial expression and her hands, with the black telephone sharply in focus in the foreground, highlighting her obsessive wait.\",\n      \"location\": \"1930s apartment living room\",\n      \"time\": \"Evening, shortly after 7:00 PM\",\n      \"main_event\": \"The woman prays desperately for the telephone to ring.\",\n      \"visual_focus\": \"The woman's clasped hands and tense face, with the black telephone in the foreground.\"\n    },\n    {\n      \"scene_id\": \"S2\",\n      \"title\": \"Checking the Time\",\n      \"description\": \"The woman stands near a mantelpiece, staring intently at a traditional analog clock that clearly shows the time as ten minutes past seven. Her posture is rigid, and her face shows a mix of disappointment and rising panic. The living room is softly lit by a lamp, casting shadows that emphasize her anxious expression, with the clock as the central visual focus.\",\n      \"location\": \"1930s apartment living room\",\n      \"time\": \"Evening, 7:10 PM\",\n      \"main_event\": \"The woman looks at the clock and realizes he is over two hours late.\",\n      \"visual_focus\": \"The clock face showing 7:10 and the woman's anxious, staring eyes.\"\n    },\n    {\n      \"scene_id\": \"S3\",\n      \"title\": \"Pleading to the Heavens\",\n      \"description\": \"The woman looks upward toward the ceiling with a desperate, tearful expression, her hands reaching out slightly as if begging an unseen deity. The background features a subtle, dreamlike visual overlay of a glowing, white-bearded God sitting on a cloudy throne, representing her internal prayer. The lighting is dramatic, with a soft, ethereal glow from above contrasting with the dim room.\",\n      \"location\": \"1930s apartment living room\",\n      \"time\": \"Evening\",\n      \"main_event\": \"The woman prays to God, imagining Him on a throne in the clouds.\",\n      \"visual_focus\": \"The woman's tearful, upturned face and the ethereal, imagined glow of the heavenly throne above.\"\n    },\n    {\n      \"scene_id\": \"S4\",\n      \"title\": \"Anger at the Telephone\",\n      \"description\": \"The woman leans aggressively close to the shiny black rotary telephone, her face twisted in a scowl of intense anger and frustration. She glares at the device as if it were a living enemy, her hands hovering near it as if she wants to smash it. The lighting highlights the smug, shiny surface of the black phone and the fierce, resentful expression on her face.\",\n      \"location\": \"1930s apartment living room\",\n      \"time\": \"Evening\",\n      \"main_event\": \"The woman becomes furious at the telephone for not ringing.\",\n      \"visual_focus\": \"The woman's angry, glaring face inches away from the shiny black telephone.\"\n    },\n    {\n      \"scene_id\": \"S5\",\n      \"title\": \"Hiding the Clock\",\n      \"description\": \"The woman walks through a doorway into a dimly lit bedroom, carrying the analog clock in her hands to hide it from her view. She looks over her shoulder back toward the living room, where the black telephone sits on the table in the background. Her expression is conflicted, trying to distract herself but still drawn to the phone, with the spatial depth emphasizing the distance between her and the telephone.\",\n      \"location\": \"Doorway between living room and bedroom\",\n      \"time\": \"Evening\",\n      \"main_event\": \"The woman moves the clock to the bedroom to stop herself from checking the time.\",\n      \"visual_focus\": \"The woman holding the clock in the foreground, looking back at the telephone in the distant living room.\"\n    },\n    {\n      \"scene_id\": \"S6\",\n      \"title\": \"Failing to Read\",\n      \"description\": \"The woman sits in an armchair holding an open hardcover book, but her eyes are unfocused and staring blankly past the pages. The black telephone is visible on the table in the background, dominating her attention despite her attempt to read. The room is quiet and still, with soft lamp light illuminating the book and her distracted, melancholic face.\",\n      \"location\": \"1930s apartment living room\",\n      \"time\": \"Evening\",\n      \"main_event\": \"The woman tries to read a book to distract herself but cannot stop thinking about the phone.\",\n      \"visual_focus\": \"The open book in her lap and her blank, distracted stare directed toward the background telephone.\"\n    },\n    {\n      \"scene_id\": \"S7\",\n      \"title\": \"Counting to Five Hundred\",\n      \"description\": \"The woman sits close to the small table, counting on her fingers with a slow, deliberate motion, her eyes locked intensely on the black telephone. Her face shows a fragile mix of hope and despair, bargaining with herself as she counts by fives. The visual focus is on her counting fingers and the silent, shiny black telephone, capturing the agonizing tension of her final wait.\",\n      \"location\": \"1930s apartment living room\",\n      \"time\": \"Evening\",\n      \"main_event\": \"The woman counts to five hundred by fives, promising to call him if he doesn't call her first.\",\n      \"visual_focus\": \"The woman's counting fingers and her intense, unblinking stare at the silent telephone.\"\n    }\n  ],\n  \"entity_cards\": {\n    \"main_characters\": [\n      {\n        \"name\": \"The Woman\",\n        \"description\": \"A young, emotionally volatile woman in 1930s attire, wearing a simple dress, with expressive features that shift rapidly between desperate hope, anger, and melancholy while waiting in her apartment.\"\n      }\n    ],\n    \"supporting_characters\": [],\n    \"objects\": [\n      {\n        \"name\": \"The Telephone\",\n        \"description\": \"A vintage, shiny black rotary telephone with a coiled cord, sitting on a small wooden table, serving as the silent, mocking focal point of the woman's obsession.\"\n      },\n      {\n        \"name\": \"The Clock\",\n        \"description\": \"A traditional analog mantel clock with clearly visible hands, representing the agonizing passage of time and the man's broken promise to call at five o'clock.\"\n      },\n      {\n        \"name\": \"The Book\",\n        \"description\": \"A hardcover romance novel held by the woman, representing her failed attempt to distract herself from her obsessive thoughts about the telephone call.\"\n      }\n    ]\n  },\n  \"entity_relations\": [\n    {\n      \"source\": \"The Woman\",\n      \"target\": \"The Telephone\",\n      \"relation\": \"obsessive focus\",\n      \"description\": \"The woman stares at, prays to, and glares at the telephone, waiting desperately for it to ring.\"\n    },\n    {\n      \"source\": \"The Woman\",\n      \"target\": \"The Clock\",\n      \"relation\": \"anxious monitoring\",\n      \"description\": \"The woman repeatedly checks the clock to see how late the man is, eventually hiding it to avoid looking at it.\"\n    },\n    {\n      \"source\": \"The Woman\",\n      \"target\": \"The Book\",\n      \"relation\": \"failed distraction\",\n      \"description\": \"The woman holds the book and tries to read it, but her attention remains entirely on the telephone.\"\n    }\n  ],\n  \"scene_entity_matrix\": {\n    \"S1\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"The Telephone\"\n      ],\n      \"entity_actions\": {\n        \"The Woman\": \"sitting with hands clasped in prayer, eyes closed\",\n        \"The Telephone\": \"sitting silently on the table\"\n      },\n      \"spatial_layout\": \"The woman is seated at the table, with the telephone directly in front of her in the foreground.\",\n      \"must_keep_consistent\": [\n        \"The Woman\",\n        \"The Telephone\"\n      ]\n    },\n    \"S2\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"The Clock\"\n      ],\n      \"entity_actions\": {\n        \"The Woman\": \"standing and staring intently at the clock\",\n        \"The Clock\": \"showing the time as 7:10\"\n      },\n      \"spatial_layout\": \"The woman is standing near the mantelpiece, looking closely at the clock.\",\n      \"must_keep_consistent\": [\n        \"The Woman\",\n        \"The Clock\"\n      ]\n    },\n    \"S3\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [],\n      \"entity_actions\": {\n        \"The Woman\": \"looking upward with a tearful expression, hands reaching out slightly\"\n      },\n      \"spatial_layout\": \"The woman is standing in the center of the room, looking up toward the ceiling.\",\n      \"must_keep_consistent\": [\n        \"The Woman\"\n      ]\n    },\n    \"S4\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"The Telephone\"\n      ],\n      \"entity_actions\": {\n        \"The Woman\": \"leaning close to the phone, glaring angrily\",\n        \"The Telephone\": \"sitting silently on the table\"\n      },\n      \"spatial_layout\": \"The woman is leaning over the table, her face inches away from the telephone.\",\n      \"must_keep_consistent\": [\n        \"The Woman\",\n        \"The Telephone\"\n      ]\n    },\n    \"S5\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"The Clock\",\n        \"The Telephone\"\n      ],\n      \"entity_actions\": {\n        \"The Woman\": \"carrying the clock and looking over her shoulder\",\n        \"The Clock\": \"being held in her hands\",\n        \"The Telephone\": \"sitting on the table in the background\"\n      },\n      \"spatial_layout\": \"The woman is in the doorway to the bedroom, holding the clock, with the telephone visible on the table in the distant living room.\",\n      \"must_keep_consistent\": [\n        \"The Woman\",\n        \"The Clock\",\n        \"The Telephone\"\n      ]\n    },\n    \"S6\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"The Book\",\n        \"The Telephone\"\n      ],\n      \"entity_actions\": {\n        \"The Woman\": \"sitting in an armchair, holding the book but staring blankly\",\n        \"The Book\": \"resting open in her lap\",\n        \"The Telephone\": \"sitting on the table in the background\"\n      },\n      \"spatial_layout\": \"The woman is seated in an armchair in the foreground, with the telephone on the table in the background.\",\n      \"must_keep_consistent\": [\n        \"The Woman\",\n        \"The Book\",\n        \"The Telephone\"\n      ]\n    },\n    \"S7\": {\n      \"main_characters\": [\n        \"The Woman\"\n      ],\n      \"supporting_characters\": [],\n      \"objects\": [\n        \"The Telephone\"\n      ],\n      \"entity_actions\": {\n        \"The Woman\": \"counting on her fingers, staring intensely\",\n        \"The Telephone\": \"sitting silently on the table\"\n      },\n      \"spatial_layout\": \"The woman is seated close to the table, her hands raised to count, with the telephone directly in front of her.\",\n      \"must_keep_consistent\": [\n        \"The Woman\",\n        \"The Telephone\"\n      ]\n    }\n  }\n}",
+  "scene_structure": [
+    {
+      "scene_id": "S1",
+      "title": "Pleading for the Call",
+      "description": "A young, anxious woman sits in a dimly lit 1930s living room, her hands tightly clasped in prayer and her eyes squeezed shut in desperate pleading. A shiny black vintage rotary telephone sits on a small wooden table right in front of her. The visual focus is on her tense facial expression and her hands, with the black telephone sharply in focus in the foreground, highlighting her obsessive wait.",
+      "location": "1930s apartment living room",
+      "time": "Evening, shortly after 7:00 PM",
+      "main_event": "The woman prays desperately for the telephone to ring.",
+      "visual_focus": "The woman's clasped hands and tense face, with the black telephone in the foreground."
+    },
+    {
+      "scene_id": "S2",
+      "title": "Checking the Time",
+      "description": "The woman stands near a mantelpiece, staring intently at a traditional analog clock that clearly shows the time as ten minutes past seven. Her posture is rigid, and her face shows a mix of disappointment and rising panic. The living room is softly lit by a lamp, casting shadows that emphasize her anxious expression, with the clock as the central visual focus.",
+      "location": "1930s apartment living room",
+      "time": "Evening, 7:10 PM",
+      "main_event": "The woman looks at the clock and realizes he is over two hours late.",
+      "visual_focus": "The clock face showing 7:10 and the woman's anxious, staring eyes."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Pleading to the Heavens",
+      "description": "The woman looks upward toward the ceiling with a desperate, tearful expression, her hands reaching out slightly as if begging an unseen deity. The background features a subtle, dreamlike visual overlay of a glowing, white-bearded God sitting on a cloudy throne, representing her internal prayer. The lighting is dramatic, with a soft, ethereal glow from above contrasting with the dim room.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman prays to God, imagining Him on a throne in the clouds.",
+      "visual_focus": "The woman's tearful, upturned face and the ethereal, imagined glow of the heavenly throne above."
+    },
+    {
+      "scene_id": "S4",
+      "title": "Anger at the Telephone",
+      "description": "The woman leans aggressively close to the shiny black rotary telephone, her face twisted in a scowl of intense anger and frustration. She glares at the device as if it were a living enemy, her hands hovering near it as if she wants to smash it. The lighting highlights the smug, shiny surface of the black phone and the fierce, resentful expression on her face.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman becomes furious at the telephone for not ringing.",
+      "visual_focus": "The woman's angry, glaring face inches away from the shiny black telephone."
+    },
+    {
+      "scene_id": "S5",
+      "title": "Hiding the Clock",
+      "description": "The woman walks through a doorway into a dimly lit bedroom, carrying the analog clock in her hands to hide it from her view. She looks over her shoulder back toward the living room, where the black telephone sits on the table in the background. Her expression is conflicted, trying to distract herself but still drawn to the phone, with the spatial depth emphasizing the distance between her and the telephone.",
+      "location": "Doorway between living room and bedroom",
+      "time": "Evening",
+      "main_event": "The woman moves the clock to the bedroom to stop herself from checking the time.",
+      "visual_focus": "The woman holding the clock in the foreground, looking back at the telephone in the distant living room."
+    },
+    {
+      "scene_id": "S6",
+      "title": "Failing to Read",
+      "description": "The woman sits in an armchair holding an open hardcover book, but her eyes are unfocused and staring blankly past the pages. The black telephone is visible on the table in the background, dominating her attention despite her attempt to read. The room is quiet and still, with soft lamp light illuminating the book and her distracted, melancholic face.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman tries to read a book to distract herself but cannot stop thinking about the phone.",
+      "visual_focus": "The open book in her lap and her blank, distracted stare directed toward the background telephone."
+    },
+    {
+      "scene_id": "S7",
+      "title": "Counting to Five Hundred",
+      "description": "The woman sits close to the small table, counting on her fingers with a slow, deliberate motion, her eyes locked intensely on the black telephone. Her face shows a fragile mix of hope and despair, bargaining with herself as she counts by fives. The visual focus is on her counting fingers and the silent, shiny black telephone, capturing the agonizing tension of her final wait.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman counts to five hundred by fives, promising to call him if he doesn't call her first.",
+      "visual_focus": "The woman's counting fingers and her intense, unblinking stare at the silent telephone."
+    }
+  ],
+  "main_character_cards": [
+    {
+      "name": "The Woman",
+      "role": "",
+      "semantic_description": "",
+      "appearance": {},
+      "clothing": {},
+      "personality_traits": [],
+      "identity_cues": [],
+      "typical_actions": [],
+      "scene_presence": {}
+    }
+  ],
+  "supporting_character_cards": [],
+  "object_cards": [
+    {
+      "name": "The Telephone",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "The Clock",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    },
+    {
+      "name": "The Book",
+      "category": "",
+      "semantic_description": "",
+      "appearance": {},
+      "identity_cues": [],
+      "owner": "",
+      "interaction_patterns": [],
+      "typical_locations": []
+    }
+  ],
+  "entity_relations": [
+    {
+      "description": "The woman stares at, prays to, and glares at the telephone, waiting desperately for it to ring."
+    },
+    {
+      "description": "The woman repeatedly checks the clock to see how late the man is, eventually hiding it to avoid looking at it."
+    },
+    {
+      "description": "The woman holds the book and tries to read it, but her attention remains entirely on the telephone."
+    }
+  ],
+  "scene_entity_matrix": {
+    "S1": {
+      "scene_id": "S1",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "The Telephone"
+      ],
+      "entity_actions": {
+        "The Woman": "sitting with hands clasped in prayer, eyes closed",
+        "The Telephone": "sitting silently on the table"
+      },
+      "scene_environment": {}
+    },
+    "S2": {
+      "scene_id": "S2",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "The Clock"
+      ],
+      "entity_actions": {
+        "The Woman": "standing and staring intently at the clock",
+        "The Clock": "showing the time as 7:10"
+      },
+      "scene_environment": {}
+    },
+    "S3": {
+      "scene_id": "S3",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "The Woman": "looking upward with a tearful expression, hands reaching out slightly"
+      },
+      "scene_environment": {}
+    },
+    "S4": {
+      "scene_id": "S4",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "The Telephone"
+      ],
+      "entity_actions": {
+        "The Woman": "leaning close to the phone, glaring angrily",
+        "The Telephone": "sitting silently on the table"
+      },
+      "scene_environment": {}
+    },
+    "S5": {
+      "scene_id": "S5",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "The Clock",
+        "The Telephone"
+      ],
+      "entity_actions": {
+        "The Woman": "carrying the clock and looking over her shoulder",
+        "The Clock": "being held in her hands",
+        "The Telephone": "sitting on the table in the background"
+      },
+      "scene_environment": {}
+    },
+    "S6": {
+      "scene_id": "S6",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "The Book",
+        "The Telephone"
+      ],
+      "entity_actions": {
+        "The Woman": "sitting in an armchair, holding the book but staring blankly",
+        "The Book": "resting open in her lap",
+        "The Telephone": "sitting on the table in the background"
+      },
+      "scene_environment": {}
+    },
+    "S7": {
+      "scene_id": "S7",
+      "main_characters": [
+        "The Woman"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "The Telephone"
+      ],
+      "entity_actions": {
+        "The Woman": "counting on her fingers, staring intensely",
+        "The Telephone": "sitting silently on the table"
+      },
+      "scene_environment": {}
+    }
+  }
+}

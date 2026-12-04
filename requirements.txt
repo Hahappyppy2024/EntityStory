@@ -1,0 +1,16 @@
+# Reference release environment for Python 3.10 and CUDA 12.1.
+# Install the matching PyTorch wheel first as shown in README.md.
+accelerate==1.2.1
+diffusers==0.32.2
+huggingface-hub==0.27.1
+ollama==0.4.7
+openai==1.59.7
+Pillow==11.1.0
+python-dotenv==1.0.1
+requests==2.32.3
+safetensors==0.5.2
+sentencepiece==0.2.0
+transformers==4.48.1
+
+# Development and release checks
+pytest==8.3.4

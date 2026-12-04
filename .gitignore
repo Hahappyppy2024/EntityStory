@@ -1,0 +1,41 @@
+# Local credentials and original submission archives
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.local_originals/
+*.zip
+# Python and tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Downloaded data, weights and generated runs (keep source packages tracked)
+/data/
+/local_models/
+/third_party/
+/checkpoints/
+/weights/
+/outputs/
+/experiment_results/
+/runs/
+/logs/
+/metric/data/
+/metric/weights/
+/metric/results/
+*.log
+*.safetensors
+*.ckpt
+*.pt
+*.pth

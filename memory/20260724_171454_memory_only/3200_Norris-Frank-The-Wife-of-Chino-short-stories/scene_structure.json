@@ -1,0 +1,65 @@
+[
+  {
+    "scene_id": "S1",
+    "title": "Evening on the Porch",
+    "description": "Young Lockwood sits in a tilted wooden chair on the back porch of the mine office at twilight, smoking his pipe and looking out over the purple-black canyon. He wears mud-stained boots resting on the porch rail, practical work clothes, and a relaxed posture. The background features distant mountains, pine trees, and the fading vermilion and gold glow of the sunset in the sky. The visual focus is on Lockwood's contemplative profile and the atmospheric twilight landscape.",
+    "location": "Back porch of the mine office",
+    "time": "Early evening twilight",
+    "main_event": "Lockwood relaxes and thinks about Felice.",
+    "visual_focus": "Lockwood smoking his pipe on the porch with the twilight canyon in the background."
+  },
+  {
+    "scene_id": "S2",
+    "title": "Meeting on the Trail",
+    "description": "Lockwood sits atop his dark-coated bronco on a dirt mountain road at night, looking down at Felice Zavalla who stands beside the horse's head. Felice wears a simple dress, her long black hair catching the faint moonlight, and she looks up at Lockwood with an ingratiating expression. The background is a dark, shadowy trail flanked by chaparral and pine trees. The visual focus is on the intimate spatial connection and eye contact between Lockwood on horseback and Felice on the ground.",
+    "location": "Mountain trail near Chino's cabin",
+    "time": "Night",
+    "main_event": "Lockwood stops his horse to talk to Felice.",
+    "visual_focus": "Lockwood on horseback looking down at Felice standing by the horse's head."
+  },
+  {
+    "scene_id": "S3",
+    "title": "The Faked Injury",
+    "description": "Inside the dimly lit mine office, Lockwood lies on an old lounge in the middle of the room with his right foot heavily bandaged, gesturing with his hands as he speaks. Chino Zavalla stands respectfully at the threshold of the doorway, wearing his miner's clothes and cap, listening attentively with a polite, stolid expression, and carrying a leather mail-bag across his shoulders. The room contains a desk, a safe, and lantern light casting warm shadows. The visual focus is on the contrast between Lockwood's deceptive posture on the lounge and Chino's trusting stance at the door.",
+    "location": "Inside the mine office",
+    "time": "Late afternoon",
+    "main_event": "Lockwood fakes a foot injury to avoid the gold transport trip.",
+    "visual_focus": "Lockwood lying on the lounge with a bandaged foot while Chino stands at the doorway."
+  },
+  {
+    "scene_id": "S4",
+    "title": "The Telegraph Warning",
+    "description": "Lockwood is hunched over his wooden desk in the dimly lit office, his right knee resting on the chair, intensely reading a paper tape from the brass telegraph key. His face shows sudden alarm and tension, his fists clenched, as his left hand reaches into an open desk drawer to grab his metallic revolver. The background shows the shadowy office interior with the safe and lounge visible. The visual focus is on Lockwood's tense expression and his hand grasping the revolver from the drawer.",
+    "location": "Inside the mine office",
+    "time": "Night",
+    "main_event": "Lockwood receives a telegraph warning about a hold-up and grabs his gun.",
+    "visual_focus": "Lockwood at the desk reading the telegraph tape and reaching for his revolver."
+  },
+  {
+    "scene_id": "S5",
+    "title": "Frantic Ride Through the Redwoods",
+    "description": "Lockwood rides his bronco at a frantic gallop through a dense, pitch-black redwood forest trail at night, leaning forward in the saddle with a desperate expression. He holds the reins tightly in one hand and a quirt in the other, his bandaged foot awkwardly positioned in the stirrup. The background is a wall of impenetrable darkness formed by massive redwood trunks and deep shadows. The visual focus is on the dynamic motion of the horse and Lockwood's desperate, painful ride through the dark forest.",
+    "location": "Mountain trail through the redwood forest",
+    "time": "Night",
+    "main_event": "Lockwood rides desperately to intercept the hold-up.",
+    "visual_focus": "Lockwood galloping his horse through the dark, dense redwood forest."
+  },
+  {
+    "scene_id": "S6",
+    "title": "The Shooting on the Trail",
+    "description": "Lockwood sits on his horse in the deep shadows of the trail, aiming his revolver forward with a tense, focused expression. Twenty yards ahead, Chino Zavalla is on horseback in a patch of gray moonlight, his horse rearing slightly as he is caught off guard. The background features the dark canyon slopes and a faint break in the redwood canopy allowing moonlight to hit the trail. The visual focus is on the tense standoff and the contrast between Lockwood in the shadows and Chino illuminated in the moonlight.",
+    "location": "Mountain trail near Cold Canon",
+    "time": "Night",
+    "main_event": "Lockwood mistakes Chino for the outlaw and shoots him.",
+    "visual_focus": "Lockwood aiming his revolver from the shadows at Chino on horseback in the moonlight."
+  },
+  {
+    "scene_id": "S7",
+    "title": "The Revelation in the Cabin",
+    "description": "Inside the modest, lantern-lit cabin, Lockwood stands supporting the wounded, unconscious Chino Zavalla onto a small bed, his face showing exhaustion and lingering shock. Felice Zavalla stands nearby wrapped in a blanket serape-fashion, her black hair loose, looking at Lockwood with a sudden, unsettling smile of approval and affection. The background shows the simple wooden walls and modest furniture of the cabin. The visual focus is on Felice's disturbing smile and Lockwood's horrified realization as he supports Chino.",
+    "location": "Inside Chino and Felice's cabin",
+    "time": "Night",
+    "main_event": "Lockwood brings the wounded Chino home and realizes Felice's true nature.",
+    "visual_focus": "Lockwood supporting wounded Chino on the bed while Felice watches with a disturbing smile."
+  }
+]

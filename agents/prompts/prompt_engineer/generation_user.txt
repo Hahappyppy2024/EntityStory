@@ -1,0 +1,10 @@
+Scene description:
+{scene_description}
+
+Additional user constraints:
+{user_constraints}
+
+Visual style:
+{style_description}
+
+Create one coherent natural-language text-to-image prompt for the complete scene. Include every required scene-relevant character and object, their visual identities, current actions and states, the environment, and the style. Return only the final prompt.

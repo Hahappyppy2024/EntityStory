@@ -1,0 +1,14 @@
+Scene-specific context:
+{scene_context}
+
+Current operation:
+{operation}
+
+Multimodal user constraints:
+{user_constraints}
+
+Global style configuration:
+{style_config}
+
+Create the textual instruction for this operation.
+Return only the final instruction.

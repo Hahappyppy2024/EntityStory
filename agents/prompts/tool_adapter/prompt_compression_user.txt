@@ -1,0 +1,18 @@
+Selected generation tool:
+{tool_name}
+
+Tool-specific compression policy:
+{tool_policy}
+
+Required entity names to preserve verbatim:
+{required_entity_names}
+
+Compress the following prompt so that its actual tokenizer count for the selected tool is no more than {safe_max_tokens} tokens. Aim for {recommended_min_tokens}-{recommended_max_tokens} tokens.
+
+Current tokenizer count:
+{current_token_count}
+
+Scene-specific visual prompt:
+{prompt}
+
+Return only the compressed prompt. Do not explain the compression.

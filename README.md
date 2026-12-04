@@ -38,7 +38,7 @@ The main loop is:
 Clone the repository and run commands from its root:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EntityStory.git
+git clone https://github.com/Hahappyppy2024/EntityStory.git
 cd EntityStory
 ```
 

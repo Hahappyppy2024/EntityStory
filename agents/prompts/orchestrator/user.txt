@@ -1,0 +1,16 @@
+Construct an ordered repair plan.
+
+Scene ID: {scene_id}
+
+Scene-specific context retrieved from Structured Entity Memory:
+{scene_context}
+
+Normalized multimodal user input:
+{user_input}
+
+Verification results and unordered editing suggestions:
+{previous_verification}
+
+Assign priority and execution order to the verifier operations.
+Do not choose tools and do not rewrite the requested edits.
+Return JSON only.

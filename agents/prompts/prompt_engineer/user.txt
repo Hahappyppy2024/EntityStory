@@ -1,0 +1,40 @@
+Generate an image prompt for the following story scene.
+
+Scene ID:
+{scene_id}
+
+Scene goal:
+{scene_title}
+{scene_description}
+
+Location:
+{location}
+
+Time:
+{time}
+
+Visual focus:
+{visual_focus}
+
+Required entities:
+{required_entities}
+
+Entity identity descriptions:
+{entity_identity_descriptions}
+
+Entity actions:
+{entity_actions}
+
+Spatial layout:
+{spatial_layout}
+
+Consistency constraints:
+{consistency_constraints}
+
+Style requirement:
+{style_requirement}
+
+Now write one concise image generation prompt for this scene.
+Only include the required entities.
+Do not add extra characters, objects, or events.
+Output only the final prompt.

@@ -1,0 +1,313 @@
+{
+  "scene_structure": [
+    {
+      "scene_id": "S1",
+      "title": "Evening on the Porch",
+      "description": "Young Lockwood sits in a tilted wooden chair on the back porch of the mine office at twilight, smoking his pipe and looking out over the purple-black canyon. He wears mud-stained boots resting on the porch rail, practical work clothes, and a relaxed posture. The background features distant mountains, pine trees, and the fading vermilion and gold glow of the sunset in the sky. The visual focus is on Lockwood's contemplative profile and the atmospheric twilight landscape.",
+      "location": "Back porch of the mine office",
+      "time": "Early evening twilight",
+      "main_event": "Lockwood relaxes and thinks about Felice.",
+      "visual_focus": "Lockwood smoking his pipe on the porch with the twilight canyon in the background."
+    },
+    {
+      "scene_id": "S2",
+      "title": "Meeting on the Trail",
+      "description": "Lockwood sits atop his dark-coated bronco on a dirt mountain road at night, looking down at Felice Zavalla who stands beside the horse's head. Felice wears a simple dress, her long black hair catching the faint moonlight, and she looks up at Lockwood with an ingratiating expression. The background is a dark, shadowy trail flanked by chaparral and pine trees. The visual focus is on the intimate spatial connection and eye contact between Lockwood on horseback and Felice on the ground.",
+      "location": "Mountain trail near Chino's cabin",
+      "time": "Night",
+      "main_event": "Lockwood stops his horse to talk to Felice.",
+      "visual_focus": "Lockwood on horseback looking down at Felice standing by the horse's head."
+    },
+    {
+      "scene_id": "S3",
+      "title": "The Faked Injury",
+      "description": "Inside the dimly lit mine office, Lockwood lies on an old lounge in the middle of the room with his right foot heavily bandaged, gesturing with his hands as he speaks. Chino Zavalla stands respectfully at the threshold of the doorway, wearing his miner's clothes and cap, listening attentively with a polite, stolid expression, and carrying a leather mail-bag across his shoulders. The room contains a desk, a safe, and lantern light casting warm shadows. The visual focus is on the contrast between Lockwood's deceptive posture on the lounge and Chino's trusting stance at the door.",
+      "location": "Inside the mine office",
+      "time": "Late afternoon",
+      "main_event": "Lockwood fakes a foot injury to avoid the gold transport trip.",
+      "visual_focus": "Lockwood lying on the lounge with a bandaged foot while Chino stands at the doorway."
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Telegraph Warning",
+      "description": "Lockwood is hunched over his wooden desk in the dimly lit office, his right knee resting on the chair, intensely reading a paper tape from the brass telegraph key. His face shows sudden alarm and tension, his fists clenched, as his left hand reaches into an open desk drawer to grab his metallic revolver. The background shows the shadowy office interior with the safe and lounge visible. The visual focus is on Lockwood's tense expression and his hand grasping the revolver from the drawer.",
+      "location": "Inside the mine office",
+      "time": "Night",
+      "main_event": "Lockwood receives a telegraph warning about a hold-up and grabs his gun.",
+      "visual_focus": "Lockwood at the desk reading the telegraph tape and reaching for his revolver."
+    },
+    {
+      "scene_id": "S5",
+      "title": "Frantic Ride Through the Redwoods",
+      "description": "Lockwood rides his bronco at a frantic gallop through a dense, pitch-black redwood forest trail at night, leaning forward in the saddle with a desperate expression. He holds the reins tightly in one hand and a quirt in the other, his bandaged foot awkwardly positioned in the stirrup. The background is a wall of impenetrable darkness formed by massive redwood trunks and deep shadows. The visual focus is on the dynamic motion of the horse and Lockwood's desperate, painful ride through the dark forest.",
+      "location": "Mountain trail through the redwood forest",
+      "time": "Night",
+      "main_event": "Lockwood rides desperately to intercept the hold-up.",
+      "visual_focus": "Lockwood galloping his horse through the dark, dense redwood forest."
+    },
+    {
+      "scene_id": "S6",
+      "title": "The Shooting on the Trail",
+      "description": "Lockwood sits on his horse in the deep shadows of the trail, aiming his revolver forward with a tense, focused expression. Twenty yards ahead, Chino Zavalla is on horseback in a patch of gray moonlight, his horse rearing slightly as he is caught off guard. The background features the dark canyon slopes and a faint break in the redwood canopy allowing moonlight to hit the trail. The visual focus is on the tense standoff and the contrast between Lockwood in the shadows and Chino illuminated in the moonlight.",
+      "location": "Mountain trail near Cold Canon",
+      "time": "Night",
+      "main_event": "Lockwood mistakes Chino for the outlaw and shoots him.",
+      "visual_focus": "Lockwood aiming his revolver from the shadows at Chino on horseback in the moonlight."
+    },
+    {
+      "scene_id": "S7",
+      "title": "The Revelation in the Cabin",
+      "description": "Inside the modest, lantern-lit cabin, Lockwood stands supporting the wounded, unconscious Chino Zavalla onto a small bed, his face showing exhaustion and lingering shock. Felice Zavalla stands nearby wrapped in a blanket serape-fashion, her black hair loose, looking at Lockwood with a sudden, unsettling smile of approval and affection. The background shows the simple wooden walls and modest furniture of the cabin. The visual focus is on Felice's disturbing smile and Lockwood's horrified realization as he supports Chino.",
+      "location": "Inside Chino and Felice's cabin",
+      "time": "Night",
+      "main_event": "Lockwood brings the wounded Chino home and realizes Felice's true nature.",
+      "visual_focus": "Lockwood supporting wounded Chino on the bed while Felice watches with a disturbing smile."
+    }
+  ],
+  "entity_cards": {
+    "main_characters": [
+      {
+        "name": "Lockwood",
+        "description": "A young, clean-shaven mine superintendent with a college education, wearing mud-stained boots, practical work clothes, and a gun belt."
+      },
+      {
+        "name": "Felice Zavalla",
+        "description": "A beautiful, slender Mexican-Spanish woman in her early twenties with long black hair, striking green eyes, and a lithe, feline posture."
+      },
+      {
+        "name": "Chino Zavalla",
+        "description": "A stolid, easy-going Mexican mine shift-boss wearing rugged miner's work clothes, a cap, and a leather mail-bag strapped across his shoulders."
+      }
+    ],
+    "supporting_characters": [
+      {
+        "name": "Lockwood's Horse",
+        "description": "A sturdy, dark-coated bronco used by Lockwood for riding the mountain trails, equipped with a leather saddle and bridle."
+      }
+    ],
+    "objects": [
+      {
+        "name": "Smoking Pipe",
+        "description": "A wooden smoking pipe held by Lockwood while he relaxes on the porch."
+      },
+      {
+        "name": "Gold Brick",
+        "description": "A heavy, dun-colored, rough-edged rectangle of gold bullion representing the mine's yield."
+      },
+      {
+        "name": "Mail-bag",
+        "description": "A sturdy leather bag with shoulder straps used by Chino to secretly transport the gold brick."
+      },
+      {
+        "name": "Revolver",
+        "description": "A metallic, six-shooter pistol kept in a desk drawer and later worn on Lockwood's hip."
+      },
+      {
+        "name": "Telegraph Key",
+        "description": "A brass and wood telegraph instrument sitting on Lockwood's office desk used to receive urgent messages."
+      }
+    ]
+  },
+  "entity_relations": [
+    {
+      "source": "Lockwood",
+      "target": "Felice Zavalla",
+      "relation": "infatuated with",
+      "description": "Lockwood is initially deeply infatuated with Felice, but later becomes disgusted by her true nature."
+    },
+    {
+      "source": "Felice Zavalla",
+      "target": "Chino Zavalla",
+      "relation": "married to",
+      "description": "Felice is the wife of Chino, though she views the marriage as an inconvenience."
+    },
+    {
+      "source": "Lockwood",
+      "target": "Chino Zavalla",
+      "relation": "employer of",
+      "description": "Lockwood is the mine superintendent and Chino's direct superior."
+    },
+    {
+      "source": "Lockwood",
+      "target": "Lockwood's Horse",
+      "relation": "rides",
+      "description": "Lockwood rides the bronco to travel along the mountain trails."
+    },
+    {
+      "source": "Chino Zavalla",
+      "target": "Mail-bag",
+      "relation": "carries",
+      "description": "Chino carries the mail-bag strapped across his shoulders to transport the gold."
+    },
+    {
+      "source": "Mail-bag",
+      "target": "Gold Brick",
+      "relation": "contains",
+      "description": "The mail-bag is used to secretly hide and carry the heavy gold brick."
+    },
+    {
+      "source": "Lockwood",
+      "target": "Revolver",
+      "relation": "owns",
+      "description": "Lockwood owns the revolver, keeping it in his desk and using it for protection."
+    },
+    {
+      "source": "Lockwood",
+      "target": "Smoking Pipe",
+      "relation": "uses",
+      "description": "Lockwood uses the smoking pipe to relax while sitting on the porch."
+    },
+    {
+      "source": "Lockwood",
+      "target": "Telegraph Key",
+      "relation": "uses",
+      "description": "Lockwood uses the telegraph key to receive and decode urgent messages at his desk."
+    }
+  ],
+  "scene_entity_matrix": {
+    "S1": {
+      "main_characters": [
+        "Lockwood"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Smoking Pipe"
+      ],
+      "entity_actions": {
+        "Lockwood": "sitting in a tilted chair, smoking his pipe, looking out over the canyon",
+        "Smoking Pipe": "held in Lockwood's hand, emitting a wavering blue wreath of smoke"
+      },
+      "spatial_layout": "Lockwood is seated on the porch railing, facing outward toward the canyon.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Smoking Pipe"
+      ]
+    },
+    "S2": {
+      "main_characters": [
+        "Lockwood",
+        "Felice Zavalla"
+      ],
+      "supporting_characters": [
+        "Lockwood's Horse"
+      ],
+      "objects": [],
+      "entity_actions": {
+        "Lockwood": "sitting atop the horse, looking down at Felice",
+        "Felice Zavalla": "standing beside the horse's head, looking up at Lockwood",
+        "Lockwood's Horse": "standing still on the dirt road"
+      },
+      "spatial_layout": "Lockwood is mounted on the horse in the center, with Felice standing on the ground right next to the horse's head.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Felice Zavalla",
+        "Lockwood's Horse"
+      ]
+    },
+    "S3": {
+      "main_characters": [
+        "Lockwood",
+        "Chino Zavalla"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Mail-bag"
+      ],
+      "entity_actions": {
+        "Lockwood": "lying on the lounge with a bandaged foot, gesturing while speaking",
+        "Chino Zavalla": "standing respectfully at the doorway, listening, with the mail-bag strapped across his shoulders",
+        "Mail-bag": "strapped across Chino's shoulders"
+      },
+      "spatial_layout": "Lockwood is on the lounge in the center of the room, while Chino stands at the threshold of the door in the background.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Chino Zavalla",
+        "Mail-bag"
+      ]
+    },
+    "S4": {
+      "main_characters": [
+        "Lockwood"
+      ],
+      "supporting_characters": [],
+      "objects": [
+        "Telegraph Key",
+        "Revolver"
+      ],
+      "entity_actions": {
+        "Lockwood": "hunched over the desk, reading the telegraph tape, reaching into the drawer for the revolver",
+        "Telegraph Key": "sitting on the desk, dispensing the paper tape",
+        "Revolver": "being grasped by Lockwood's hand inside the open drawer"
+      },
+      "spatial_layout": "Lockwood is at the desk in the foreground, with the telegraph key on the desk surface and the revolver inside the drawer below.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Telegraph Key",
+        "Revolver"
+      ]
+    },
+    "S5": {
+      "main_characters": [
+        "Lockwood"
+      ],
+      "supporting_characters": [
+        "Lockwood's Horse"
+      ],
+      "objects": [],
+      "entity_actions": {
+        "Lockwood": "riding at a frantic gallop, leaning forward, holding the reins and quirt",
+        "Lockwood's Horse": "galloping at full speed through the dark forest"
+      },
+      "spatial_layout": "Lockwood is mounted on the horse in the center of the frame, moving forward along the dark trail.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Lockwood's Horse"
+      ]
+    },
+    "S6": {
+      "main_characters": [
+        "Lockwood",
+        "Chino Zavalla"
+      ],
+      "supporting_characters": [
+        "Lockwood's Horse"
+      ],
+      "objects": [
+        "Revolver"
+      ],
+      "entity_actions": {
+        "Lockwood": "sitting on his horse in the shadows, aiming his revolver forward",
+        "Chino Zavalla": "riding his horse in the moonlight, caught off guard",
+        "Lockwood's Horse": "standing still in the deep shadows",
+        "Revolver": "held in Lockwood's outstretched hand, aimed at Chino"
+      },
+      "spatial_layout": "Lockwood is in the dark foreground on the left, aiming across the trail toward Chino, who is illuminated by moonlight in the background on the right.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Chino Zavalla",
+        "Lockwood's Horse",
+        "Revolver"
+      ]
+    },
+    "S7": {
+      "main_characters": [
+        "Lockwood",
+        "Felice Zavalla",
+        "Chino Zavalla"
+      ],
+      "supporting_characters": [],
+      "objects": [],
+      "entity_actions": {
+        "Lockwood": "standing and supporting Chino's unconscious body onto the bed, looking horrified",
+        "Felice Zavalla": "standing nearby wrapped in a blanket, smiling approvingly at Lockwood",
+        "Chino Zavalla": "unconscious and bleeding, being laid onto the bed"
+      },
+      "spatial_layout": "Lockwood and Chino are at the bed in the center-right, while Felice stands a few feet away on the left, watching them.",
+      "must_keep_consistent": [
+        "Lockwood",
+        "Felice Zavalla",
+        "Chino Zavalla"
+      ]
+    }
+  }
+}

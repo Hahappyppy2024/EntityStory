@@ -1,0 +1,86 @@
+Analyze the following complete story and build a compact Structured Entity Memory.
+
+Story:
+{story_text}
+
+Return valid JSON with exactly this structure:
+
+{{
+"scene_structure": [
+{{
+"scene_id": "S1",
+"title": "",
+"description": "",
+"location": "",
+"time": "",
+"main_event": "",
+"visual_focus": ""
+}}
+],
+"entity_cards": {{
+"main_characters": [
+{{"name": "", "description": ""}}
+],
+"supporting_characters": [
+{{"name": "", "description": ""}}
+],
+"objects": [
+{{"name": "", "description": ""}}
+]
+}},
+"entity_relations": [
+{{
+"source": "",
+"target": "",
+"relation": "",
+"description": ""
+}}
+],
+"scene_entity_matrix": {{
+"S1": {{
+"main_characters": [],
+"supporting_characters": [],
+"objects": [],
+"entity_actions": {{}},
+"spatial_layout": "",
+"must_keep_consistent": []
+}}
+}}
+}}
+
+Requirements:
+
+1. Analyze the complete story first and establish one canonical identity for every recurring entity.
+
+2. Divide the story into visually coherent scenes. Each scene must represent one meaningful moment that can be generated as one image. Do not split sentence by sentence or force a fixed scene count.
+
+3. Write each scene description in 2–4 concise sentences. For every visible entity, include:
+
+* canonical name;
+* human category, species, or object category;
+* essential stable visual attributes;
+* current action or visible state;
+* relevant spatial relationships.
+
+Also include the setting, important background, and visual focus.
+
+Do not refer to an entity only by name. Repeat the same brief identity phrase when it reappears so each scene description can be used independently.
+
+4. Entity-card descriptions must each be one concise sentence:
+
+* main characters: human category, role, supported appearance, clothing, and identity cues;
+* supporting characters: species, role or relationship, supported appearance, and identity cues;
+* objects: object category, supported appearance or material, function, and related entity.
+
+5. Include only visually useful entity relations. Use canonical names exactly.
+
+6. In scene_entity_matrix:
+
+* list only entities visible in that scene;
+* give each listed entity a specific action or state;
+* describe their relative positions;
+* list recurring entities requiring cross-scene consistency.
+
+7. Preserve explicit story information. Infer only coarse categories strongly supported by pronouns, kinship terms, or explicit nouns. Do not invent gender, age, breed, color, clothing, ethnicity, or physical features.
+
+8. Use identical entity names across all fields and return JSON only.

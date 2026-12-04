@@ -1,0 +1,19 @@
+Authoritative scene description:
+{scene_description}
+
+Initial generation prompt:
+{initial_prompt}
+
+Consolidated editing operation for this refinement round:
+{operation_description}
+
+Verifier feedback about the current candidate:
+{verification_feedback}
+
+Additional user constraints:
+{user_constraints}
+
+Visual style to preserve:
+{style_description}
+
+Create one self-contained one-pass image-editing instruction. Use the initial prompt as the global scene specification, and combine all required corrections into a single edit request. Prioritize missing or wrong main characters first, then supporting characters, key objects, extra entities, and minor attribute fixes. Describe targets and locations precisely, use existing body parts for held-object edits, preserve correct content explicitly, and prevent duplicated or malformed anatomy. Return only the final editing instruction.

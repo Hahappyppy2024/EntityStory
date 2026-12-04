@@ -1,0 +1,72 @@
+{
+  "story": "3204_Short-stories-Dorothy-Parker-A-Telephone-Call",
+  "story_id": "3204_Short-stories-Dorothy-Parker-A-Telephone-Call",
+  "status": "memory_completed",
+  "scenes": [
+    {
+      "scene_id": "S1",
+      "title": "Pleading for the Call",
+      "description": "A young, anxious woman sits in a dimly lit 1930s living room, her hands tightly clasped in prayer and her eyes squeezed shut in desperate pleading. A shiny black vintage rotary telephone sits on a small wooden table right in front of her. The visual focus is on her tense facial expression and her hands, with the black telephone sharply in focus in the foreground, highlighting her obsessive wait.",
+      "location": "1930s apartment living room",
+      "time": "Evening, shortly after 7:00 PM",
+      "main_event": "The woman prays desperately for the telephone to ring.",
+      "visual_focus": "The woman's clasped hands and tense face, with the black telephone in the foreground."
+    },
+    {
+      "scene_id": "S2",
+      "title": "Checking the Time",
+      "description": "The woman stands near a mantelpiece, staring intently at a traditional analog clock that clearly shows the time as ten minutes past seven. Her posture is rigid, and her face shows a mix of disappointment and rising panic. The living room is softly lit by a lamp, casting shadows that emphasize her anxious expression, with the clock as the central visual focus.",
+      "location": "1930s apartment living room",
+      "time": "Evening, 7:10 PM",
+      "main_event": "The woman looks at the clock and realizes he is over two hours late.",
+      "visual_focus": "The clock face showing 7:10 and the woman's anxious, staring eyes."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Pleading to the Heavens",
+      "description": "The woman looks upward toward the ceiling with a desperate, tearful expression, her hands reaching out slightly as if begging an unseen deity. The background features a subtle, dreamlike visual overlay of a glowing, white-bearded God sitting on a cloudy throne, representing her internal prayer. The lighting is dramatic, with a soft, ethereal glow from above contrasting with the dim room.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman prays to God, imagining Him on a throne in the clouds.",
+      "visual_focus": "The woman's tearful, upturned face and the ethereal, imagined glow of the heavenly throne above."
+    },
+    {
+      "scene_id": "S4",
+      "title": "Anger at the Telephone",
+      "description": "The woman leans aggressively close to the shiny black rotary telephone, her face twisted in a scowl of intense anger and frustration. She glares at the device as if it were a living enemy, her hands hovering near it as if she wants to smash it. The lighting highlights the smug, shiny surface of the black phone and the fierce, resentful expression on her face.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman becomes furious at the telephone for not ringing.",
+      "visual_focus": "The woman's angry, glaring face inches away from the shiny black telephone."
+    },
+    {
+      "scene_id": "S5",
+      "title": "Hiding the Clock",
+      "description": "The woman walks through a doorway into a dimly lit bedroom, carrying the analog clock in her hands to hide it from her view. She looks over her shoulder back toward the living room, where the black telephone sits on the table in the background. Her expression is conflicted, trying to distract herself but still drawn to the phone, with the spatial depth emphasizing the distance between her and the telephone.",
+      "location": "Doorway between living room and bedroom",
+      "time": "Evening",
+      "main_event": "The woman moves the clock to the bedroom to stop herself from checking the time.",
+      "visual_focus": "The woman holding the clock in the foreground, looking back at the telephone in the distant living room."
+    },
+    {
+      "scene_id": "S6",
+      "title": "Failing to Read",
+      "description": "The woman sits in an armchair holding an open hardcover book, but her eyes are unfocused and staring blankly past the pages. The black telephone is visible on the table in the background, dominating her attention despite her attempt to read. The room is quiet and still, with soft lamp light illuminating the book and her distracted, melancholic face.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman tries to read a book to distract herself but cannot stop thinking about the phone.",
+      "visual_focus": "The open book in her lap and her blank, distracted stare directed toward the background telephone."
+    },
+    {
+      "scene_id": "S7",
+      "title": "Counting to Five Hundred",
+      "description": "The woman sits close to the small table, counting on her fingers with a slow, deliberate motion, her eyes locked intensely on the black telephone. Her face shows a fragile mix of hope and despair, bargaining with herself as she counts by fives. The visual focus is on her counting fingers and the silent, shiny black telephone, capturing the agonizing tension of her final wait.",
+      "location": "1930s apartment living room",
+      "time": "Evening",
+      "main_event": "The woman counts to five hundred by fives, promising to call him if he doesn't call her first.",
+      "visual_focus": "The woman's counting fingers and her intense, unblinking stare at the silent telephone."
+    }
+  ],
+  "memory_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3204_Short-stories-Dorothy-Parker-A-Telephone-Call\\01_memory_architect\\entity_memory.json",
+  "scene_structure_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3204_Short-stories-Dorothy-Parker-A-Telephone-Call\\scene_structure.json"
+}

@@ -1,0 +1,81 @@
+{
+  "story": "3201_Chekhov-Anton-An-Actors-End-short-stories",
+  "story_id": "3201_Chekhov-Anton-An-Actors-End-short-stories",
+  "status": "memory_completed",
+  "scenes": [
+    {
+      "scene_id": "S1",
+      "title": "Shtchiptsov in Despair",
+      "description": "Shtchiptsov, a tall and thick-set old man, sits on a simple hotel bed propping his head on his fists in deep thought. His face is strikingly pale with dark smudges of stage paint under his eyes, and he has removed his theatrical beard. The dimly lit room emphasizes his physical exhaustion and profound despair as he stares blankly at the floor.",
+      "location": "Hotel room",
+      "time": "Afternoon",
+      "main_event": "Shtchiptsov sits in silent thought after his quarrel.",
+      "visual_focus": "Shtchiptsov's pale face with stage paint smudges and his exhausted posture."
+    },
+    {
+      "scene_id": "S2",
+      "title": "Sigaev's Medicine",
+      "description": "Sigaev, a fussy comic actor, stands beside the bed holding a small glass bottle of castor oil to Shtchiptsov's mouth. Shtchiptsov remains seated on the bed, looking strikingly pale with drops of sweat on his forehead and dark paint smudges under his lustreless eyes. The room is filled with a tense atmosphere as Sigaev leans in with a concerned, fluttering expression to force the medicine.",
+      "location": "Hotel room",
+      "time": "Afternoon",
+      "main_event": "Sigaev forces castor oil on the sick Shtchiptsov.",
+      "visual_focus": "Sigaev holding the castor-oil bottle to Shtchiptsov's mouth."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Brama-Glinsky at the Window",
+      "description": "Brama-Glinsky, an unkempt actor wearing prunella boots and a single glove, stands by the window smoking a cigar and gazing out at a dreary waste with a grey fence and dark factory. Shtchiptsov sits motionless on the bed in the shadowy background, his huge figure looking crushed and flattened in the evening dusk. The visual focus is on Brama-Glinsky's stylish yet disheveled silhouette against the bleak, lifeless window view.",
+      "location": "Hotel room",
+      "time": "Evening",
+      "main_event": "Brama-Glinsky looks out the window while Shtchiptsov sits silently.",
+      "visual_focus": "Brama-Glinsky's silhouette against the dreary window view."
+    },
+    {
+      "scene_id": "S4",
+      "title": "Tucking In",
+      "description": "Brama-Glinsky leans over the bed, carefully tucking Shtchiptsov under a heavy quilt and a thick overcoat to induce perspiration. Shtchiptsov sits on the edge of the bed like an automaton, his face blank and exhausted after mechanically drinking from a brandy bottle and a castor-oil bottle placed on the nearby table. The warm, dim lighting of the hotel room highlights the contrast between Brama-Glinsky's active care and Shtchiptsov's lifeless compliance.",
+      "location": "Hotel room",
+      "time": "Night",
+      "main_event": "Brama-Glinsky puts Shtchiptsov to bed after giving him brandy and oil.",
+      "visual_focus": "Brama-Glinsky tucking the quilt and overcoat around Shtchiptsov."
+    },
+    {
+      "scene_id": "S5",
+      "title": "Sleepless Night",
+      "description": "Shtchiptsov lies completely motionless in his bed, covered by the heavy quilt and overcoat, staring with open eyes at the dark ceiling. The pale light of the moon shines through the window, illuminating his pale, sweating face and casting long shadows across the sparse hotel room. The image captures his sleepless agony and silent longing in the quiet, shadowy atmosphere of the night.",
+      "location": "Hotel room",
+      "time": "Night",
+      "main_event": "Shtchiptsov lies awake staring at the moon.",
+      "visual_focus": "Shtchiptsov's pale face illuminated by moonlight in the dark room."
+    },
+    {
+      "scene_id": "S6",
+      "title": "Zhukov's Hysterical Visit",
+      "description": "Zhukov, the hysterical theatre manager, leans over Shtchiptsov's bed, kissing him and talking animatedly with a cackling, overly affectionate expression. Shtchiptsov lies silently under the quilt, looking weak, unresponsive, and strikingly pale in the bright morning light. The visual focus is on Zhukov's dramatic, exaggerated gestures contrasting with Shtchiptsov's still, crushed physical state.",
+      "location": "Hotel room",
+      "time": "Morning",
+      "main_event": "Zhukov visits and dramatically declares his affection.",
+      "visual_focus": "Zhukov's animated expression and gestures over the bed."
+    },
+    {
+      "scene_id": "S7",
+      "title": "Rigoletto's Treatment",
+      "description": "Rigoletto, the company hairdresser, leans over Shtchiptsov's bare, broad chest, deliberately applying glass suction cups from his open parcel of flasks. Shtchiptsov lies passively on the bed, his chest marked with crimson blood from the cups, while Rigoletto works with a tender, sympathetic expression. The medical paraphernalia and the stark contrast of the red blood against pale skin form the grim visual focus of the scene.",
+      "location": "Hotel room",
+      "time": "Day",
+      "main_event": "Rigoletto applies suction cups to Shtchiptsov's chest.",
+      "visual_focus": "The glass suction cups and crimson blood on Shtchiptsov's bare chest."
+    },
+    {
+      "scene_id": "S8",
+      "title": "The Final Moments",
+      "description": "Sigaev sits beside the bed, gesturing soothingly and talking in a distracted, comforting manner to his dying friend. Shtchiptsov lies in a terrible condition, breathing in gasps and convulsively crushing the crumpled quilt in his hands while his eyes stray over the ceiling. The somber lighting and Shtchiptsov's desperate, weak grip on the bedding emphasize the tragic finality of the moment.",
+      "location": "Hotel room",
+      "time": "Morning",
+      "main_event": "Sigaev tries to comfort Shtchiptsov as he dies.",
+      "visual_focus": "Shtchiptsov's hands convulsively crushing the crumpled quilt."
+    }
+  ],
+  "memory_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3201_Chekhov-Anton-An-Actors-End-short-stories\\01_memory_architect\\entity_memory.json",
+  "scene_structure_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3201_Chekhov-Anton-An-Actors-End-short-stories\\scene_structure.json"
+}

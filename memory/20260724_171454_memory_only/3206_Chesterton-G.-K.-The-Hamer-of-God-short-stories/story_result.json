@@ -1,0 +1,54 @@
+{
+  "story": "3206_Chesterton-G.-K.-The-Hamer-of-God-short-stories",
+  "story_id": "3206_Chesterton-G_-K_-The-Hamer-of-God-short-stories",
+  "status": "memory_completed",
+  "scenes": [
+    {
+      "scene_id": "S1",
+      "title": "Dawn at the Crossway",
+      "description": "In the silver and leaden light of dawn, the devout curate Wilfred Bohun, dressed in austere black clerical clothes, stands at a cobbled crossway facing his dissolute elder brother, Colonel Norman Bohun. Norman is lounging outside the village inn in evening dress, a pale yellow coat, and an incongruous bright green broad-brimmed hat. The tall spire of the village church looms in the background, while the red fires of the blacksmith's smithy glow nearby. The visual focus is on the stark contrast between the two brothers' attire and demeanors.",
+      "location": "Cobbled crossway between the church, smithy, and inn",
+      "time": "Dawn",
+      "main_event": "The two brothers meet and exchange tense words at the start of the day.",
+      "visual_focus": "The stark visual contrast between Wilfred's austere black clerical clothes and Norman's eccentric evening dress and green hat."
+    },
+    {
+      "scene_id": "S2",
+      "title": "The Idiot in the Church",
+      "description": "Inside the cool, shadowy twilight of the tall Gothic church, Wilfred Bohun stands frozen in surprise near the doorway as the village idiot, Mad Joe, hastily rises from a kneeling position. Mad Joe is a strong, slouching lad with a heavy white face, dark straight hair, and an open mouth, looking blankly ahead. Sunlight streams through the doorway, illuminating the dust and the colorful blue stained-glass window depicting an angel with lilies in the background. The focus is on Wilfred's shocked expression and Mad Joe's vacant, moon-calf countenance.",
+      "location": "Inside the village church",
+      "time": "Early morning",
+      "main_event": "Wilfred discovers the village idiot praying inside the empty church.",
+      "visual_focus": "Wilfred's shocked expression contrasting with Mad Joe's vacant face in the shadowy, stained-glass-lit church interior."
+    },
+    {
+      "scene_id": "S3",
+      "title": "Pennies for the Idiot",
+      "description": "Outside the church in the bright morning sunshine, Colonel Norman Bohun stands laughing cruelly as he tosses pennies toward the open mouth of Mad Joe. Norman's deep-set eyes gleam with malicious amusement, and his bright green hat stands out against the rustic village background. Mad Joe stands slouching with his mouth wide open, oblivious to the mockery. Wilfred Bohun watches from the shadowed church doorway, his face showing deep distress and disapproval.",
+      "location": "Outside the church doorway",
+      "time": "Morning",
+      "main_event": "Colonel Norman cruelly mocks Mad Joe by throwing pennies at him.",
+      "visual_focus": "Norman's cruel amusement and Mad Joe's oblivious, open-mouthed stance in the bright sunlight."
+    },
+    {
+      "scene_id": "S4",
+      "title": "The Smithy Yard Tragedy",
+      "description": "In the sunlit yard of the smithy, the lifeless body of Colonel Norman Bohun lies spread-eagled on the ground in his evening dress, his skull horribly smashed and his bright green hat shattered nearby. A small, light iron hammer stained with blood and yellow hair lies close to the corpse. Wilfred Bohun stands pale and trembling, while the gigantic blacksmith Simeon Barnes, with his dark chin beard and deep sinister eyes, stands motionless holding a large hammer. In the background, the magnificent red-haired Mrs. Barnes sobs on a bench, and the short, stolid Father Brown calmly examines the small murder weapon.",
+      "location": "The blacksmith's yard",
+      "time": "Mid-morning",
+      "main_event": "The aftermath of the murder as the villagers and investigators gather around the corpse.",
+      "visual_focus": "The shattered green hat and the small bloody hammer next to the corpse, surrounded by the reacting villagers."
+    },
+    {
+      "scene_id": "S5",
+      "title": "The Tower Confession",
+      "description": "High up on the dizzying stone balcony of the church tower, Wilfred Bohun and Father Brown stand against the vast, sunlit plain dotted with distant villages. Wilfred is in a state of febrile agitation, leaning dangerously over the stone parapet as if to throw himself into the void, while the calm and sturdy Father Brown firmly grabs him by the collar to pull him back. The monstrous, foreshortened Gothic stonework of the church plunges downward beneath them, emphasizing the terrifying height. The visual focus is on the intense psychological confrontation and the dramatic vertical perspective of the drop.",
+      "location": "The high stone balcony of the church tower",
+      "time": "Late morning",
+      "main_event": "Father Brown confronts Wilfred with the truth of the murder and stops him from jumping.",
+      "visual_focus": "The intense physical and psychological struggle on the high parapet, with the dizzying vertical drop of the Gothic stonework below."
+    }
+  ],
+  "memory_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3206_Chesterton-G.-K.-The-Hamer-of-God-short-stories\\01_memory_architect\\entity_memory.json",
+  "scene_structure_path": "D:\\pycharm_projects\\AAAI2027\\experiment_results\\20260724_171454_memory_only\\3206_Chesterton-G.-K.-The-Hamer-of-God-short-stories\\scene_structure.json"
+}

@@ -1,0 +1,17 @@
+Ordered operation:
+{operation}
+
+Current candidate:
+{candidate}
+
+Prompt Engineer output:
+{prompt}
+
+User input:
+{user_input}
+
+Available tools:
+{available_tools}
+
+Select one concrete tool. Do not rewrite the prompt or operation.
+Return JSON only.
