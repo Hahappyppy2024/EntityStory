@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_049",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 49,
+    "num_subjects": 2,
+    "original_character_indices": [
+      4,
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, sleek Siamese cat, with piercing blue eyes.",
+      "subject_detection_keywords": "cat siamese book",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 4,
+      "character_short_prompt": "siamese cat lounging on a book"
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper pocket",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "pocket"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    }
+  ],
+  "scene": {
+    "prompt": "A Siamese cat lounges atop an open book next to a dapper bearded man in a suit, who is checking the time on his elegant pocket watch.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      [
+        "man",
+        "dapper",
+        "pocket"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

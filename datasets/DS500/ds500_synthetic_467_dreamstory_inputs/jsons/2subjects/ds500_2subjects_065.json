@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_065",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 65,
+    "num_subjects": 2,
+    "original_character_indices": [
+      8,
+      9
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, long-haired white cat with piercing emerald eyes, wearing a tiny, sparkling blue collar.",
+      "subject_detection_keywords": "cat white blue",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "white",
+        "blue"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 8,
+      "character_short_prompt": "white cat with blue collar"
+    },
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    }
+  ],
+  "scene": {
+    "prompt": "A portly chef wearing a white hat is sitting in a cozy kitchen, smiling as he gently feeds a white cat with a blue collar some gourmet cat food.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "white",
+        "blue"
+      ],
+      [
+        "chef",
+        "portly",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

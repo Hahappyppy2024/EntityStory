@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_034",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 34,
+    "num_subjects": 2,
+    "original_character_indices": [
+      13,
+      14
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain eye",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain",
+        "eye"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog wearing a red superhero cape stands heroically beside a pirate captain with an eye patch and a hook, on a sandy beach with a treasure chest between them.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "red"
+      ],
+      [
+        "pirate",
+        "captain",
+        "eye"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

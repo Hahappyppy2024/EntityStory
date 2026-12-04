@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_033",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 33,
+    "num_subjects": 1,
+    "original_character_indices": [
+      66
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Boxer",
+      "prompt": "A gritty boxer, gloves raised, weaving and dodging, eyes fierce with the will to win.",
+      "subject_detection_keywords": "boxer determined",
+      "word_token_idx": {},
+      "subject_word": [
+        "boxer",
+        "determined"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 66,
+      "character_short_prompt": "Determined boxer"
+    }
+  ],
+  "scene": {
+    "prompt": "A determined boxer, muscles tense, stands in a dimly lit gym, fists wrapped, staring intently at a heavy punching bag, ready to strike. Sweat beads on his forehead, reflecting his focus and resolve.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boxer",
+        "determined"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

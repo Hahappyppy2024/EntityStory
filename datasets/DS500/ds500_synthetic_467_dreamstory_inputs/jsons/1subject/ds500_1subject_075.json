@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_075",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 75,
+    "num_subjects": 1,
+    "original_character_indices": [
+      56
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Florist",
+      "prompt": "A creative florist, arranging a bouquet of colorful flowers, scissors in hand, lost in the fragrance.",
+      "subject_detection_keywords": "florist scissors arranging",
+      "word_token_idx": {},
+      "subject_word": [
+        "florist",
+        "scissors",
+        "arranging"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 56,
+      "character_short_prompt": "A creative florist with scissors."
+    }
+  ],
+  "scene": {
+    "prompt": "A florist with an apron full of colorful flowers, holding scissors delicately, arranging a vibrant bouquet on a wooden table.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "florist",
+        "scissors",
+        "arranging"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

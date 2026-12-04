@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_104",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 104,
+    "num_subjects": 1,
+    "original_character_indices": [
+      79
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Peasant",
+      "prompt": "A humble peasant, clothes patched and worn, tending to her garden, a smile of simple contentment on her face.",
+      "subject_detection_keywords": "peasant humble woman",
+      "word_token_idx": {},
+      "subject_word": [
+        "peasant",
+        "humble",
+        "woman"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 79,
+      "character_short_prompt": "humble peasant woman with a garden"
+    }
+  ],
+  "scene": {
+    "prompt": "A humble peasant woman, in a sunlit garden, tending to vibrant vegetables with a backdrop of blooming flowers.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "peasant",
+        "humble",
+        "woman"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

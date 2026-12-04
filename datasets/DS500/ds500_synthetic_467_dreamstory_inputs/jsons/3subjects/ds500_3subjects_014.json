@@ -1,0 +1,81 @@
+{
+  "test_case_name": "ds500_3subjects_014",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 14,
+    "num_subjects": 3,
+    "original_character_indices": [
+      2,
+      9,
+      14
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    }
+  ],
+  "scene": {
+    "prompt": "A mischievous boy with a slingshot teams up with a portly chef and a pirate captain on a sandy beach, cooking over a fire as the sun sets, with the pirate's ship anchored in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "chef",
+        "portly"
+      ],
+      [
+        "pirate",
+        "captain"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

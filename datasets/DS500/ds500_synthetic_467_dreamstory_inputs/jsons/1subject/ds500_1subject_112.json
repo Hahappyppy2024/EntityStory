@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_112",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 112,
+    "num_subjects": 1,
+    "original_character_indices": [
+      105
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Judge",
+      "prompt": "A stern judge, gavel in hand, eyes piercing through spectacles, weighing justice with an unwavering resolve.",
+      "subject_detection_keywords": "judge stern gavel",
+      "word_token_idx": {},
+      "subject_word": [
+        "judge",
+        "stern",
+        "gavel"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 105,
+      "character_short_prompt": "Stern judge with gavel."
+    }
+  ],
+  "scene": {
+    "prompt": "A stern judge, wielding a gavel, sits at a high bench, peering over spectacles in a courtroom, poised to deliver a decisive verdict.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "judge",
+        "stern",
+        "gavel"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_035",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 35,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A bustling antique shop, with shelves crammed with curiosities and treasures from the past.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

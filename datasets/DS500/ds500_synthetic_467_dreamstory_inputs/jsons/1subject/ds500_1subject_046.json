@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_046",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 46,
+    "num_subjects": 1,
+    "original_character_indices": [
+      77
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "King",
+      "prompt": "A wise king, beard streaked with gray, sitting on a golden throne, a crown resting heavily on his brow.",
+      "subject_detection_keywords": "king wise aging",
+      "word_token_idx": {},
+      "subject_word": [
+        "king",
+        "wise",
+        "aging"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 77,
+      "character_short_prompt": "Wise, aging king on golden throne."
+    }
+  ],
+  "scene": {
+    "prompt": "A wise, aging king with a silver beard sits majestically on a golden throne, adorned in royal robes, holding a scepter, in a grand, opulently decorated throne room.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "king",
+        "wise",
+        "aging"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

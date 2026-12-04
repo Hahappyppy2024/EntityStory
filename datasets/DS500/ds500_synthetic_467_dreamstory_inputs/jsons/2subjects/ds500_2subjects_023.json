@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_023",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 23,
+    "num_subjects": 2,
+    "original_character_indices": [
+      2,
+      9
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    }
+  ],
+  "scene": {
+    "prompt": "A mischievous boy with a slingshot hides behind a tree, aiming at a portly chef who is unaware, focused on tasting a soup from a large pot, wearing a white chef's hat in a sunny outdoor market setting.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "chef",
+        "portly",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

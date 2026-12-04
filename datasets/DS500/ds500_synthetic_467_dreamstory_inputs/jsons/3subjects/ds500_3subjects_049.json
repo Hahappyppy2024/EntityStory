@@ -1,0 +1,85 @@
+{
+  "test_case_name": "ds500_3subjects_049",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 49,
+    "num_subjects": 3,
+    "original_character_indices": [
+      7,
+      10,
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "woman",
+      "prompt": "A tall, graceful woman with silver-streaked ebony hair, wearing a sleek, red evening gown and a mysterious smile.",
+      "subject_detection_keywords": "woman elegant red",
+      "word_token_idx": {},
+      "subject_word": [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 7,
+      "character_short_prompt": "elegant woman in red evening gown."
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    }
+  ],
+  "scene": {
+    "prompt": "An elegant woman in a red gown converses with a bearded pirate sporting a wooden leg, while a dapper man with a beard and pocket watch observes intently, standing beside a grand fireplace in a luxuriously decorated 18th-century drawing room.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      [
+        "man",
+        "dapper",
+        "beard"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

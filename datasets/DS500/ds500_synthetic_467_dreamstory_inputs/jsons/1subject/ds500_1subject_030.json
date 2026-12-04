@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_030",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 30,
+    "num_subjects": 1,
+    "original_character_indices": [
+      24
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Vampire",
+      "prompt": "A charismatic vampire in a velvet cape, with fangs revealed, under the glow of the full moon.",
+      "subject_detection_keywords": "vampire charismatic velvet",
+      "word_token_idx": {},
+      "subject_word": [
+        "vampire",
+        "charismatic",
+        "velvet"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 24,
+      "character_short_prompt": "Charismatic vampire in velvet cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A charismatic vampire in a velvet cape stands under a full moon, his piercing gaze and sharp fangs gleaming in the moonlight, exuding an aura of mystery and allure.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "vampire",
+        "charismatic",
+        "velvet"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

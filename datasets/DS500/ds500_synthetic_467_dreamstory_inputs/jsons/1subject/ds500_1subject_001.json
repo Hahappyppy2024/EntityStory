@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_001",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 1,
+    "num_subjects": 1,
+    "original_character_indices": [
+      16
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Detective",
+      "prompt": "A shrewd detective in a trench coat and fedora, magnifying glass in hand, examining a clue.",
+      "subject_detection_keywords": "detective trench coat",
+      "word_token_idx": {},
+      "subject_word": [
+        "detective",
+        "trench",
+        "coat"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 16,
+      "character_short_prompt": "Detective with trench coat and fedora"
+    }
+  ],
+  "scene": {
+    "prompt": "A detective in a trench coat and fedora stands under a dim streetlight, peering through a magnifying glass, with a foggy cityscape in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "detective",
+        "trench",
+        "coat"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

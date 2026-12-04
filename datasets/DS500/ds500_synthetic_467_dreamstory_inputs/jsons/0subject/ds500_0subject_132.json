@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_132",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 132,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A wild west town at high noon, empty streets with saloon doors swinging in the wind.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

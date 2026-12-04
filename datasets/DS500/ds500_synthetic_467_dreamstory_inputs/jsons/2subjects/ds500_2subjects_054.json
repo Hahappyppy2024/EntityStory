@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_054",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 54,
+    "num_subjects": 2,
+    "original_character_indices": [
+      5,
+      8
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, long-haired white cat with piercing emerald eyes, wearing a tiny, sparkling blue collar.",
+      "subject_detection_keywords": "cat white blue",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "white",
+        "blue"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 8,
+      "character_short_prompt": "white cat with blue collar"
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog joyfully catches a frisbee in mid-air while a white cat with a blue collar watches intently from the side, both surrounded by a lush green park.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      [
+        "cat",
+        "white",
+        "blue"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_000",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 0,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A serene lake at sunset, with a wooden dock extending into the water and a canoe tied to the side.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

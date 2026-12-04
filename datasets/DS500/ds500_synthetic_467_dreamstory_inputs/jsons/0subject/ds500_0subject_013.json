@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_013",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 13,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A vast desert under a star-filled night sky, a single cactus silhouette against the moon.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

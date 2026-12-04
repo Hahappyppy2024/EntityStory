@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_010",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 10,
+    "num_subjects": 1,
+    "original_character_indices": [
+      85
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Warrior",
+      "prompt": "A fierce warrior, painted for battle, wielding a double-edged axe, shouting a war cry, leading the charge.",
+      "subject_detection_keywords": "warrior painted axe",
+      "word_token_idx": {},
+      "subject_word": [
+        "warrior",
+        "painted",
+        "axe"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 85,
+      "character_short_prompt": "Painted warrior with axe."
+    }
+  ],
+  "scene": {
+    "prompt": "A painted warrior wielding an axe, stands amidst a misty forest, his face marked with bold tribal patterns, ready for battle.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "warrior",
+        "painted",
+        "axe"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

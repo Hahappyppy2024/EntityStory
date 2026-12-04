@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_143",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 143,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A traditional Chinese garden in the mist, with pagodas, moon gates, and dragon sculptures beside a tranquil pond.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

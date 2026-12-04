@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_076",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 76,
+    "num_subjects": 1,
+    "original_character_indices": [
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Mermaid",
+      "prompt": "A mystical mermaid with iridescent scales and flowing hair, perched on a rock at sea.",
+      "subject_detection_keywords": "mermaid mystical iridescent",
+      "word_token_idx": {},
+      "subject_word": [
+        "mermaid",
+        "mystical",
+        "iridescent"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "Mystical mermaid with iridescent scales"
+    }
+  ],
+  "scene": {
+    "prompt": "A mystical mermaid with iridescent scales lounges on a rock, her tail shimmering under the moonlight, as she combs her long, flowing hair by the serene ocean.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "mermaid",
+        "mystical",
+        "iridescent"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

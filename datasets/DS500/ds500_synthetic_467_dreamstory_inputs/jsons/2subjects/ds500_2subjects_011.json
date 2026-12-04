@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_011",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 11,
+    "num_subjects": 2,
+    "original_character_indices": [
+      2,
+      12
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An aristocratic, fluffy white cat with piercing blue eyes, wearing a tiny, sophisticated monocle and a royal blue bow tie.",
+      "subject_detection_keywords": "cat aristocratic white",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "aristocratic white cat with monocle and bow tie."
+    }
+  ],
+  "scene": {
+    "prompt": "A mischievous boy with a slingshot winks, poised to flick, while an aristocratic white cat with a monocle and bow tie sits unamused, tail flicking.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "cat",
+        "aristocratic",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

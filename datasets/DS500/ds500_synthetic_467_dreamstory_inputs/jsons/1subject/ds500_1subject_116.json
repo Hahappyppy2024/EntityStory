@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_116",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 116,
+    "num_subjects": 1,
+    "original_character_indices": [
+      8
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Wizard",
+      "prompt": "An ancient wizard with flowing robes, a long beard, and a pointed hat, casting a spell with a gnarled wand.",
+      "subject_detection_keywords": "wizard ancient wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "wizard",
+        "ancient",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 8,
+      "character_short_prompt": "Ancient wizard with wand."
+    }
+  ],
+  "scene": {
+    "prompt": "An ancient wizard, cloaked in starlit robes, raises his wand towards a glowing, mystical orb floating amidst ancient runes, deep in an enchanted forest.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "wizard",
+        "ancient",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

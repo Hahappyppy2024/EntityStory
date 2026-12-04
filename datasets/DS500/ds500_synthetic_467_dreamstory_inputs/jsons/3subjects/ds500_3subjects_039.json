@@ -1,0 +1,85 @@
+{
+  "test_case_name": "ds500_3subjects_039",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 39,
+    "num_subjects": 3,
+    "original_character_indices": [
+      4,
+      10,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, sleek Siamese cat, with piercing blue eyes.",
+      "subject_detection_keywords": "cat siamese book",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 4,
+      "character_short_prompt": "siamese cat lounging on a book"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A Siamese cat lounges on an open book, next to a bearded pirate with a wooden leg, while a golden dog in a red superhero cape sits proudly beside them, all positioned on a wooden ship deck under clear blue skies.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_016",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 16,
+    "num_subjects": 1,
+    "original_character_indices": [
+      87
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Archer",
+      "prompt": "A skilled archer, bowstring taut, arrow nocked, concentration etched on her face, aiming at the distant target.",
+      "subject_detection_keywords": "archer female face",
+      "word_token_idx": {},
+      "subject_word": [
+        "archer",
+        "female",
+        "face"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 87,
+      "character_short_prompt": "Female archer aiming"
+    }
+  ],
+  "scene": {
+    "prompt": "A female archer in a forest, her focus intense as she aims her bow at a distant target, sunlight filtering through the trees, casting shadows and highlights on her determined face.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "archer",
+        "female",
+        "face"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

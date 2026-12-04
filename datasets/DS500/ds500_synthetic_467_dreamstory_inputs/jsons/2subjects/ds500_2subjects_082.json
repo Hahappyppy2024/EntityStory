@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_082",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 82,
+    "num_subjects": 2,
+    "original_character_indices": [
+      0,
+      4
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A jolly, plump chef with a towering white hat and a stained apron, brandishing a wooden spoon and a hearty laugh.",
+      "subject_detection_keywords": "chef jolly plump",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 0,
+      "character_short_prompt": "jolly plump chef with white hat and stained apron."
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, sleek Siamese cat, with piercing blue eyes.",
+      "subject_detection_keywords": "cat siamese book",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 4,
+      "character_short_prompt": "siamese cat lounging on a book"
+    }
+  ],
+  "scene": {
+    "prompt": "A jolly plump chef wearing a stained apron stands beside a table where a siamese cat lounges on an open book, both in a sunny kitchen.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      [
+        "cat",
+        "siamese",
+        "book"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

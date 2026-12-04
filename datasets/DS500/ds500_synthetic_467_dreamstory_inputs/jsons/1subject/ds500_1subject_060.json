@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_060",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 60,
+    "num_subjects": 1,
+    "original_character_indices": [
+      96
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Demigod",
+      "prompt": "A noble demigod, strength and wisdom in his bearing, lightning crackling at his fingertips, standing atop Mount Olympus.",
+      "subject_detection_keywords": "demigod noble lightning",
+      "word_token_idx": {},
+      "subject_word": [
+        "demigod",
+        "noble",
+        "lightning"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 96,
+      "character_short_prompt": "Noble demigod with lightning powers"
+    }
+  ],
+  "scene": {
+    "prompt": "A noble demigod stands on a cliff, arms raised as lightning crackles between his fingertips, his eyes glowing with power, clouds roiling ominously above.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "demigod",
+        "noble",
+        "lightning"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

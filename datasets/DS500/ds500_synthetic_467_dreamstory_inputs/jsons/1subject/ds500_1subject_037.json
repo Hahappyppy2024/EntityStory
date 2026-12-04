@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_037",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 37,
+    "num_subjects": 1,
+    "original_character_indices": [
+      9
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Pirate",
+      "prompt": "A fierce pirate captain with a hook hand, a parrot on their shoulder, standing boldly on the deck of a ship.",
+      "subject_detection_keywords": "pirate captain hook",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain",
+        "hook"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "Pirate captain with hook hand and parrot."
+    }
+  ],
+  "scene": {
+    "prompt": "A pirate captain with a hook hand stands on the deck of a ship, a colorful parrot perched on his shoulder, both gazing towards the horizon.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "pirate",
+        "captain",
+        "hook"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

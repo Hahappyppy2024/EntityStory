@@ -1,0 +1,62 @@
+{
+  "test_case_name": "ds500_2subjects_071",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 71,
+    "num_subjects": 2,
+    "original_character_indices": [
+      4,
+      6
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, sleek Siamese cat, with piercing blue eyes.",
+      "subject_detection_keywords": "cat siamese book",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 4,
+      "character_short_prompt": "siamese cat lounging on a book"
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    }
+  ],
+  "scene": {
+    "prompt": "A Siamese cat lounges atop an open book on a sunny windowsill, while a young boy with glasses sits beside it, trying to read the pages underneath the cat's relaxed form.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      [
+        "boy",
+        "glasses"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_031",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 31,
+    "num_subjects": 2,
+    "original_character_indices": [
+      6,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses superhero",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses",
+        "superhero"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses reads a comic book beside a golden dog wearing a red superhero cape, both sitting under a large oak tree in a sunny park.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses",
+        "superhero"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "test_case_name": "ds500_3subjects_070",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 70,
+    "num_subjects": 3,
+    "original_character_indices": [
+      0,
+      2,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A jolly, plump chef with a towering white hat and a stained apron, brandishing a wooden spoon and a hearty laugh.",
+      "subject_detection_keywords": "chef jolly plump",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 0,
+      "character_short_prompt": "jolly plump chef with white hat and stained apron."
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A jolly plump chef with a stained apron laughs as a mischievous boy with a slingshot playfully hides behind him, while a golden dog wearing a red superhero cape sits proudly by their side in a sunny kitchen.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

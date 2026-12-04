@@ -1,0 +1,83 @@
+{
+  "test_case_name": "ds500_3subjects_021",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 21,
+    "num_subjects": 3,
+    "original_character_indices": [
+      5,
+      6,
+      8
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, long-haired white cat with piercing emerald eyes, wearing a tiny, sparkling blue collar.",
+      "subject_detection_keywords": "cat white blue",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "white",
+        "blue"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 8,
+      "character_short_prompt": "white cat with blue collar"
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog with a frisbee in its mouth, a young boy with glasses reading a book, and a white cat with a blue collar sitting nearby in a sunny park.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "cat",
+        "white",
+        "blue"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

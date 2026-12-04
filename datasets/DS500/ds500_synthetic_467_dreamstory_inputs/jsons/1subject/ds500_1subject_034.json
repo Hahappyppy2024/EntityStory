@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_034",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 34,
+    "num_subjects": 1,
+    "original_character_indices": [
+      22
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Astronaut",
+      "prompt": "An adventurous astronaut in a suit, floating in zero gravity, against the backdrop of Earth from space.",
+      "subject_detection_keywords": "astronaut space earth",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "space",
+        "earth"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 22,
+      "character_short_prompt": "Adventurous astronaut in space."
+    }
+  ],
+  "scene": {
+    "prompt": "An astronaut floats above Earth, tethered to the International Space Station, with a background of glittering stars and the sun peeking over the planet's horizon.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "space",
+        "earth"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

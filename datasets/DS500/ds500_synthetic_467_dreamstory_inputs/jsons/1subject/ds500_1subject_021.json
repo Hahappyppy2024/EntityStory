@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_021",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 21,
+    "num_subjects": 1,
+    "original_character_indices": [
+      54
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Zookeeper",
+      "prompt": "An enthusiastic zookeeper, feeding a giraffe, surrounded by curious onlookers.",
+      "subject_detection_keywords": "zookeeper giraffe",
+      "word_token_idx": {},
+      "subject_word": [
+        "zookeeper",
+        "giraffe"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 54,
+      "character_short_prompt": "Zookeeper feeding a giraffe."
+    }
+  ],
+  "scene": {
+    "prompt": "A zookeeper with a bucket of leaves, extending their arm to feed a tall, spotted giraffe amidst the lush greenery of a zoo enclosure.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "zookeeper",
+        "giraffe"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

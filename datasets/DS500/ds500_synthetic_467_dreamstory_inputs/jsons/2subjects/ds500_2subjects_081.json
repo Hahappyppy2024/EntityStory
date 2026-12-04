@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_081",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 81,
+    "num_subjects": 2,
+    "original_character_indices": [
+      2,
+      5
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    }
+  ],
+  "scene": {
+    "prompt": "A mischievous boy with a slingshot teams up with a golden dog holding a frisbee in a sunny park, both poised for playful adventure amidst scattered autumn leaves.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

@@ -52,8 +52,7 @@ Set local model paths in `.env`. The portable default is
 EntityStory/
 ├── agents/                 # EntityStory agents and prompt templates
 ├── configs/                # Ablation configuration examples
-├── data/                   # Prepared DS-500 data and conversion inputs
-├── datasets/               # Raw-story dataset loader
+├── datasets/               # Dataset loader and supplied DS500 dataset
 ├── download_model/         # Playground v2.5 downloader
 ├── evaluation/             # Object Presence evaluation
 ├── framework/              # Shared state, messages, and UserInput schema
@@ -113,26 +112,26 @@ python scripts/collect_environment.py \
 
 ## 2. Prepare DS-500
 
-The original submission's dataset copy is retained locally, but excluded from
-Git. Prepare a fresh copy using the commands below.
+The supplied DS-500 dataset copy is included in [`datasets/DS500/`](datasets/DS500/).
+No separate dataset download is required for the run command below.
 
-DS-500 is maintained by the DreamStory authors. To prepare the same data from
-the official repository:
+The release contains 678 files (about 4.8 MB): 202 text files, four synthetic
+metadata JSON files, 467 converted synthetic inputs, and five supporting files.
+The converted inputs contain 150/117/100/100 cases with zero/one/two/three
+subjects, respectively. Their `manifest.jsonl` uses relative input paths.
+Duplicate ZIP archives and Python bytecode caches are omitted.
 
-```bash
-git clone https://github.com/hehuiguo/DreamStory.git third_party/DreamStory
+DS-500 was introduced by the DreamStory authors; this is the dataset copy used
+by this project, not a newly authored benchmark. Dataset files retain their
+original terms and are not covered by this repository's MIT implementation license.
 
-python scripts/prepare_ds500.py \
-  --dreamstory-root third_party/DreamStory
-```
-
-This alternative preparation command writes:
+The included real-story directory is:
 
 ```text
-data/DS-500/Real-Stories-100
+datasets/DS500/Real-Stories-100/
 ```
 
-See `DATASET.md` for attribution and the selection rule. The reported
+See [DATASET.md](DATASET.md) for attribution and the selection rule. The reported
 experiment evaluates the first 100 real stories, uses at most eight scenes per
 story, and contains 498 target scenes in total.
 
@@ -232,7 +231,7 @@ CUDA_VISIBLE_DEVICES=0,1 python scripts/test_playground_backend.py \
 
 ```bash
 CUDA_VISIBLE_DEVICES=0,1 python scripts/run_pipeline.py \
-  --dataset data/DS-500/Real-Stories-100 \
+  --dataset datasets/DS500/Real-Stories-100 \
   --output-root experiment_results/full_entitystory \
   --max-stories 100 \
   --max-scenes 8 \

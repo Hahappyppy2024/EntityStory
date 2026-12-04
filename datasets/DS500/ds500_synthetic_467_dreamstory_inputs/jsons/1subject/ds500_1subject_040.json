@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_040",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 40,
+    "num_subjects": 1,
+    "original_character_indices": [
+      104
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Innkeeper",
+      "prompt": "A warm-hearted innkeeper, wiping glasses behind the bar, welcoming weary travelers with a roaring fire and a hearty meal.",
+      "subject_detection_keywords": "innkeeper warm hearted",
+      "word_token_idx": {},
+      "subject_word": [
+        "innkeeper",
+        "warm",
+        "hearted"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 104,
+      "character_short_prompt": "Warm-hearted innkeeper"
+    }
+  ],
+  "scene": {
+    "prompt": "A warm-hearted innkeeper, smiling broadly, stands at the entrance of a cozy, rustic inn, holding a lantern that casts a soft glow, welcoming weary travelers as dusk settles over the quaint village.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "innkeeper",
+        "warm",
+        "hearted"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

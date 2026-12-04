@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_043",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 43,
+    "num_subjects": 2,
+    "original_character_indices": [
+      10,
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    }
+  ],
+  "scene": {
+    "prompt": "A bearded pirate with a wooden leg and a dapper man with a beard and pocket watch stand on a cobblestone street, exchanging a mysterious map under the glow of a flickering street lamp.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      [
+        "man",
+        "dapper",
+        "beard"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

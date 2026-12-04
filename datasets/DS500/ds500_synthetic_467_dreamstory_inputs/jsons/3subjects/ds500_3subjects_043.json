@@ -1,0 +1,83 @@
+{
+  "test_case_name": "ds500_3subjects_043",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 43,
+    "num_subjects": 3,
+    "original_character_indices": [
+      6,
+      7,
+      10
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "woman",
+      "prompt": "A tall, graceful woman with silver-streaked ebony hair, wearing a sleek, red evening gown and a mysterious smile.",
+      "subject_detection_keywords": "woman elegant red",
+      "word_token_idx": {},
+      "subject_word": [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 7,
+      "character_short_prompt": "elegant woman in red evening gown."
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses, an elegant woman in a red evening gown, and a bearded pirate with a wooden leg stand together on a vintage wooden ship deck overlooking a sunset sea.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

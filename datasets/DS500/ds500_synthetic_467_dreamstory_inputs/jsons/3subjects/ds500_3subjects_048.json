@@ -1,0 +1,83 @@
+{
+  "test_case_name": "ds500_3subjects_048",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 48,
+    "num_subjects": 3,
+    "original_character_indices": [
+      6,
+      11,
+      12
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An aristocratic, fluffy white cat with piercing blue eyes, wearing a tiny, sophisticated monocle and a royal blue bow tie.",
+      "subject_detection_keywords": "cat aristocratic white",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "aristocratic white cat with monocle and bow tie."
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses reads a book beside a dapper man with a beard, who checks his pocket watch, while an aristocratic white cat wearing a monocle and bow tie sits elegantly on the man's lap.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      [
+        "cat",
+        "aristocratic",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

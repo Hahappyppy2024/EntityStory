@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_029",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 29,
+    "num_subjects": 2,
+    "original_character_indices": [
+      11,
+      15
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    },
+    {
+      "subject_name": "Wizard",
+      "prompt": "An ancient wizard with flowing robes, a long beard, and a pointed hat, casting a spell with a gnarled wand.",
+      "subject_detection_keywords": "wizard ancient wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "wizard",
+        "ancient",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 15,
+      "character_short_prompt": "Ancient wizard with wand."
+    }
+  ],
+  "scene": {
+    "prompt": "A dapper man with a beard and pocket watch converses animatedly with an ancient wizard holding a wand, in a dimly lit, book-lined study filled with magical artifacts and glowing potions.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      [
+        "wizard",
+        "ancient",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

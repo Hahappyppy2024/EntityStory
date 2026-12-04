@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_102",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 102,
+    "num_subjects": 1,
+    "original_character_indices": [
+      48
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Fisherman",
+      "prompt": "A weathered fisherman, at the helm of a boat, casting a net into the dawn-lit sea.",
+      "subject_detection_keywords": "fisherman weathered dawn",
+      "word_token_idx": {},
+      "subject_word": [
+        "fisherman",
+        "weathered",
+        "dawn"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 48,
+      "character_short_prompt": "Weathered fisherman at dawn"
+    }
+  ],
+  "scene": {
+    "prompt": "A weathered fisherman, clad in a faded yellow raincoat, casts his line into the shimmering sea under the soft glow of dawn, his aged face contemplative and serene.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "fisherman",
+        "weathered",
+        "dawn"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

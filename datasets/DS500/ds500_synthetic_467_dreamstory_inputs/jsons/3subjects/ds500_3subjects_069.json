@@ -1,0 +1,85 @@
+{
+  "test_case_name": "ds500_3subjects_069",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 69,
+    "num_subjects": 3,
+    "original_character_indices": [
+      1,
+      9,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "astronaut",
+      "prompt": "A futuristic astronaut in a sleek white suit with blue lights, visor up, revealing a face filled with wonder.",
+      "subject_detection_keywords": "astronaut futuristic visor",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "futuristic astronaut with a visor up."
+    },
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A futuristic astronaut with their visor up, a portly chef wearing a white hat, and a golden dog in a red superhero cape, all gathered on a bustling, futuristic city street, under a neon-lit skyline.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      [
+        "chef",
+        "portly",
+        "white"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

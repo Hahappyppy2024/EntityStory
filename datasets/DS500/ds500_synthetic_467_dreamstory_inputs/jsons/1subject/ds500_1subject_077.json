@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_077",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 77,
+    "num_subjects": 1,
+    "original_character_indices": [
+      90
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Caveman",
+      "prompt": "A rugged caveman, club slung over his shoulder, skin clad in furs, lighting a fire with flint and tinder.",
+      "subject_detection_keywords": "caveman club rugged",
+      "word_token_idx": {},
+      "subject_word": [
+        "caveman",
+        "club",
+        "rugged"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 90,
+      "character_short_prompt": "Caveman with club"
+    }
+  ],
+  "scene": {
+    "prompt": "A caveman clad in furs stands in a rugged terrain, wielding a hefty wooden club over his shoulder, a fierce expression on his face.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "caveman",
+        "club",
+        "rugged"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

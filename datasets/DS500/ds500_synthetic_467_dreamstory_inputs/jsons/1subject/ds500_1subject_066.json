@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_066",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 66,
+    "num_subjects": 1,
+    "original_character_indices": [
+      1
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Man",
+      "prompt": "A distinguished gentleman with a monocle, sporting a perfectly trimmed white beard, in a tailored suit.",
+      "subject_detection_keywords": "elderly gentleman monocle",
+      "word_token_idx": {},
+      "subject_word": [
+        "elderly",
+        "gentleman",
+        "monocle"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "Elderly gentleman with monocle"
+    }
+  ],
+  "scene": {
+    "prompt": "An elderly gentleman with a monocle sits in a lush garden, reading a newspaper on a sunny afternoon, a serene smile on his face.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "elderly",
+        "gentleman",
+        "monocle"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

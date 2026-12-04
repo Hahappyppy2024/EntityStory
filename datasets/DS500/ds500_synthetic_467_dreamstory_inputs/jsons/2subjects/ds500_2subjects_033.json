@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_033",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 33,
+    "num_subjects": 2,
+    "original_character_indices": [
+      1,
+      14
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "astronaut",
+      "prompt": "A futuristic astronaut in a sleek white suit with blue lights, visor up, revealing a face filled with wonder.",
+      "subject_detection_keywords": "astronaut futuristic visor",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "futuristic astronaut with a visor up."
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain eye",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain",
+        "eye"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    }
+  ],
+  "scene": {
+    "prompt": "A futuristic astronaut with their visor up stands beside a pirate captain with an eye patch and a hook, both gazing at a starry sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      [
+        "pirate",
+        "captain",
+        "eye"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

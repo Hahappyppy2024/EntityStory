@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_098",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 98,
+    "num_subjects": 1,
+    "original_character_indices": [
+      131
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Alchemist",
+      "prompt": "A medieval alchemist, surrounded by ancient tomes, pouring over a steaming flask, in search of the philosopher's stone.",
+      "subject_detection_keywords": "alchemist medieval flask",
+      "word_token_idx": {},
+      "subject_word": [
+        "alchemist",
+        "medieval",
+        "flask"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 131,
+      "character_short_prompt": "Medieval alchemist with flask"
+    }
+  ],
+  "scene": {
+    "prompt": "A medieval alchemist in a dimly lit stone chamber, examining a glowing flask filled with a mysterious liquid, surrounded by ancient books and cluttered alchemical tools.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "alchemist",
+        "medieval",
+        "flask"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

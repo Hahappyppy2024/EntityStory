@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_062",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 62,
+    "num_subjects": 2,
+    "original_character_indices": [
+      11,
+      12
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An aristocratic, fluffy white cat with piercing blue eyes, wearing a tiny, sophisticated monocle and a royal blue bow tie.",
+      "subject_detection_keywords": "cat aristocratic white",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "aristocratic white cat with monocle and bow tie."
+    }
+  ],
+  "scene": {
+    "prompt": "A dapper man with a beard and pocket watch converses with an aristocratic white cat wearing a monocle and bow tie in a luxurious Victorian drawing room.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      [
+        "cat",
+        "aristocratic",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

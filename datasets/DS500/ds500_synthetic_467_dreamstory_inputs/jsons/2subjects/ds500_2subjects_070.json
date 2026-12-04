@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_070",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 70,
+    "num_subjects": 2,
+    "original_character_indices": [
+      2,
+      8
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, long-haired white cat with piercing emerald eyes, wearing a tiny, sparkling blue collar.",
+      "subject_detection_keywords": "cat white blue",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "white",
+        "blue"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 8,
+      "character_short_prompt": "white cat with blue collar"
+    }
+  ],
+  "scene": {
+    "prompt": "A mischievous boy with a slingshot playfully aiming at a tree, while a white cat with a blue collar watches intently from a nearby fence, tail flicking in amusement.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "cat",
+        "white",
+        "blue"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

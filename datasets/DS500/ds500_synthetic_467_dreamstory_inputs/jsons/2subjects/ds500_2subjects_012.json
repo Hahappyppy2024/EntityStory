@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_012",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 12,
+    "num_subjects": 2,
+    "original_character_indices": [
+      1,
+      5
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "astronaut",
+      "prompt": "A futuristic astronaut in a sleek white suit with blue lights, visor up, revealing a face filled with wonder.",
+      "subject_detection_keywords": "astronaut futuristic visor",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "futuristic astronaut with a visor up."
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    }
+  ],
+  "scene": {
+    "prompt": "A futuristic astronaut with their visor up is playing fetch on a space station with a golden dog leaping for a frisbee.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

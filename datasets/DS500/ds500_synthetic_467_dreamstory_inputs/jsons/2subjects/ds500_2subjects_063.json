@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_063",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 63,
+    "num_subjects": 2,
+    "original_character_indices": [
+      11,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A dapper man with a beard, wearing a suit and holding a pocket watch, stands beside a golden dog in a red superhero cape, both overlooking a bustling cityscape from a rooftop at sunset.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

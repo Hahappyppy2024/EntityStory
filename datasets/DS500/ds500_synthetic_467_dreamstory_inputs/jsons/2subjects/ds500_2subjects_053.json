@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_053",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 53,
+    "num_subjects": 2,
+    "original_character_indices": [
+      9,
+      10
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    }
+  ],
+  "scene": {
+    "prompt": "A portly chef with a white hat and a bearded pirate with a wooden leg compete in a cooking contest on a ship's deck, surrounded by pots and pans, under a fluttering Jolly Roger flag.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "portly",
+        "white"
+      ],
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

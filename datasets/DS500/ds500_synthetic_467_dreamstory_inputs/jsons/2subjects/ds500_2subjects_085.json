@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_085",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 85,
+    "num_subjects": 2,
+    "original_character_indices": [
+      7,
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "woman",
+      "prompt": "A tall, graceful woman with silver-streaked ebony hair, wearing a sleek, red evening gown and a mysterious smile.",
+      "subject_detection_keywords": "woman elegant red",
+      "word_token_idx": {},
+      "subject_word": [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 7,
+      "character_short_prompt": "elegant woman in red evening gown."
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper pocket",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "pocket"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    }
+  ],
+  "scene": {
+    "prompt": "An elegant woman in a flowing red evening gown and a dapper bearded man with a pocket watch stand under a Victorian streetlamp, their silhouettes casting long shadows on the cobblestone path.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      [
+        "man",
+        "dapper",
+        "pocket"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

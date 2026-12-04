@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_019",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 19,
+    "num_subjects": 2,
+    "original_character_indices": [
+      5,
+      12
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An aristocratic, fluffy white cat with piercing blue eyes, wearing a tiny, sophisticated monocle and a royal blue bow tie.",
+      "subject_detection_keywords": "cat aristocratic white",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "aristocratic white cat with monocle and bow tie."
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog joyfully catches a frisbee mid-air in a sunny park, while an aristocratic white cat wearing a monocle and bow tie observes sternly from a nearby bench.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      [
+        "cat",
+        "aristocratic",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

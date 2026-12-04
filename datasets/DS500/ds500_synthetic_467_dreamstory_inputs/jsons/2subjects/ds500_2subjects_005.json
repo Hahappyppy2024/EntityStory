@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_005",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 5,
+    "num_subjects": 2,
+    "original_character_indices": [
+      5,
+      10
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog holding a frisbee in its mouth stands next to a bearded pirate with a wooden leg, on a sandy beach under a clear blue sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

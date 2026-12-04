@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_110",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 110,
+    "num_subjects": 1,
+    "original_character_indices": [
+      98
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Enchantress",
+      "prompt": "A captivating enchantress, swirling in robes of mesmerizing patterns, casting spells with a gaze, ensnaring hearts.",
+      "subject_detection_keywords": "enchantress captivating robes",
+      "word_token_idx": {},
+      "subject_word": [
+        "enchantress",
+        "captivating",
+        "robes"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 98,
+      "character_short_prompt": "A captivating enchantress in mesmerizing robes."
+    }
+  ],
+  "scene": {
+    "prompt": "A captivating enchantress draped in shimmering, starlit robes stands at the heart of an ancient, moonlit forest, her hands aglow with an ethereal light.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "enchantress",
+        "captivating",
+        "robes"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

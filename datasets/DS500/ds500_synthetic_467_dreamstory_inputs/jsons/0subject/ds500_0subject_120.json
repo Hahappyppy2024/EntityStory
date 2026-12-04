@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_120",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 120,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A mysterious ancient ruin in the jungle, overgrown with vines, and a hidden statue of a forgotten deity.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_099",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 99,
+    "num_subjects": 1,
+    "original_character_indices": [
+      34
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Spy",
+      "prompt": "A cool spy in a tuxedo, whispering into an earpiece, eyes scanning the room over a martini glass.",
+      "subject_detection_keywords": "spy cool tuxedo",
+      "word_token_idx": {},
+      "subject_word": [
+        "spy",
+        "cool",
+        "tuxedo"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 34,
+      "character_short_prompt": "Cool spy in a tuxedo"
+    }
+  ],
+  "scene": {
+    "prompt": "A cool spy in a tuxedo leans against a sleek black sports car under a dim streetlight, holding a silenced pistol.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "spy",
+        "cool",
+        "tuxedo"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

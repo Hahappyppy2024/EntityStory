@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_073",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 73,
+    "num_subjects": 1,
+    "original_character_indices": [
+      39
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Architect",
+      "prompt": "A visionary architect, rolling out blueprints on a drafting table, pencil tucked behind their ear.",
+      "subject_detection_keywords": "architect visionary blueprints",
+      "word_token_idx": {},
+      "subject_word": [
+        "architect",
+        "visionary",
+        "blueprints"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 39,
+      "character_short_prompt": "Visionary architect with blueprints."
+    }
+  ],
+  "scene": {
+    "prompt": "A visionary architect unrolls detailed blueprints on a cluttered desk, pencil in hand, with a scale model of a futuristic building beside them.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "architect",
+        "visionary",
+        "blueprints"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

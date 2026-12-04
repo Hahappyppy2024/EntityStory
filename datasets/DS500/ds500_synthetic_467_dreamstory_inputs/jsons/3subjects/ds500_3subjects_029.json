@@ -1,0 +1,85 @@
+{
+  "test_case_name": "ds500_3subjects_029",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 29,
+    "num_subjects": 3,
+    "original_character_indices": [
+      0,
+      6,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A jolly, plump chef with a towering white hat and a stained apron, brandishing a wooden spoon and a hearty laugh.",
+      "subject_detection_keywords": "chef jolly plump",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 0,
+      "character_short_prompt": "jolly plump chef with white hat and stained apron."
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses superhero",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses",
+        "superhero"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A jolly, plump chef, a young boy with glasses, and a golden dog wearing a red superhero cape gather joyfully in a sunny park, cooking and sharing a picnic.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      [
+        "boy",
+        "glasses",
+        "superhero"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

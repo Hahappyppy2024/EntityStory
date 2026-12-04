@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_115",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 115,
+    "num_subjects": 1,
+    "original_character_indices": [
+      115
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Prophet",
+      "prompt": "A visionary prophet, eyes ablaze with visions of the future, voice echoing with prophecies, followers hanging on every word.",
+      "subject_detection_keywords": "prophet visionary",
+      "word_token_idx": {},
+      "subject_word": [
+        "prophet",
+        "visionary"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 115,
+      "character_short_prompt": "visionary prophet"
+    }
+  ],
+  "scene": {
+    "prompt": "A visionary prophet stands atop a windswept hill at sunset, gazing into the distance, a tattered cloak billowing around him as an ethereal light surrounds his figure, his staff planted firmly at his side.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "prophet",
+        "visionary"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

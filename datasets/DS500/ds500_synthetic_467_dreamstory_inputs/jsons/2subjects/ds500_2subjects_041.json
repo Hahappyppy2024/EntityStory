@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_041",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 41,
+    "num_subjects": 2,
+    "original_character_indices": [
+      5,
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper pocket",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "pocket"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog with a frisbee in its mouth bounds joyfully towards a dapper bearded man, who is glancing at his pocket watch in a sunlit park.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      [
+        "man",
+        "dapper",
+        "pocket"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

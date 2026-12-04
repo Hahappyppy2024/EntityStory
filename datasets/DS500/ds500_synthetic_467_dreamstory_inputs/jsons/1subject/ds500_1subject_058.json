@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_058",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 58,
+    "num_subjects": 1,
+    "original_character_indices": [
+      76
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Jester",
+      "prompt": "A lively jester, bells jingling on his colorful hat, doing cartwheels, his laughter infectious.",
+      "subject_detection_keywords": "jester hat laughter",
+      "word_token_idx": {},
+      "subject_word": [
+        "jester",
+        "hat",
+        "laughter"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 76,
+      "character_short_prompt": "Jester with colorful hat and infectious laughter."
+    }
+  ],
+  "scene": {
+    "prompt": "A vibrant jester, adorned with a multicolored hat, throws his head back in a fit of contagious laughter in a medieval court.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "jester",
+        "hat",
+        "laughter"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

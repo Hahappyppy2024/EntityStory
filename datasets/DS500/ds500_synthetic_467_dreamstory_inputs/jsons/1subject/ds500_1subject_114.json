@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_114",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 114,
+    "num_subjects": 1,
+    "original_character_indices": [
+      26
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Elf",
+      "prompt": "An agile elf with pointy ears, wielding a bow and arrow, in the heart of an enchanted forest.",
+      "subject_detection_keywords": "elf agile bow",
+      "word_token_idx": {},
+      "subject_word": [
+        "elf",
+        "agile",
+        "bow"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 26,
+      "character_short_prompt": "Agile elf with bow and arrow"
+    }
+  ],
+  "scene": {
+    "prompt": "An agile elf with a bow and arrow perched gracefully on a thick branch of an ancient forest tree, aiming at a distant target, surrounded by dense, misty woods.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "elf",
+        "agile",
+        "bow"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

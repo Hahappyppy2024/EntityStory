@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_024",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 24,
+    "num_subjects": 1,
+    "original_character_indices": [
+      7
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Dog",
+      "prompt": "A joyful golden dog, with a wagging tail and a slobbery ball in its mouth, ready to play fetch.",
+      "subject_detection_keywords": "golden ball joyful",
+      "word_token_idx": {},
+      "subject_word": [
+        "golden",
+        "ball",
+        "joyful"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 7,
+      "character_short_prompt": "Playful golden dog with a ball."
+    }
+  ],
+  "scene": {
+    "prompt": "A joyful golden retriever, tongue out, prancing on a sunny park lawn with a bright blue ball in its mouth.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "golden",
+        "ball",
+        "joyful"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

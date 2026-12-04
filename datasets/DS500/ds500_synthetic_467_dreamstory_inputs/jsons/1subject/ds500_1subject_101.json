@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_101",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 101,
+    "num_subjects": 1,
+    "original_character_indices": [
+      30
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Cowboy",
+      "prompt": "A rugged cowboy with a wide-brimmed hat, riding a wild stallion across the open plains.",
+      "subject_detection_keywords": "cowboy rugged wild",
+      "word_token_idx": {},
+      "subject_word": [
+        "cowboy",
+        "rugged",
+        "wild"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 30,
+      "character_short_prompt": "Rugged cowboy on wild stallion."
+    }
+  ],
+  "scene": {
+    "prompt": "A rugged cowboy, clad in a weathered hat and leather chaps, rides a wild, muscular stallion across a dusty desert landscape, with a dramatic sunset casting long shadows.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cowboy",
+        "rugged",
+        "wild"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

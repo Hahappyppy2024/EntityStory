@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_044",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 44,
+    "num_subjects": 1,
+    "original_character_indices": [
+      6
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Cat",
+      "prompt": "An aristocratic Siamese cat, lounging on a velvet cushion, with an imperious look.",
+      "subject_detection_keywords": "cat siamese imperious",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese",
+        "imperious"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "Siamese cat, aristocratic, imperious look"
+    }
+  ],
+  "scene": {
+    "prompt": "A Siamese cat with an imperious look sits on a luxurious velvet cushion, surrounded by ornate golden decorations, its blue eyes staring regally into the distance.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "siamese",
+        "imperious"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

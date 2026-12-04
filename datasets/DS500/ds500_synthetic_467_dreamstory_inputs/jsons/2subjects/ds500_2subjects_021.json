@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_021",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 21,
+    "num_subjects": 2,
+    "original_character_indices": [
+      0,
+      5
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A jolly, plump chef with a towering white hat and a stained apron, brandishing a wooden spoon and a hearty laugh.",
+      "subject_detection_keywords": "chef jolly plump",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 0,
+      "character_short_prompt": "jolly plump chef with white hat and stained apron."
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    }
+  ],
+  "scene": {
+    "prompt": "A jolly plump chef in a white hat and stained apron laughs as he throws a frisbee, which a golden dog excitedly catches in a sunny park.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

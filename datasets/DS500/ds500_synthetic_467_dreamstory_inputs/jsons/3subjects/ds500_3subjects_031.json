@@ -1,0 +1,83 @@
+{
+  "test_case_name": "ds500_3subjects_031",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 31,
+    "num_subjects": 3,
+    "original_character_indices": [
+      1,
+      6,
+      7
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "astronaut",
+      "prompt": "A futuristic astronaut in a sleek white suit with blue lights, visor up, revealing a face filled with wonder.",
+      "subject_detection_keywords": "astronaut futuristic visor",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "futuristic astronaut with a visor up."
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "woman",
+      "prompt": "A tall, graceful woman with silver-streaked ebony hair, wearing a sleek, red evening gown and a mysterious smile.",
+      "subject_detection_keywords": "woman elegant red",
+      "word_token_idx": {},
+      "subject_word": [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 7,
+      "character_short_prompt": "elegant woman in red evening gown."
+    }
+  ],
+  "scene": {
+    "prompt": "A futuristic astronaut with visor up, a young boy with glasses, and an elegant woman in a red evening gown stand together under a starry sky, gazing at a distant glowing nebula.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "woman",
+        "elegant",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

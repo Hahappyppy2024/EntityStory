@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_038",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 38,
+    "num_subjects": 1,
+    "original_character_indices": [
+      112
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Paladin",
+      "prompt": "A righteous paladin, armor shining with holy light, hammer held high, standing against the darkness.",
+      "subject_detection_keywords": "paladin righteous shining",
+      "word_token_idx": {},
+      "subject_word": [
+        "paladin",
+        "righteous",
+        "shining"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 112,
+      "character_short_prompt": "Righteous Paladin with Shining Armor and Hammer"
+    }
+  ],
+  "scene": {
+    "prompt": "A righteous paladin in shining armor stands on a grassy hill, poised with a gleaming hammer, as sunlight casts dramatic shadows around him.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "paladin",
+        "righteous",
+        "shining"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

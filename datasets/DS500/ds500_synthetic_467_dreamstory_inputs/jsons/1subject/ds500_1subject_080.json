@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_080",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 80,
+    "num_subjects": 1,
+    "original_character_indices": [
+      118
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Rebel",
+      "prompt": "A fierce rebel, bandana waving, rallying the oppressed, a spark of revolution in her eyes, leading the charge for freedom.",
+      "subject_detection_keywords": "rebel fierce female",
+      "word_token_idx": {},
+      "subject_word": [
+        "rebel",
+        "fierce",
+        "female"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 118,
+      "character_short_prompt": "A fierce female rebel"
+    }
+  ],
+  "scene": {
+    "prompt": "A fierce female rebel stands defiantly in a dystopian cityscape, her leather jacket adorned with patches, holding a glowing futuristic weapon, her expression resolute under a stormy sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "rebel",
+        "fierce",
+        "female"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

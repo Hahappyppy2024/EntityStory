@@ -1,0 +1,62 @@
+{
+  "test_case_name": "ds500_2subjects_057",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 57,
+    "num_subjects": 2,
+    "original_character_indices": [
+      0,
+      6
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A jolly, plump chef with a towering white hat and a stained apron, brandishing a wooden spoon and a hearty laugh.",
+      "subject_detection_keywords": "chef jolly plump",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 0,
+      "character_short_prompt": "jolly plump chef with white hat and stained apron."
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    }
+  ],
+  "scene": {
+    "prompt": "A jolly plump chef with a white hat and a stained apron teaches a young boy with glasses how to knead dough in a sunny, flour-dusted kitchen.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "jolly",
+        "plump"
+      ],
+      [
+        "boy",
+        "glasses"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

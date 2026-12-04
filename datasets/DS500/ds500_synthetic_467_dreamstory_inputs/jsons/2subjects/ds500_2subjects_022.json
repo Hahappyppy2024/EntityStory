@@ -1,0 +1,62 @@
+{
+  "test_case_name": "ds500_2subjects_022",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 22,
+    "num_subjects": 2,
+    "original_character_indices": [
+      1,
+      6
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "astronaut",
+      "prompt": "A futuristic astronaut in a sleek white suit with blue lights, visor up, revealing a face filled with wonder.",
+      "subject_detection_keywords": "astronaut futuristic visor",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "futuristic astronaut with a visor up."
+    },
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    }
+  ],
+  "scene": {
+    "prompt": "A futuristic astronaut with their visor up teaches a young boy with glasses about the stars, both pointing towards the sky on a clear night, surrounded by a field of glowing, bioluminescent flowers.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "futuristic",
+        "visor"
+      ],
+      [
+        "boy",
+        "glasses"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

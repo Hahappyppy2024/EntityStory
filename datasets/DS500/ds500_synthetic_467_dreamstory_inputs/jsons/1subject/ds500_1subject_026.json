@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_026",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 26,
+    "num_subjects": 1,
+    "original_character_indices": [
+      88
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Bard",
+      "prompt": "A charismatic bard, strumming a lute, voice carrying tales of old, captivating an audience around the fire.",
+      "subject_detection_keywords": "bard charismatic lute",
+      "word_token_idx": {},
+      "subject_word": [
+        "bard",
+        "charismatic",
+        "lute"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 88,
+      "character_short_prompt": "Charismatic bard with lute"
+    }
+  ],
+  "scene": {
+    "prompt": "A charismatic bard, with a gleaming lute in hand, stands on a cobblestone street, captivating a diverse crowd with a heartfelt melody under the soft glow of lantern light.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "bard",
+        "charismatic",
+        "lute"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

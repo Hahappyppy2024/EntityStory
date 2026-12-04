@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_017",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 17,
+    "num_subjects": 2,
+    "original_character_indices": [
+      9,
+      14
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain eye",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain",
+        "eye"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    }
+  ],
+  "scene": {
+    "prompt": "A portly chef wearing a white hat and a pirate captain with an eye patch and a hook stand side by side, sharing a map of a treasure island laid out on a rustic wooden table.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "chef",
+        "portly",
+        "white"
+      ],
+      [
+        "pirate",
+        "captain",
+        "eye"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

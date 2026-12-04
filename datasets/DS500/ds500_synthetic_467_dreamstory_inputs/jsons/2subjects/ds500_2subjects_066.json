@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_066",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 66,
+    "num_subjects": 2,
+    "original_character_indices": [
+      2,
+      15
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A youthful, freckled boy with unruly copper hair, a look of mischief in his deep green eyes.",
+      "subject_detection_keywords": "boy mischievous slingshot",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "mischievous boy with slingshot"
+    },
+    {
+      "subject_name": "Wizard",
+      "prompt": "An ancient wizard with flowing robes, a long beard, and a pointed hat, casting a spell with a gnarled wand.",
+      "subject_detection_keywords": "wizard ancient wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "wizard",
+        "ancient",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 15,
+      "character_short_prompt": "Ancient wizard with wand."
+    }
+  ],
+  "scene": {
+    "prompt": "A mischievous boy with a slingshot is peeking from behind a tree at an ancient wizard holding a glowing wand in an enchanted forest clearing.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "mischievous",
+        "slingshot"
+      ],
+      [
+        "wizard",
+        "ancient",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

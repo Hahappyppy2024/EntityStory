@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_041",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 41,
+    "num_subjects": 1,
+    "original_character_indices": [
+      52
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Doctor",
+      "prompt": "A dedicated doctor, in a white coat, consulting a patient's chart, stethoscope around their neck.",
+      "subject_detection_keywords": "doctor stethoscope white",
+      "word_token_idx": {},
+      "subject_word": [
+        "doctor",
+        "stethoscope",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 52,
+      "character_short_prompt": "dedicated doctor with stethoscope"
+    }
+  ],
+  "scene": {
+    "prompt": "A doctor in a white coat stands in a hospital hallway, stethoscope around their neck, a look of determination in their eyes.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "doctor",
+        "stethoscope",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

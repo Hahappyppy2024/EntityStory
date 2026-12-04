@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_103",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 103,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "An old lighthouse standing tall on a rocky cliff, waves crashing below as a storm brews in the distance.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

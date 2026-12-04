@@ -1,0 +1,85 @@
+{
+  "test_case_name": "ds500_3subjects_011",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 11,
+    "num_subjects": 3,
+    "original_character_indices": [
+      6,
+      12,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses superhero",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses",
+        "superhero"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An aristocratic, fluffy white cat with piercing blue eyes, wearing a tiny, sophisticated monocle and a royal blue bow tie.",
+      "subject_detection_keywords": "cat aristocratic white",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "aristocratic white cat with monocle and bow tie."
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses reads a comic book in a sunlit park, beside him an aristocratic white cat with a monocle and bow tie, and a golden dog wearing a red superhero cape, both attentively looking at the book.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses",
+        "superhero"
+      ],
+      [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

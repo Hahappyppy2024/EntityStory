@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_051",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 51,
+    "num_subjects": 2,
+    "original_character_indices": [
+      11,
+      14
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper beard",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain hook",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain",
+        "hook"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    }
+  ],
+  "scene": {
+    "prompt": "A dapper man with a beard and pocket watch negotiates eagerly with a fierce pirate captain sporting an eyepatch and a hook on a foggy old dock.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "man",
+        "dapper",
+        "beard"
+      ],
+      [
+        "pirate",
+        "captain",
+        "hook"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

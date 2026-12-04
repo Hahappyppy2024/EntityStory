@@ -1,0 +1,62 @@
+{
+  "test_case_name": "ds500_2subjects_028",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 28,
+    "num_subjects": 2,
+    "original_character_indices": [
+      6,
+      9
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses eagerly watches a portly chef with a white hat decorate a towering chocolate cake in a brightly lit, cozy kitchen.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "chef",
+        "portly",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_028",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 28,
+    "num_subjects": 1,
+    "original_character_indices": [
+      71
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Alien",
+      "prompt": "A curious alien, skin glimmering in iridescent hues, large eyes brimming with wonder, antennas twitching.",
+      "subject_detection_keywords": "alien iridescent skinned",
+      "word_token_idx": {},
+      "subject_word": [
+        "alien",
+        "iridescent",
+        "skinned"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 71,
+      "character_short_prompt": "Iridescent-skinned alien"
+    }
+  ],
+  "scene": {
+    "prompt": "An iridescent-skinned alien stands in a lush, glowing forest with bioluminescent plants and floating light orbs, holding a transparent, holographic map.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "alien",
+        "iridescent",
+        "skinned"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

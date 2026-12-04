@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_055",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 55,
+    "num_subjects": 1,
+    "original_character_indices": [
+      20
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Pilot",
+      "prompt": "A confident pilot in a uniform, sunglasses on, walking towards a jumbo jet under the bright sky.",
+      "subject_detection_keywords": "pilot confident sunglasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "pilot",
+        "confident",
+        "sunglasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 20,
+      "character_short_prompt": "Confident pilot with sunglasses"
+    }
+  ],
+  "scene": {
+    "prompt": "A confident pilot with sunglasses stands beside a sleek airplane, gazing at the horizon, with a clear blue sky in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "pilot",
+        "confident",
+        "sunglasses"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

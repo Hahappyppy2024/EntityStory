@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_045",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 45,
+    "num_subjects": 1,
+    "original_character_indices": [
+      58
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Ringmaster",
+      "prompt": "A charismatic ringmaster, announcing the next act, whip in hand, under the big top's dazzling lights.",
+      "subject_detection_keywords": "ringmaster charismatic whip",
+      "word_token_idx": {},
+      "subject_word": [
+        "ringmaster",
+        "charismatic",
+        "whip"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 58,
+      "character_short_prompt": "Charismatic ringmaster with a whip under dazzling lights."
+    }
+  ],
+  "scene": {
+    "prompt": "Under the brilliant circus tent lights, a charismatic ringmaster with a stylish hat confidently holds a whip, commanding attention at the center of the ring.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "ringmaster",
+        "charismatic",
+        "whip"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

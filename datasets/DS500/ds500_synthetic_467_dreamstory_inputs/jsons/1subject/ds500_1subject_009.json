@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_009",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 9,
+    "num_subjects": 1,
+    "original_character_indices": [
+      122
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Superhero",
+      "prompt": "A dynamic superhero, cape billowing, standing atop a skyscraper, ready to leap into action at a moment's notice.",
+      "subject_detection_keywords": "superhero skyscraper cape",
+      "word_token_idx": {},
+      "subject_word": [
+        "superhero",
+        "skyscraper",
+        "cape"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 122,
+      "character_short_prompt": "Superhero on skyscraper"
+    }
+  ],
+  "scene": {
+    "prompt": "A superhero stands heroically atop a skyscraper, cape billowing in the wind, overlooking the bustling cityscape at sunset.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "superhero",
+        "skyscraper",
+        "cape"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

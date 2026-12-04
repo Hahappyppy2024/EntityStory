@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_100",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 100,
+    "num_subjects": 1,
+    "original_character_indices": [
+      125
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Warlock",
+      "prompt": "A cunning warlock, pentagrams glowing, summoning infernal powers, ambition smoldering in his eyes.",
+      "subject_detection_keywords": "warlock cunning glowing",
+      "word_token_idx": {},
+      "subject_word": [
+        "warlock",
+        "cunning",
+        "glowing"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 125,
+      "character_short_prompt": "A cunning warlock with glowing pentagrams."
+    }
+  ],
+  "scene": {
+    "prompt": "A cunning warlock stands in a dimly lit chamber, holding a staff, with glowing pentagrams floating around him, casting eerie shadows on the ancient stone walls.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "warlock",
+        "cunning",
+        "glowing"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

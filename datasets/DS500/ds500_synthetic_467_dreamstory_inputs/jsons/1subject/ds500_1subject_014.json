@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_014",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 14,
+    "num_subjects": 1,
+    "original_character_indices": [
+      40
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Tourist",
+      "prompt": "A wide-eyed tourist with a camera around their neck, consulting a map, standing in front of a famous landmark.",
+      "subject_detection_keywords": "tourist camera map",
+      "word_token_idx": {},
+      "subject_word": [
+        "tourist",
+        "camera",
+        "map"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 40,
+      "character_short_prompt": "Tourist with a camera and map."
+    }
+  ],
+  "scene": {
+    "prompt": "A tourist with a camera slung over their shoulder, intently studying a map, stands at a bustling city crossroads, surrounded by iconic landmarks under a clear blue sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "tourist",
+        "camera",
+        "map"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

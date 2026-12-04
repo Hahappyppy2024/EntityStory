@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_096",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 96,
+    "num_subjects": 1,
+    "original_character_indices": [
+      123
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Troll",
+      "prompt": "A gruff troll, lurking under a bridge, features knotted in suspicion, demanding tribute from travelers.",
+      "subject_detection_keywords": "troll gruff bridge",
+      "word_token_idx": {},
+      "subject_word": [
+        "troll",
+        "gruff",
+        "bridge"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 123,
+      "character_short_prompt": "Gruff troll under a bridge"
+    }
+  ],
+  "scene": {
+    "prompt": "A gruff troll with mossy green skin and wild hair sits under a stone bridge, clutching a wooden club, his eyes warily watching the quiet, trickling stream below.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "troll",
+        "gruff",
+        "bridge"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

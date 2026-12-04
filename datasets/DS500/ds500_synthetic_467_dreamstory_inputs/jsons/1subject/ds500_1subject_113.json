@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_113",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 113,
+    "num_subjects": 1,
+    "original_character_indices": [
+      101
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Harpy",
+      "prompt": "A fearsome harpy, wings beating the air, talons sharp, screeching as she swoops down upon her quarry.",
+      "subject_detection_keywords": "harpy fearsome wings",
+      "word_token_idx": {},
+      "subject_word": [
+        "harpy",
+        "fearsome",
+        "wings"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 101,
+      "character_short_prompt": "Fearsome harpy"
+    }
+  ],
+  "scene": {
+    "prompt": "A fearsome harpy perched atop a craggy mountain peak, her wings spread wide against a stormy sky, eyes glowing, with rugged cliffs and dark clouds in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "harpy",
+        "fearsome",
+        "wings"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "test_case_name": "ds500_1subject_056",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 56,
+    "num_subjects": 1,
+    "original_character_indices": [
+      107
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Martyr",
+      "prompt": "A brave martyr, eyes alight with conviction, facing his fate with courage, inspiring those who bear witness.",
+      "subject_detection_keywords": "brave",
+      "word_token_idx": {},
+      "subject_word": [
+        "brave"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 107,
+      "character_short_prompt": "A courageous martyr"
+    }
+  ],
+  "scene": {
+    "prompt": "A brave figure stands defiantly in the center of a chaotic battlefield, arms outstretched, face resolute and peaceful, as the turmoil rages around them.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "brave"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

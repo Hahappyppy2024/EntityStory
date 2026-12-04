@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_089",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 89,
+    "num_subjects": 1,
+    "original_character_indices": [
+      110
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Muse",
+      "prompt": "An ethereal muse, inspiring creativity with her presence, floating just beyond reach, a spark of divine inspiration.",
+      "subject_detection_keywords": "muse ethereal inspiring",
+      "word_token_idx": {},
+      "subject_word": [
+        "muse",
+        "ethereal",
+        "inspiring"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 110,
+      "character_short_prompt": "Ethereal muse"
+    }
+  ],
+  "scene": {
+    "prompt": "An ethereal muse, translucent and glowing, floats gracefully above a serene lake, her delicate wings shimmering in the moonlight, inspiring awe in the silent, starry night.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "muse",
+        "ethereal",
+        "inspiring"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

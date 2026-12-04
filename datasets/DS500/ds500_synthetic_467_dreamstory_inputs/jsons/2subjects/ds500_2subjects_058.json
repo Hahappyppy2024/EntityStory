@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_058",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 58,
+    "num_subjects": 2,
+    "original_character_indices": [
+      5,
+      15
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    },
+    {
+      "subject_name": "Wizard",
+      "prompt": "An ancient wizard with flowing robes, a long beard, and a pointed hat, casting a spell with a gnarled wand.",
+      "subject_detection_keywords": "wizard ancient wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "wizard",
+        "ancient",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 15,
+      "character_short_prompt": "Ancient wizard with wand."
+    }
+  ],
+  "scene": {
+    "prompt": "A golden dog joyfully catches a frisbee on a grassy field, while an ancient wizard, clad in flowing robes and holding a wand, watches with a gentle smile under the shade of a large oak tree.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      [
+        "wizard",
+        "ancient",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

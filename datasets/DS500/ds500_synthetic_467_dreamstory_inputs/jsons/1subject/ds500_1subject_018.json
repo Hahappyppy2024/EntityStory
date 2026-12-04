@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_018",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 18,
+    "num_subjects": 1,
+    "original_character_indices": [
+      38
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Mountaineer",
+      "prompt": "An adventurous mountaineer, against a backdrop of snowy peaks, planting a flag at the summit.",
+      "subject_detection_keywords": "mountaineer planting flag",
+      "word_token_idx": {},
+      "subject_word": [
+        "mountaineer",
+        "planting",
+        "flag"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 38,
+      "character_short_prompt": "Adventurous mountaineer"
+    }
+  ],
+  "scene": {
+    "prompt": "A mountaineer stands triumphantly at the peak of a snow-capped mountain, planting a flag, with a clear blue sky and distant mountains in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "mountaineer",
+        "planting",
+        "flag"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

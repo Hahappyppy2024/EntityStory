@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_108",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 108,
+    "num_subjects": 1,
+    "original_character_indices": [
+      53
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Gardener",
+      "prompt": "A green-thumbed gardener, pruning a rose bush, surrounded by a blossoming garden.",
+      "subject_detection_keywords": "gardener rose bush",
+      "word_token_idx": {},
+      "subject_word": [
+        "gardener",
+        "rose",
+        "bush"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 53,
+      "character_short_prompt": "Green-thumbed gardener pruning a rose bush."
+    }
+  ],
+  "scene": {
+    "prompt": "A gardener with a wide-brimmed hat and gloves carefully prunes a lush rose bush, surrounded by a vibrant garden.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "gardener",
+        "rose",
+        "bush"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

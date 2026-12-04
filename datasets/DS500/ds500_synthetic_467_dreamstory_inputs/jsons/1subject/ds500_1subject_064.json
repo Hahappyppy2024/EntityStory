@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_064",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 64,
+    "num_subjects": 1,
+    "original_character_indices": [
+      36
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Dancer",
+      "prompt": "A dynamic breakdancer on the street, spinning on one hand, with a crowd gathered around.",
+      "subject_detection_keywords": "street breakdancer crowd",
+      "word_token_idx": {},
+      "subject_word": [
+        "street",
+        "breakdancer",
+        "crowd"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 36,
+      "character_short_prompt": "Street breakdancer"
+    }
+  ],
+  "scene": {
+    "prompt": "A street breakdancer spins on his head on a vibrant graffiti-covered sidewalk, a crowd encircling him in awe.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "street",
+        "breakdancer",
+        "crowd"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

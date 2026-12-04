@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_057",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 57,
+    "num_subjects": 1,
+    "original_character_indices": [
+      107
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Martyr",
+      "prompt": "A brave martyr, eyes alight with conviction, facing his fate with courage, inspiring those who bear witness.",
+      "subject_detection_keywords": "martyr courageous",
+      "word_token_idx": {},
+      "subject_word": [
+        "martyr",
+        "courageous"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 107,
+      "character_short_prompt": "A courageous martyr"
+    }
+  ],
+  "scene": {
+    "prompt": "A courageous martyr stands defiantly in a war-torn city, holding a tattered flag, with smoke and ruins in the background, conveying a sense of resilience and sacrifice.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "martyr",
+        "courageous"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_008",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 8,
+    "num_subjects": 1,
+    "original_character_indices": [
+      126
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Werewolf",
+      "prompt": "A ferocious werewolf, fur bristling in the moonlight, howling, poised between the worlds of man and beast.",
+      "subject_detection_keywords": "werewolf fur moonlight",
+      "word_token_idx": {},
+      "subject_word": [
+        "werewolf",
+        "fur",
+        "moonlight"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 126,
+      "character_short_prompt": "Moonlit werewolf"
+    }
+  ],
+  "scene": {
+    "prompt": "A werewolf howling under a full moon, its fur glistening in the moonlight, standing on a misty, forested hilltop, with dark trees silhouetted against the night sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "werewolf",
+        "fur",
+        "moonlight"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

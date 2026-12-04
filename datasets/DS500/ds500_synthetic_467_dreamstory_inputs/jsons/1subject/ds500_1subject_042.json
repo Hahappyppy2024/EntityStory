@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_042",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 42,
+    "num_subjects": 1,
+    "original_character_indices": [
+      60
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Mime",
+      "prompt": "A silent mime, trapped in an invisible box, drawing smiles and curious glances on a city street.",
+      "subject_detection_keywords": "mime invisible box",
+      "word_token_idx": {},
+      "subject_word": [
+        "mime",
+        "invisible",
+        "box"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 60,
+      "character_short_prompt": "A silent mime in an invisible box."
+    }
+  ],
+  "scene": {
+    "prompt": "A mime with white face paint trapped in an invisible box, hands pressed against unseen walls, on a cobblestone street.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "mime",
+        "invisible",
+        "box"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_027",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 27,
+    "num_subjects": 2,
+    "original_character_indices": [
+      4,
+      5
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, sleek Siamese cat, with piercing blue eyes.",
+      "subject_detection_keywords": "cat siamese book",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 4,
+      "character_short_prompt": "siamese cat lounging on a book"
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal golden dog, tongue lolling happily.",
+      "subject_detection_keywords": "dog golden frisbee",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "frisbee"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 5,
+      "character_short_prompt": "golden dog with frisbee"
+    }
+  ],
+  "scene": {
+    "prompt": "A Siamese cat lounges atop an open book in a cozy room, while nearby, a golden retriever dog joyfully holds a frisbee in its mouth, both bathed in warm sunlight filtering through a nearby window.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "siamese",
+        "book"
+      ],
+      [
+        "dog",
+        "golden",
+        "frisbee"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

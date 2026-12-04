@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_069",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 69,
+    "num_subjects": 1,
+    "original_character_indices": [
+      69
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Ghost",
+      "prompt": "A wispy ghost, translucent and floating, eyes glowing softly in the dark, chains rattling eerily.",
+      "subject_detection_keywords": "ghost translucent chain",
+      "word_token_idx": {},
+      "subject_word": [
+        "ghost",
+        "translucent",
+        "chain"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 69,
+      "character_short_prompt": "A translucent, chain-rattling ghost."
+    }
+  ],
+  "scene": {
+    "prompt": "A translucent, chain-rattling ghost floats eerily through an ancient, moonlit library, its glowing form casting faint, flickering shadows over rows of dusty, leather-bound books.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "ghost",
+        "translucent",
+        "chain"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

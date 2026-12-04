@@ -1,0 +1,83 @@
+{
+  "test_case_name": "ds500_3subjects_064",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 64,
+    "num_subjects": 3,
+    "original_character_indices": [
+      6,
+      8,
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, long-haired white cat with piercing emerald eyes, wearing a tiny, sparkling blue collar.",
+      "subject_detection_keywords": "cat white blue",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "white",
+        "blue"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 8,
+      "character_short_prompt": "white cat with blue collar"
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper pocket",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "pocket"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses reads a book under a tree, a white cat with a blue collar naps beside him, and a dapper bearded man with a pocket watch strolls past, tipping his hat in greeting.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "cat",
+        "white",
+        "blue"
+      ],
+      [
+        "man",
+        "dapper",
+        "pocket"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

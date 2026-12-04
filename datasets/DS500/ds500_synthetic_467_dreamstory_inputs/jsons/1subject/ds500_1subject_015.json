@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_015",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 15,
+    "num_subjects": 1,
+    "original_character_indices": [
+      57
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Acrobat",
+      "prompt": "A daring acrobat, leaping between trapezes, the circus tent buzzing with excitement.",
+      "subject_detection_keywords": "acrobat circus",
+      "word_token_idx": {},
+      "subject_word": [
+        "acrobat",
+        "circus"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 57,
+      "character_short_prompt": "Circus Acrobat"
+    }
+  ],
+  "scene": {
+    "prompt": "A lithe circus acrobat performs a graceful mid-air split, suspended by a silk ribbon under the big top's dazzling lights.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "acrobat",
+        "circus"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

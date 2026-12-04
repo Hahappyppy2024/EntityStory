@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_016",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 16,
+    "num_subjects": 2,
+    "original_character_indices": [
+      7,
+      13
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "woman",
+      "prompt": "A tall, graceful woman with silver-streaked ebony hair, wearing a sleek, red evening gown and a mysterious smile.",
+      "subject_detection_keywords": "woman elegant red",
+      "word_token_idx": {},
+      "subject_word": [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 7,
+      "character_short_prompt": "elegant woman in red evening gown."
+    },
+    {
+      "subject_name": "dog",
+      "prompt": "A loyal, large golden dog with a shiny, golden coat, wearing a red superhero cape.",
+      "subject_detection_keywords": "dog golden red",
+      "word_token_idx": {},
+      "subject_word": [
+        "dog",
+        "golden",
+        "red"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 13,
+      "character_short_prompt": "golden dog in a red superhero cape"
+    }
+  ],
+  "scene": {
+    "prompt": "An elegant woman in a flowing red evening gown stands beside a golden dog wearing a matching red superhero cape; both gaze into the distance with a heroic stance.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "woman",
+        "elegant",
+        "red"
+      ],
+      [
+        "dog",
+        "golden",
+        "red"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

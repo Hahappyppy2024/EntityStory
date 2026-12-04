@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_068",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 68,
+    "num_subjects": 1,
+    "original_character_indices": [
+      33
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Samurai",
+      "prompt": "A stoic samurai in traditional armor, standing poised with a katana, amidst falling cherry blossoms.",
+      "subject_detection_keywords": "samurai katana stoic",
+      "word_token_idx": {},
+      "subject_word": [
+        "samurai",
+        "katana",
+        "stoic"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 33,
+      "character_short_prompt": "Samurai with katana."
+    }
+  ],
+  "scene": {
+    "prompt": "A stoic samurai stands on a misty ancient Japanese bridge, gripping a katana with both hands, poised and ready, as cherry blossoms gently fall around him.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "samurai",
+        "katana",
+        "stoic"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_007",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 7,
+    "num_subjects": 2,
+    "original_character_indices": [
+      12,
+      15
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An aristocratic, fluffy white cat with piercing blue eyes, wearing a tiny, sophisticated monocle and a royal blue bow tie.",
+      "subject_detection_keywords": "cat aristocratic white",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "aristocratic white cat with monocle and bow tie."
+    },
+    {
+      "subject_name": "Wizard",
+      "prompt": "An ancient wizard with flowing robes, a long beard, and a pointed hat, casting a spell with a gnarled wand.",
+      "subject_detection_keywords": "wizard ancient wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "wizard",
+        "ancient",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 15,
+      "character_short_prompt": "Ancient wizard with wand."
+    }
+  ],
+  "scene": {
+    "prompt": "An aristocratic white cat with a monocle and bow tie converses with an ancient wizard holding a wand in a grand, candle-lit library filled with ancient tomes.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "aristocratic",
+        "white"
+      ],
+      [
+        "wizard",
+        "ancient",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

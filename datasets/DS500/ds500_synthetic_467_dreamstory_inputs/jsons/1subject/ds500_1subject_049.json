@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_049",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 49,
+    "num_subjects": 1,
+    "original_character_indices": [
+      75
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Gnome",
+      "prompt": "A cheeky gnome, red hat wrinkled, fishing in a tiny pond, beard reaching down to his toes.",
+      "subject_detection_keywords": "gnome cheeky fishing",
+      "word_token_idx": {},
+      "subject_word": [
+        "gnome",
+        "cheeky",
+        "fishing"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 75,
+      "character_short_prompt": "Cheeky fishing gnome with a red hat"
+    }
+  ],
+  "scene": {
+    "prompt": "A cheeky fishing gnome wearing a bright red hat, perched on a small wooden stool by a tranquil pond, holding a fishing rod with a mischievous grin as a fish jumps playfully near his hook.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "gnome",
+        "cheeky",
+        "fishing"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

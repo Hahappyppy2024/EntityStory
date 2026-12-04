@@ -1,0 +1,62 @@
+{
+  "test_case_name": "ds500_2subjects_000",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 0,
+    "num_subjects": 2,
+    "original_character_indices": [
+      6,
+      10
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "boy",
+      "prompt": "A young boy with messy, jet-black hair, wide, curious eyes, sporting oversized glasses and a superhero t-shirt.",
+      "subject_detection_keywords": "boy glasses",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "glasses"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 6,
+      "character_short_prompt": "young boy with glasses"
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A fierce, bearded pirate sporting a colorful bandana, a wooden leg, and an ornate cutlass hanging from his belt.",
+      "subject_detection_keywords": "pirate bearded wooden",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "bearded",
+        "wooden"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 10,
+      "character_short_prompt": "bearded pirate with a wooden leg"
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy with glasses and a bearded pirate with a wooden leg are examining a treasure map together under the flickering light of a lantern on a sandy beach at sunset.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "glasses"
+      ],
+      [
+        "pirate",
+        "bearded",
+        "wooden"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

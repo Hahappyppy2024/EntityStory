@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_074",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 74,
+    "num_subjects": 1,
+    "original_character_indices": [
+      15
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Ballerina",
+      "prompt": "A graceful ballerina on tiptoe, in a tutu, performing an elegant pirouette under the spotlight.",
+      "subject_detection_keywords": "ballerina tutu pirouette",
+      "word_token_idx": {},
+      "subject_word": [
+        "ballerina",
+        "tutu",
+        "pirouette"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 15,
+      "character_short_prompt": "Ballerina in tutu performing pirouette."
+    }
+  ],
+  "scene": {
+    "prompt": "A graceful ballerina in a white tutu performs a pirouette on a sunlit, wooden stage, her posture impeccable as she balances delicately on one toe.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "ballerina",
+        "tutu",
+        "pirouette"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

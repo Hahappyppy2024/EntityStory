@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_111",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 111,
+    "num_subjects": 1,
+    "original_character_indices": [
+      81
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Sailor",
+      "prompt": "A seasoned sailor, tattooed arms steering the ship, the ocean spray misting his bearded face, eyes on the horizon.",
+      "subject_detection_keywords": "sailor tattooed ship",
+      "word_token_idx": {},
+      "subject_word": [
+        "sailor",
+        "tattooed",
+        "ship"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 81,
+      "character_short_prompt": "tattooed sailor"
+    }
+  ],
+  "scene": {
+    "prompt": "A tattooed sailor with weathered skin, stands at a ship's helm, gazing towards the horizon, seabirds circling above.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "sailor",
+        "tattooed",
+        "ship"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

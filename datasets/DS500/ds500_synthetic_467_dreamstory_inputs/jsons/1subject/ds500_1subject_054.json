@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_054",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 54,
+    "num_subjects": 1,
+    "original_character_indices": [
+      114
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Pixie",
+      "prompt": "A playful pixie, darting among the flowers, laughter like bells, leaving a trail of sparkling dust.",
+      "subject_detection_keywords": "pixie playful sparkling",
+      "word_token_idx": {},
+      "subject_word": [
+        "pixie",
+        "playful",
+        "sparkling"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 114,
+      "character_short_prompt": "Playful pixie with sparkling dust."
+    }
+  ],
+  "scene": {
+    "prompt": "A playful pixie sprinkling sparkling dust over a lush, green forest, wings shimmering in the sunlight as delicate flowers bloom around her.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "pixie",
+        "playful",
+        "sparkling"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

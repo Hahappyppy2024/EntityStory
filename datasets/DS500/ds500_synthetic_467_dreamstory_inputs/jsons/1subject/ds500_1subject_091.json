@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_091",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 91,
+    "num_subjects": 1,
+    "original_character_indices": [
+      47
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Poet",
+      "prompt": "A reflective poet, gazing out a window, pen in hand, composing verses inspired by the falling rain.",
+      "subject_detection_keywords": "poet gazing window",
+      "word_token_idx": {},
+      "subject_word": [
+        "poet",
+        "gazing",
+        "window"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 47,
+      "character_short_prompt": "Poet gazing out a window."
+    }
+  ],
+  "scene": {
+    "prompt": "A thoughtful poet, standing by a large open window, gazing deeply into a lush garden, with a quill and paper in hand, lost in inspiration.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "poet",
+        "gazing",
+        "window"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

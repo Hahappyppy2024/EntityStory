@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_062",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 62,
+    "num_subjects": 1,
+    "original_character_indices": [
+      35
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Athlete",
+      "prompt": "A determined athlete crossing the finish line, arms raised in victory, sweat glistening on their brow.",
+      "subject_detection_keywords": "athlete victorious",
+      "word_token_idx": {},
+      "subject_word": [
+        "athlete",
+        "victorious"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 35,
+      "character_short_prompt": "Victorious Athlete"
+    }
+  ],
+  "scene": {
+    "prompt": "A victorious athlete standing on a podium, raising a gold medal high, with a crowd cheering in the background under a bright, sunny sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "athlete",
+        "victorious"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

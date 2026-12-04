@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_109",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 109,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A peaceful meadow at sunrise, dewdrops sparkling on the grass and wildflowers, and a single tree standing tall.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

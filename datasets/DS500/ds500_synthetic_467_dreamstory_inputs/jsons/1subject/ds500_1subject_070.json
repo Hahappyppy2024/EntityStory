@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_070",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 70,
+    "num_subjects": 1,
+    "original_character_indices": [
+      63
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Skateboarder",
+      "prompt": "A fearless skateboarder, grinding down a rail, cap turned backward, audience cheering.",
+      "subject_detection_keywords": "skateboarder rail grind",
+      "word_token_idx": {},
+      "subject_word": [
+        "skateboarder",
+        "rail",
+        "grind"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 63,
+      "character_short_prompt": "Skateboarder performing a rail grind."
+    }
+  ],
+  "scene": {
+    "prompt": "A skateboarder expertly performs a rail grind on a vibrant urban skatepark rail, showcasing dynamic balance and focus.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "skateboarder",
+        "rail",
+        "grind"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

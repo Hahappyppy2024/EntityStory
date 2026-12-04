@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_006",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 6,
+    "num_subjects": 1,
+    "original_character_indices": [
+      72
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Explorer",
+      "prompt": "An intrepid explorer, map in hand, compass dangling from her neck, standing at the edge of an uncharted jungle.",
+      "subject_detection_keywords": "explorer female map",
+      "word_token_idx": {},
+      "subject_word": [
+        "explorer",
+        "female",
+        "map"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 72,
+      "character_short_prompt": "Female explorer with map and compass."
+    }
+  ],
+  "scene": {
+    "prompt": "A female explorer, dressed in a rugged outfit, stands on a rocky cliff, holding a map and compass, gazing out over a misty, dense jungle below.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "explorer",
+        "female",
+        "map"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

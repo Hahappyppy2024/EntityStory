@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_011",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 11,
+    "num_subjects": 1,
+    "original_character_indices": [
+      46
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Sculptor",
+      "prompt": "A meticulous sculptor, chiseling into stone, creating a masterpiece from a block of marble.",
+      "subject_detection_keywords": "sculptor meticulous creating",
+      "word_token_idx": {},
+      "subject_word": [
+        "sculptor",
+        "meticulous",
+        "creating"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 46,
+      "character_short_prompt": "meticulous sculptor"
+    }
+  ],
+  "scene": {
+    "prompt": "A meticulous sculptor, surrounded by marble dust, chisels away at a giant block of marble, creating a lifelike statue under the soft glow of a skylight.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "sculptor",
+        "meticulous",
+        "creating"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

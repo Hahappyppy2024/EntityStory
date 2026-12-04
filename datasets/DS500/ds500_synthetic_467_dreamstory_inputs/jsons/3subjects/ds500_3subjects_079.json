@@ -1,0 +1,81 @@
+{
+  "test_case_name": "ds500_3subjects_079",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "3subjects",
+    "case_index": 79,
+    "num_subjects": 3,
+    "original_character_indices": [
+      1,
+      11,
+      14
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "astronaut",
+      "prompt": "A futuristic astronaut in a sleek white suit with blue lights, visor up, revealing a face filled with wonder.",
+      "subject_detection_keywords": "astronaut futuristic",
+      "word_token_idx": {},
+      "subject_word": [
+        "astronaut",
+        "futuristic"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 1,
+      "character_short_prompt": "futuristic astronaut with a visor up."
+    },
+    {
+      "subject_name": "man",
+      "prompt": "A dapper man in his 30s, with a neat beard, sharp eyes, wearing a tailored suit and a pocket watch.",
+      "subject_detection_keywords": "man dapper pocket",
+      "word_token_idx": {},
+      "subject_word": [
+        "man",
+        "dapper",
+        "pocket"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "a dapper man with a beard and pocket watch."
+    },
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    }
+  ],
+  "scene": {
+    "prompt": "A futuristic astronaut, a dapper man with a pocket watch, and a pirate captain stand side by side on a misty dock, overlooking a starlit ocean.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "astronaut",
+        "futuristic"
+      ],
+      [
+        "man",
+        "dapper",
+        "pocket"
+      ],
+      [
+        "pirate",
+        "captain"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      [],
+      []
+    ]
+  }
+}

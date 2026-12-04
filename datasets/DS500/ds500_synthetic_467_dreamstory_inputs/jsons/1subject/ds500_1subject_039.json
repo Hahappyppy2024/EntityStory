@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_039",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 39,
+    "num_subjects": 1,
+    "original_character_indices": [
+      70
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Queen",
+      "prompt": "A regal queen, crown gleaming, robed in velvet and ermine, scepter in hand, an air of authority and grace.",
+      "subject_detection_keywords": "queen regal crown",
+      "word_token_idx": {},
+      "subject_word": [
+        "queen",
+        "regal",
+        "crown"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 70,
+      "character_short_prompt": "A regal queen, crown, velvet robe, scepter."
+    }
+  ],
+  "scene": {
+    "prompt": "A regal queen in a velvet robe, holding a scepter, sits on a golden throne adorned with rubies, her crown catching the light.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "queen",
+        "regal",
+        "crown"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

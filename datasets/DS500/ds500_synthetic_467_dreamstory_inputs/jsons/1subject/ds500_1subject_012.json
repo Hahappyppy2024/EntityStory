@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_012",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 12,
+    "num_subjects": 1,
+    "original_character_indices": [
+      43
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Inventor",
+      "prompt": "An eccentric inventor, surrounded by gadgets and blueprints, adjusting their goggles in anticipation of a breakthrough.",
+      "subject_detection_keywords": "inventor goggled blueprints",
+      "word_token_idx": {},
+      "subject_word": [
+        "inventor",
+        "goggled",
+        "blueprints"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 43,
+      "character_short_prompt": "Goggled inventor with blueprints and gadgets."
+    }
+  ],
+  "scene": {
+    "prompt": "A goggled inventor, surrounded by scattered blueprints and quirky, gleaming gadgets, works tirelessly in a cluttered, dimly-lit workshop.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "inventor",
+        "goggled",
+        "blueprints"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

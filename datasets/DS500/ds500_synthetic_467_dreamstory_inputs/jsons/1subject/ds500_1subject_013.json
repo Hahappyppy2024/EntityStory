@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_013",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 13,
+    "num_subjects": 1,
+    "original_character_indices": [
+      82
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Sorcerer",
+      "prompt": "A powerful sorcerer, cloak adorned with mystical symbols, casting a spell, the air crackling with magic.",
+      "subject_detection_keywords": "sorcerer casting spell",
+      "word_token_idx": {},
+      "subject_word": [
+        "sorcerer",
+        "casting",
+        "spell"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 82,
+      "character_short_prompt": "A sorcerer casting a spell."
+    }
+  ],
+  "scene": {
+    "prompt": "A sorcerer in a flowing robe stands atop a cliff at sunset, casting a spell with a glowing staff, magical runes floating around, and a fierce wind billowing his cloak.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "sorcerer",
+        "casting",
+        "spell"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

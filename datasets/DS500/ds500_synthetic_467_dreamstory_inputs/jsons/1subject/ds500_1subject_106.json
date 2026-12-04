@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_106",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 106,
+    "num_subjects": 1,
+    "original_character_indices": [
+      31
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Ninja",
+      "prompt": "A stealthy ninja in black, leaping across rooftops under the cover of night, katana at the ready.",
+      "subject_detection_keywords": "ninja black katana",
+      "word_token_idx": {},
+      "subject_word": [
+        "ninja",
+        "black",
+        "katana"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 31,
+      "character_short_prompt": "Black ninja with katana"
+    }
+  ],
+  "scene": {
+    "prompt": "A black ninja with a katana stands poised atop a misty mountain under a full moon, his silhouette sharply outlined against the glowing sky, ready to strike.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "ninja",
+        "black",
+        "katana"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

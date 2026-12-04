@@ -1,0 +1,68 @@
+{
+  "story_id": "sample_forest_story",
+  "story_title": "The Forest Lantern",
+  "target_audience": "children",
+  "style": "warm child-safe storybook illustration",
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "text": "Lina enters a quiet forest while holding a small lantern.",
+      "subject_ids": ["subj_lina"],
+      "object_ids": ["obj_lantern"]
+    },
+    {
+      "scene_id": "scene_002",
+      "text": "Lina uses the lantern to find a friendly white rabbit near an old tree.",
+      "subject_ids": ["subj_lina", "subj_rabbit"],
+      "object_ids": ["obj_lantern", "obj_tree"]
+    }
+  ],
+  "subjects": [
+    {
+      "subject_id": "subj_lina",
+      "name": "Lina",
+      "anchor": "Lina, a brave child with a yellow raincoat and short brown hair"
+    },
+    {
+      "subject_id": "subj_rabbit",
+      "name": "white rabbit",
+      "anchor": "a friendly small white rabbit with soft ears"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "obj_lantern",
+      "name": "lantern",
+      "anchor": "a glowing small lantern held by Lina"
+    },
+    {
+      "object_id": "obj_tree",
+      "name": "old tree",
+      "anchor": "an old tree with a round hollow in its trunk"
+    }
+  ],
+  "scene_anchors": [
+    {
+      "scene_id": "scene_001",
+      "required_subject_ids": ["subj_lina"],
+      "required_object_ids": ["obj_lantern"],
+      "required_relations": ["Lina holds the lantern"],
+      "safety_constraints": []
+    },
+    {
+      "scene_id": "scene_002",
+      "required_subject_ids": ["subj_lina", "subj_rabbit"],
+      "required_object_ids": ["obj_lantern", "obj_tree"],
+      "required_relations": ["Lina uses the lantern", "rabbit stays near the old tree"],
+      "safety_constraints": []
+    }
+  ],
+  "story_progression_tree": [
+    {"scene_id": "scene_001", "state": "Lina starts her journey with the lantern."},
+    {"scene_id": "scene_002", "state": "The lantern helps Lina find the rabbit."}
+  ],
+  "story_semantics_tree": [
+    {"scene_id": "scene_001", "theme": "beginning of exploration"},
+    {"scene_id": "scene_002", "theme": "discovery and companionship"}
+  ]
+}

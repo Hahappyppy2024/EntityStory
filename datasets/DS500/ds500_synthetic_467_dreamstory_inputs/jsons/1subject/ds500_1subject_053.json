@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_053",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 53,
+    "num_subjects": 1,
+    "original_character_indices": [
+      83
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Squire",
+      "prompt": "A loyal squire, eager and youthful, polishing a suit of armor, dreaming of knighthood, under the watchful eye of his mentor.",
+      "subject_detection_keywords": "squire eager armor",
+      "word_token_idx": {},
+      "subject_word": [
+        "squire",
+        "eager",
+        "armor"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 83,
+      "character_short_prompt": "Eager squire polishing armor."
+    }
+  ],
+  "scene": {
+    "prompt": "An eager young squire, with short brown hair and a focused expression, diligently polishes a shining suit of armor in a sunlit medieval courtyard, surrounded by ancient stone walls and blooming flowers.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "squire",
+        "eager",
+        "armor"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

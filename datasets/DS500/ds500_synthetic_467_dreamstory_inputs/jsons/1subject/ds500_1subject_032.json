@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_032",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 32,
+    "num_subjects": 1,
+    "original_character_indices": [
+      17
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Nurse",
+      "prompt": "A compassionate nurse in scrubs, offering comfort with a reassuring smile, holding a patient’s hand.",
+      "subject_detection_keywords": "nurse caring scrubs",
+      "word_token_idx": {},
+      "subject_word": [
+        "nurse",
+        "caring",
+        "scrubs"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 17,
+      "character_short_prompt": "Caring nurse in scrubs"
+    }
+  ],
+  "scene": {
+    "prompt": "A caring nurse in scrubs gently tends to a patient in a bright, sunlit hospital room, surrounded by blooming flowers on the windowsill.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "nurse",
+        "caring",
+        "scrubs"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

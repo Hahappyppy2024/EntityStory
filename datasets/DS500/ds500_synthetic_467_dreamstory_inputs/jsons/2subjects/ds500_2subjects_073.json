@@ -1,0 +1,64 @@
+{
+  "test_case_name": "ds500_2subjects_073",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 73,
+    "num_subjects": 2,
+    "original_character_indices": [
+      14,
+      15
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "pirate",
+      "prompt": "A rugged pirate captain with a tricorner hat, an eye patch, and a hook for a hand.",
+      "subject_detection_keywords": "pirate captain eye",
+      "word_token_idx": {},
+      "subject_word": [
+        "pirate",
+        "captain",
+        "eye"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 14,
+      "character_short_prompt": "a pirate captain with an eye patch and a hook."
+    },
+    {
+      "subject_name": "Wizard",
+      "prompt": "An ancient wizard with flowing robes, a long beard, and a pointed hat, casting a spell with a gnarled wand.",
+      "subject_detection_keywords": "wizard ancient wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "wizard",
+        "ancient",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 15,
+      "character_short_prompt": "Ancient wizard with wand."
+    }
+  ],
+  "scene": {
+    "prompt": "A pirate captain with an eye patch and a hook stands beside an ancient wizard with a wand, both overlooking a treasure map on a wooden table under the dim light of a lantern.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "pirate",
+        "captain",
+        "eye"
+      ],
+      [
+        "wizard",
+        "ancient",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

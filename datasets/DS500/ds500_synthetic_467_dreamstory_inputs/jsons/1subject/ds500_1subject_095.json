@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_095",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 95,
+    "num_subjects": 1,
+    "original_character_indices": [
+      2
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Woman",
+      "prompt": "A vibrant street artist, with rainbow-dyed hair and tattoos, wearing overalls splattered with paint.",
+      "subject_detection_keywords": "street artist rainbow",
+      "word_token_idx": {},
+      "subject_word": [
+        "street",
+        "artist",
+        "rainbow"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 2,
+      "character_short_prompt": "A vibrant street artist with rainbow-dyed hair and tattoos."
+    }
+  ],
+  "scene": {
+    "prompt": "A street artist with rainbow-dyed hair and tattoos paints a colorful mural on an urban wall, surrounded by cans of spray paint.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "street",
+        "artist",
+        "rainbow"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

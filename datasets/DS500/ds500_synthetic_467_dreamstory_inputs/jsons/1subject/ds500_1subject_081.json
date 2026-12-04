@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_081",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 81,
+    "num_subjects": 1,
+    "original_character_indices": [
+      94
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "knight",
+      "prompt": "A determined knight, cross emblazoned on his shield, sword raised, a bastion of faith and ferocity.",
+      "subject_detection_keywords": "knight fervent sword",
+      "word_token_idx": {},
+      "subject_word": [
+        "knight",
+        "fervent",
+        "sword"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 94,
+      "character_short_prompt": "A fervent knight"
+    }
+  ],
+  "scene": {
+    "prompt": "A fervent knight in shining armor stands proudly on a grassy hill, his sword raised towards the sky as the sun sets behind him, casting a golden glow over the landscape.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "knight",
+        "fervent",
+        "sword"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

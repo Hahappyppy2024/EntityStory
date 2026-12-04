@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_086",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 86,
+    "num_subjects": 1,
+    "original_character_indices": [
+      120
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Sphynx",
+      "prompt": "A riddle-speaking sphinx, lion's body at rest, human head pondering, challenging travelers with enigmas.",
+      "subject_detection_keywords": "riddle sphinx pondering",
+      "word_token_idx": {},
+      "subject_word": [
+        "riddle",
+        "sphinx",
+        "pondering"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 120,
+      "character_short_prompt": "Riddle-speaking sphinx"
+    }
+  ],
+  "scene": {
+    "prompt": "A wise sphinx perched atop a stone pedestal, its tail curled around its paws, while a traveler stands before it, pondering a cryptic riddle.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "riddle",
+        "sphinx",
+        "pondering"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

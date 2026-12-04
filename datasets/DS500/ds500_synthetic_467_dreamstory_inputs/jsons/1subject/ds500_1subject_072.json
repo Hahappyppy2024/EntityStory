@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_072",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 72,
+    "num_subjects": 1,
+    "original_character_indices": [
+      50
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Monk",
+      "prompt": "A serene monk in orange robes, meditating in peace, amidst the tranquility of an ancient temple.",
+      "subject_detection_keywords": "monk orange robes",
+      "word_token_idx": {},
+      "subject_word": [
+        "monk",
+        "orange",
+        "robes"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 50,
+      "character_short_prompt": "Monk in orange robes"
+    }
+  ],
+  "scene": {
+    "prompt": "A serene monk in orange robes meditates beside a tranquil mountain stream, surrounded by lush greenery and soft morning light filtering through the trees.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "monk",
+        "orange",
+        "robes"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

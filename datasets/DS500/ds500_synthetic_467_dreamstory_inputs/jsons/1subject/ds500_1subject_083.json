@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_083",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 83,
+    "num_subjects": 1,
+    "original_character_indices": [
+      100
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Gypsy",
+      "prompt": "A free-spirited gypsy, scarves billowing, crystal ball glowing, reading fortunes under the moonlight.",
+      "subject_detection_keywords": "fortune teller crystal",
+      "word_token_idx": {},
+      "subject_word": [
+        "fortune",
+        "teller",
+        "crystal"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 100,
+      "character_short_prompt": "Fortune-teller with crystal ball"
+    }
+  ],
+  "scene": {
+    "prompt": "A mystical fortune-teller gazes into a glowing crystal ball, surrounded by dimly lit candles, with tarot cards scattered on a velvet tablecloth in a shadowy, tented room.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "fortune",
+        "teller",
+        "crystal"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

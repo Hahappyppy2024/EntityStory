@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_107",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 107,
+    "num_subjects": 1,
+    "original_character_indices": [
+      68
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Dragon",
+      "prompt": "A majestic dragon perched atop a rocky cliff, scales glinting in the sun, wings folded, smoke drifting from its nostrils.",
+      "subject_detection_keywords": "dragon majestic cliff",
+      "word_token_idx": {},
+      "subject_word": [
+        "dragon",
+        "majestic",
+        "cliff"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 68,
+      "character_short_prompt": "Majestic dragon on cliff"
+    }
+  ],
+  "scene": {
+    "prompt": "A majestic dragon perches atop a rugged cliff, its scales shimmering in the sunset, wings slightly unfurled and eyes gazing across the vast landscape.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "dragon",
+        "majestic",
+        "cliff"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_097",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 97,
+    "num_subjects": 1,
+    "original_character_indices": [
+      113
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Phoenix",
+      "prompt": "A glorious phoenix, flames wreathing its body as it rises from ashes, a cry piercing the dawn, symbol of rebirth.",
+      "subject_detection_keywords": "phoenix flaming ashes",
+      "word_token_idx": {},
+      "subject_word": [
+        "phoenix",
+        "flaming",
+        "ashes"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 113,
+      "character_short_prompt": "Flaming phoenix rising from ashes."
+    }
+  ],
+  "scene": {
+    "prompt": "A majestic flaming phoenix, with wings ablaze, rises from a pile of glowing ashes against a twilight sky, symbolizing rebirth and renewal.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "phoenix",
+        "flaming",
+        "ashes"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

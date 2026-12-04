@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_029",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 29,
+    "num_subjects": 1,
+    "original_character_indices": [
+      27
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Journalist",
+      "prompt": "An inquisitive journalist with a notepad, asking pressing questions, camera slung over their shoulder.",
+      "subject_detection_keywords": "journalist inquisitive camera",
+      "word_token_idx": {},
+      "subject_word": [
+        "journalist",
+        "inquisitive",
+        "camera"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 27,
+      "character_short_prompt": "Inquisitive journalist with a camera."
+    }
+  ],
+  "scene": {
+    "prompt": "An inquisitive journalist with a camera, snapping photos in a bustling city square, capturing the essence of urban life, with curious eyes and a keen focus.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "journalist",
+        "inquisitive",
+        "camera"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

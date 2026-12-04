@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_121",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 121,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "A tranquil Japanese garden in spring, cherry blossoms in full bloom, and a gently flowing koi pond.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

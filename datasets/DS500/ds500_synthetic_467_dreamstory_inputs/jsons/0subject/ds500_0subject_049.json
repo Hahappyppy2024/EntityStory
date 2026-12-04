@@ -1,0 +1,18 @@
+{
+  "test_case_name": "ds500_0subject_049",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "0subject",
+    "case_index": 49,
+    "num_subjects": 0,
+    "original_character_indices": []
+  },
+  "subjects": [],
+  "scene": {
+    "prompt": "An isolated lighthouse during a thunderstorm, waves crashing against the rocky shore, lightning illuminating the scene.",
+    "word_token_idx": {},
+    "subject_word": [],
+    "ref_token_idx": []
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_059",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 59,
+    "num_subjects": 1,
+    "original_character_indices": [
+      32
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Clown",
+      "prompt": "A colorful clown with a red nose and oversized shoes, juggling brightly colored balls with a big smile.",
+      "subject_detection_keywords": "clown colorful oversized",
+      "word_token_idx": {},
+      "subject_word": [
+        "clown",
+        "colorful",
+        "oversized"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 32,
+      "character_short_prompt": "Colorful juggling clown with oversized shoes."
+    }
+  ],
+  "scene": {
+    "prompt": "A colorful clown juggles vibrant balls in a circus ring, his oversized shoes comically sprawled as children cheer gleefully around him.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "clown",
+        "colorful",
+        "oversized"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

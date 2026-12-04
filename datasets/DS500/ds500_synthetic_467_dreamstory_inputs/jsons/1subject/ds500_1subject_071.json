@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_071",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 71,
+    "num_subjects": 1,
+    "original_character_indices": [
+      97
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Druid",
+      "prompt": "A wise druid, cloak of leaves, communing with the spirits of nature, standing stone circles whispering ancient secrets.",
+      "subject_detection_keywords": "druid wise leaves",
+      "word_token_idx": {},
+      "subject_word": [
+        "druid",
+        "wise",
+        "leaves"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 97,
+      "character_short_prompt": "A wise druid with a leaf cloak."
+    }
+  ],
+  "scene": {
+    "prompt": "A wise druid stands in an ancient forest, cloaked in leaves that blend with the surrounding foliage, staff in hand, a symbol of nature's power etched into the ground at their feet.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "druid",
+        "wise",
+        "leaves"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

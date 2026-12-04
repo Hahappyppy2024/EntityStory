@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_090",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 90,
+    "num_subjects": 1,
+    "original_character_indices": [
+      119
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Siren",
+      "prompt": "A seductive siren, voice weaving a spell over the seas, sailors drawn to their doom, waves crashing around her rocky perch.",
+      "subject_detection_keywords": "siren seductive",
+      "word_token_idx": {},
+      "subject_word": [
+        "siren",
+        "seductive"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 119,
+      "character_short_prompt": "Seductive siren on rocky perch."
+    }
+  ],
+  "scene": {
+    "prompt": "A seductive siren perched on a jagged, moss-covered rock, her long, flowing hair cascading down her shoulders as she sings into the misty ocean air, her tail shimmering under the moonlight.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "siren",
+        "seductive"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

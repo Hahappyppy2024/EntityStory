@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_003",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 3,
+    "num_subjects": 1,
+    "original_character_indices": [
+      55
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Veterinarian",
+      "prompt": "A compassionate veterinarian, gently examining a puppy, stethoscope in hand, in a clinic.",
+      "subject_detection_keywords": "veterinarian compassionate puppy",
+      "word_token_idx": {},
+      "subject_word": [
+        "veterinarian",
+        "compassionate",
+        "puppy"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 55,
+      "character_short_prompt": "Compassionate veterinarian with puppy in clinic."
+    }
+  ],
+  "scene": {
+    "prompt": "A compassionate veterinarian gently examines a small, fluffy puppy on an examination table in a well-lit clinic, surrounded by medical equipment and animal posters on the walls.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "veterinarian",
+        "compassionate",
+        "puppy"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

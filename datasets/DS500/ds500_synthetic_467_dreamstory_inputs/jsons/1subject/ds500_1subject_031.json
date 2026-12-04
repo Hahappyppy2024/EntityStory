@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_031",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 31,
+    "num_subjects": 1,
+    "original_character_indices": [
+      121
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Succubus",
+      "prompt": "A sultry succubus, wings unfurling in the shadows, allure irresistible, weaving dreams into nightmares.",
+      "subject_detection_keywords": "succubus sultry irresistible",
+      "word_token_idx": {},
+      "subject_word": [
+        "succubus",
+        "sultry",
+        "irresistible"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 121,
+      "character_short_prompt": "Sultry succubus with irresistible allure."
+    }
+  ],
+  "scene": {
+    "prompt": "A sultry succubus stands in a dimly lit, opulent boudoir, her wings gently unfurled, casting an irresistible gaze towards the viewer, surrounded by flickering candles and velvet drapes.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "succubus",
+        "sultry",
+        "irresistible"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

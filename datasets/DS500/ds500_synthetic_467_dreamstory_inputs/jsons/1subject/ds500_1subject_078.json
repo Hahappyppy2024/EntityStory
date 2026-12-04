@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_078",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 78,
+    "num_subjects": 1,
+    "original_character_indices": [
+      0
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Boy",
+      "prompt": "A young boy wearing oversized goggles and a handmade cape, pretending to be a superhero on a playground.",
+      "subject_detection_keywords": "boy oversized goggles",
+      "word_token_idx": {},
+      "subject_word": [
+        "boy",
+        "oversized",
+        "goggles"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 0,
+      "character_short_prompt": "Young boy with oversized goggles and cape"
+    }
+  ],
+  "scene": {
+    "prompt": "A young boy wearing oversized goggles and a flowing cape stands on a windy hill, his arms outstretched as if ready to fly, looking towards the sky with excitement.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "boy",
+        "oversized",
+        "goggles"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

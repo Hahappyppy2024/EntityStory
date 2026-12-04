@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_063",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 63,
+    "num_subjects": 1,
+    "original_character_indices": [
+      128
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Yeti",
+      "prompt": "A reclusive yeti, fur thick with snow, eyes peering curiously from a cave, footsteps disappearing into the blizzard.",
+      "subject_detection_keywords": "yeti reclusive fur",
+      "word_token_idx": {},
+      "subject_word": [
+        "yeti",
+        "reclusive",
+        "fur"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 128,
+      "character_short_prompt": "Reclusive yeti"
+    }
+  ],
+  "scene": {
+    "prompt": "A reclusive yeti peeks curiously from behind a snow-draped pine, its ice-blue eyes gleaming against a blizzard-white fur.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "yeti",
+        "reclusive",
+        "fur"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

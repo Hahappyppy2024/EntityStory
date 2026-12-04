@@ -57,5 +57,6 @@ reproduction of every numerical table in the paper.
 Source and prompt templates were imported from the supplied Code and Data
 supplement. The embedded `.env` and original submission ZIPs are excluded
 from Git; `.env.example` contains blank credentials and portable paths.
-The technical PDF and video are included. Dataset copies remain local.
+The technical PDF is included. The demonstration video is omitted.
+The supplied dataset copy is included under `datasets/DS500/`; see DATASET.md.
 No GPU generation or paid API calls were performed during repository preparation.

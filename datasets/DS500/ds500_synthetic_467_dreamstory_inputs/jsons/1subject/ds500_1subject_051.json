@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_051",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 51,
+    "num_subjects": 1,
+    "original_character_indices": [
+      12
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Singer",
+      "prompt": "A glamorous pop star on stage, with a sparkling dress and a microphone, in the midst of hitting a high note.",
+      "subject_detection_keywords": "glamorous pop star",
+      "word_token_idx": {},
+      "subject_word": [
+        "glamorous",
+        "pop",
+        "star"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 12,
+      "character_short_prompt": "Glamorous pop star with sparkling dress and microphone."
+    }
+  ],
+  "scene": {
+    "prompt": "A glamorous pop star in a sparkling dress, holding a microphone, stands under a spotlight on a concert stage with thousands of cheering fans in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "glamorous",
+        "pop",
+        "star"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

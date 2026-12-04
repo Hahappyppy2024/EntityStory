@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_027",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 27,
+    "num_subjects": 1,
+    "original_character_indices": [
+      62
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Surfer",
+      "prompt": "A carefree surfer, riding a towering wave, the ocean roaring around them.",
+      "subject_detection_keywords": "surfer wave towering",
+      "word_token_idx": {},
+      "subject_word": [
+        "surfer",
+        "wave",
+        "towering"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 62,
+      "character_short_prompt": "Surfer riding a wave"
+    }
+  ],
+  "scene": {
+    "prompt": "A surfer with sun-bleached hair rides a towering, crystal-blue wave, balancing expertly on a brightly colored surfboard, with the sun setting in the background casting an orange glow over the ocean.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "surfer",
+        "wave",
+        "towering"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

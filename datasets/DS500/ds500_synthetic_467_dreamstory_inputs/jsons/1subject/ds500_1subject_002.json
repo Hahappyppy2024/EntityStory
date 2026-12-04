@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_002",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 2,
+    "num_subjects": 1,
+    "original_character_indices": [
+      45
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Artist",
+      "prompt": "An abstract artist, brush in hand, covering a canvas with bold strokes of vibrant colors.",
+      "subject_detection_keywords": "artist abstract vibrant",
+      "word_token_idx": {},
+      "subject_word": [
+        "artist",
+        "abstract",
+        "vibrant"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 45,
+      "character_short_prompt": "abstract artist with vibrant colors"
+    }
+  ],
+  "scene": {
+    "prompt": "An abstract artist, palette in hand, splashes vibrant colors across a large canvas in a sunlit studio, surrounded by scattered paint tubes and brushes.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "artist",
+        "abstract",
+        "vibrant"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

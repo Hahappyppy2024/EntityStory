@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_048",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 48,
+    "num_subjects": 1,
+    "original_character_indices": [
+      129
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Yogini",
+      "prompt": "A serene yogini, limbs entwined in a complex pose, breathing deep, a calm oasis in the midst of chaos.",
+      "subject_detection_keywords": "yogini serene",
+      "word_token_idx": {},
+      "subject_word": [
+        "yogini",
+        "serene"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 129,
+      "character_short_prompt": "A serene yogini"
+    }
+  ],
+  "scene": {
+    "prompt": "A serene yogini meditating peacefully beside a tranquil lake, surrounded by softly glowing lanterns under a starry twilight sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "yogini",
+        "serene"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_103",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 103,
+    "num_subjects": 1,
+    "original_character_indices": [
+      74
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Giant",
+      "prompt": "A towering giant, smiling down at the world below, trees used as toothpicks, clouds tangling in his hair.",
+      "subject_detection_keywords": "giant towering cloud",
+      "word_token_idx": {},
+      "subject_word": [
+        "giant",
+        "towering",
+        "cloud"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 74,
+      "character_short_prompt": "Towering giant with cloud-tangled hair"
+    }
+  ],
+  "scene": {
+    "prompt": "A towering giant with cloud-tangled hair stands amidst a misty forest, his head brushing against the swirling morning fog, eyes gazing thoughtfully into the distance.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "giant",
+        "towering",
+        "cloud"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

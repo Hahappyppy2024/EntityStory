@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_020",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 20,
+    "num_subjects": 1,
+    "original_character_indices": [
+      80
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Princess",
+      "prompt": "A beautiful princess, hair cascading in waves, a tiara sparkling, looking longingly out of a castle window.",
+      "subject_detection_keywords": "princess beautiful cascading",
+      "word_token_idx": {},
+      "subject_word": [
+        "princess",
+        "beautiful",
+        "cascading"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 80,
+      "character_short_prompt": "Beautiful princess with cascading hair and sparkling tiara."
+    }
+  ],
+  "scene": {
+    "prompt": "A beautiful princess with long, cascading hair and a sparkling tiara stands gracefully in a lush, enchanted forest, surrounded by twinkling fireflies.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "princess",
+        "beautiful",
+        "cascading"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

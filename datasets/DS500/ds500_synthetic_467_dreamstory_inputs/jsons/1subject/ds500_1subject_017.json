@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_017",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 17,
+    "num_subjects": 1,
+    "original_character_indices": [
+      51
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Viking",
+      "prompt": "A fearsome Viking warrior with braided beard, wielding an axe, aboard a dragon-headed longship.",
+      "subject_detection_keywords": "viking warrior axe",
+      "word_token_idx": {},
+      "subject_word": [
+        "viking",
+        "warrior",
+        "axe"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 51,
+      "character_short_prompt": "Viking warrior with an axe"
+    }
+  ],
+  "scene": {
+    "prompt": "A Viking warrior stands on a rocky shoreline, wielding a large axe, with a stormy sea and dark clouds in the background.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "viking",
+        "warrior",
+        "axe"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

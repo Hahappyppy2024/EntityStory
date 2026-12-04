@@ -1,0 +1,41 @@
+{
+  "test_case_name": "ds500_1subject_007",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 7,
+    "num_subjects": 1,
+    "original_character_indices": [
+      65
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Swimmer",
+      "prompt": "A determined swimmer, cutting through the water, on the verge of breaking a record.",
+      "subject_detection_keywords": "swimmer competitive",
+      "word_token_idx": {},
+      "subject_word": [
+        "swimmer",
+        "competitive"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 65,
+      "character_short_prompt": "Competitive swimmer"
+    }
+  ],
+  "scene": {
+    "prompt": "A competitive swimmer dives gracefully into an Olympic-sized pool, creating a splash, with focused eyes and powerful strokes, racing against time in a crowded, cheering stadium.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "swimmer",
+        "competitive"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

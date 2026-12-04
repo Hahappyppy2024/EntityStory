@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_023",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 23,
+    "num_subjects": 1,
+    "original_character_indices": [
+      19
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Teacher",
+      "prompt": "An inspiring teacher in front of a classroom, chalk in hand, turning towards a chalkboard full of equations.",
+      "subject_detection_keywords": "teacher educational chalk",
+      "word_token_idx": {},
+      "subject_word": [
+        "teacher",
+        "educational",
+        "chalk"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 19,
+      "character_short_prompt": "Educational teacher with chalk"
+    }
+  ],
+  "scene": {
+    "prompt": "An educational teacher stands in front of a blackboard, holding chalk, mid-stroke as they turn to explain the concept to an unseen class.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "teacher",
+        "educational",
+        "chalk"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

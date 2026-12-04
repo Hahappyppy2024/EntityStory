@@ -1,0 +1,62 @@
+{
+  "test_case_name": "ds500_2subjects_046",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "2subjects",
+    "case_index": 46,
+    "num_subjects": 2,
+    "original_character_indices": [
+      4,
+      9
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "cat",
+      "prompt": "An elegant, sleek Siamese cat, with piercing blue eyes.",
+      "subject_detection_keywords": "cat siamese",
+      "word_token_idx": {},
+      "subject_word": [
+        "cat",
+        "siamese"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 4,
+      "character_short_prompt": "siamese cat lounging on a book"
+    },
+    {
+      "subject_name": "chef",
+      "prompt": "A cheerful, portly chef with a towering white hat, flour-dusted apron.",
+      "subject_detection_keywords": "chef portly white",
+      "word_token_idx": {},
+      "subject_word": [
+        "chef",
+        "portly",
+        "white"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 9,
+      "character_short_prompt": "portly chef with white hat"
+    }
+  ],
+  "scene": {
+    "prompt": "A Siamese cat lounges atop a pile of cookbooks, while a portly chef, wearing a white hat, laughs joyfully beside it, holding a wooden spoon.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cat",
+        "siamese"
+      ],
+      [
+        "chef",
+        "portly",
+        "white"
+      ]
+    ],
+    "ref_token_idx": [
+      [],
+      []
+    ]
+  }
+}

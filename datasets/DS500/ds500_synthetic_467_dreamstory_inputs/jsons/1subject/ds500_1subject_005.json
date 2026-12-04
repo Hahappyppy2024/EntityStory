@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_005",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 5,
+    "num_subjects": 1,
+    "original_character_indices": [
+      84
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Thief",
+      "prompt": "A cunning thief, masked and nimble, slipping through shadows, bag of loot over his shoulder, escaping into the night.",
+      "subject_detection_keywords": "thief masked through",
+      "word_token_idx": {},
+      "subject_word": [
+        "thief",
+        "masked",
+        "through"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 84,
+      "character_short_prompt": "Masked thief with loot."
+    }
+  ],
+  "scene": {
+    "prompt": "A masked thief in a dark cloak dashing through a moonlit alley, clutching a bag of glittering jewels, with old brick buildings on either side.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "thief",
+        "masked",
+        "through"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

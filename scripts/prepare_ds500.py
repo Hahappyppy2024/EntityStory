@@ -25,7 +25,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("data/DS-500/Real-Stories-100"),
+        default=Path("datasets/DS500/Real-Stories-100"),
     )
     return parser.parse_args()
 

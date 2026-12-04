@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_105",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 105,
+    "num_subjects": 1,
+    "original_character_indices": [
+      28
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Robot",
+      "prompt": "A sleek, humanoid robot with glowing eyes, extending a metal hand in a gesture of peace.",
+      "subject_detection_keywords": "robot glowing eyes",
+      "word_token_idx": {},
+      "subject_word": [
+        "robot",
+        "glowing",
+        "eyes"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 28,
+      "character_short_prompt": "Peaceful robot with glowing eyes."
+    }
+  ],
+  "scene": {
+    "prompt": "A serene robot with soft, glowing eyes sits cross-legged in a tranquil forest clearing, surrounded by a gentle mist.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "robot",
+        "glowing",
+        "eyes"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

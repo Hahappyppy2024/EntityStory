@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_109",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 109,
+    "num_subjects": 1,
+    "original_character_indices": [
+      127
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Wraith",
+      "prompt": "A chilling wraith, cloak flowing like mist, face a void of darkness, drifting through walls, a harbinger of doom.",
+      "subject_detection_keywords": "wraith ghostly like",
+      "word_token_idx": {},
+      "subject_word": [
+        "wraith",
+        "ghostly",
+        "like"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 127,
+      "character_short_prompt": "A ghostly wraith."
+    }
+  ],
+  "scene": {
+    "prompt": "A ghostly wraith hovers eerily over an ancient, moonlit graveyard, its translucent form swirling like mist as it glides between weathered tombstones, its faintly glowing eyes searching restlessly.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "wraith",
+        "ghostly",
+        "like"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

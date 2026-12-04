@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_061",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 61,
+    "num_subjects": 1,
+    "original_character_indices": [
+      67
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Wrestler",
+      "prompt": "A bold wrestler, lifting an opponent high, ready to slam them down to the mat, muscles straining.",
+      "subject_detection_keywords": "wrestler muscular opponent",
+      "word_token_idx": {},
+      "subject_word": [
+        "wrestler",
+        "muscular",
+        "opponent"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 67,
+      "character_short_prompt": "Muscular wrestler lifting opponent"
+    }
+  ],
+  "scene": {
+    "prompt": "A muscular wrestler in a vibrant singlet lifts his opponent high above the mat in a crowded arena, showcasing his strength under the bright lights.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "wrestler",
+        "muscular",
+        "opponent"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

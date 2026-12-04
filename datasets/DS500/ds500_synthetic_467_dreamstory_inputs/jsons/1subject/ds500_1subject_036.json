@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_036",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 36,
+    "num_subjects": 1,
+    "original_character_indices": [
+      95
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Cyclops",
+      "prompt": "A solitary cyclops, eye glaring, forging weapons in the depths of his cave, the echo of his hammer ringing out.",
+      "subject_detection_keywords": "cyclops solitary blacksmith",
+      "word_token_idx": {},
+      "subject_word": [
+        "cyclops",
+        "solitary",
+        "blacksmith"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 95,
+      "character_short_prompt": "Solitary cyclops blacksmith"
+    }
+  ],
+  "scene": {
+    "prompt": "A solitary cyclops blacksmith, muscular and towering, forges a sword in a dimly lit, rustic workshop filled with anvils and glowing embers.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "cyclops",
+        "solitary",
+        "blacksmith"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_043",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 43,
+    "num_subjects": 1,
+    "original_character_indices": [
+      73
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Fairy",
+      "prompt": "A tiny fairy, wings fluttering rapidly, casting spells with a tiny wand, surrounded by a halo of light.",
+      "subject_detection_keywords": "fairy tiny wand",
+      "word_token_idx": {},
+      "subject_word": [
+        "fairy",
+        "tiny",
+        "wand"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 73,
+      "character_short_prompt": "Tiny fairy with wand"
+    }
+  ],
+  "scene": {
+    "prompt": "A tiny fairy with a shimmering wand flutters over a blooming daisy in a sunlit meadow, casting sparkling magic dust.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "fairy",
+        "tiny",
+        "wand"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

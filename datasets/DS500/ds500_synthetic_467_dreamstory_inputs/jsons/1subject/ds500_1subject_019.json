@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_019",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 19,
+    "num_subjects": 1,
+    "original_character_indices": [
+      42
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Photographer",
+      "prompt": "A keen photographer, peering through a lens, capturing a breathtaking moment in nature.",
+      "subject_detection_keywords": "photographer nature capturing",
+      "word_token_idx": {},
+      "subject_word": [
+        "photographer",
+        "nature",
+        "capturing"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 42,
+      "character_short_prompt": "Nature photographer"
+    }
+  ],
+  "scene": {
+    "prompt": "A nature photographer capturing a stunning sunset in a vast, serene landscape, camera on a tripod, focusing intently on the horizon where the sun meets the earth.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "photographer",
+        "nature",
+        "capturing"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

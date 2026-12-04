@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_085",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 85,
+    "num_subjects": 1,
+    "original_character_indices": [
+      3
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Girl",
+      "prompt": "A girl in a princess costume with a tiara, holding a wand, dreaming of fairytales in her backyard.",
+      "subject_detection_keywords": "girl princess costume",
+      "word_token_idx": {},
+      "subject_word": [
+        "girl",
+        "princess",
+        "costume"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 3,
+      "character_short_prompt": "Girl in princess costume"
+    }
+  ],
+  "scene": {
+    "prompt": "A young girl dressed in a sparkling princess costume stands in a lush, sunlit garden, holding a glittering wand and wearing a tiara, surrounded by colorful flowers and butterflies fluttering around.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "girl",
+        "princess",
+        "costume"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

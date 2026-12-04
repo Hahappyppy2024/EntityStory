@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_092",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 92,
+    "num_subjects": 1,
+    "original_character_indices": [
+      116
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Ranger",
+      "prompt": "A rugged ranger, cloak blending with the forest, longbow slung over his shoulder, tracking through the wilderness.",
+      "subject_detection_keywords": "ranger forest longbow",
+      "word_token_idx": {},
+      "subject_word": [
+        "ranger",
+        "forest",
+        "longbow"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 116,
+      "character_short_prompt": "Forest Ranger with Longbow"
+    }
+  ],
+  "scene": {
+    "prompt": "A forest ranger with a longbow stands alert in a dense, misty forest, scanning the surroundings for signs of wildlife, the early morning light filtering through the towering trees.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "ranger",
+        "forest",
+        "longbow"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

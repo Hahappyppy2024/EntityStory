@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_000",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 0,
+    "num_subjects": 1,
+    "original_character_indices": [
+      86
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Zombie",
+      "prompt": "A shambling zombie, flesh peeling, eyes hollow, moaning faintly, reaching out as it lumbers forward.",
+      "subject_detection_keywords": "zombie shambling eyes",
+      "word_token_idx": {},
+      "subject_word": [
+        "zombie",
+        "shambling",
+        "eyes"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 86,
+      "character_short_prompt": "Shambling zombie."
+    }
+  ],
+  "scene": {
+    "prompt": "A shambling zombie lumbers through a foggy, dilapidated graveyard, with tattered clothes and eerie, glowing eyes.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "zombie",
+        "shambling",
+        "eyes"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

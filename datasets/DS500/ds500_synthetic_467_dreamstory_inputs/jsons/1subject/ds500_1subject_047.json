@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_047",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 47,
+    "num_subjects": 1,
+    "original_character_indices": [
+      102
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Illusionist",
+      "prompt": "An enigmatic illusionist, cards fluttering between fingers, a smile playing on his lips, leaving the audience in awe.",
+      "subject_detection_keywords": "illusionist enigmatic cards",
+      "word_token_idx": {},
+      "subject_word": [
+        "illusionist",
+        "enigmatic",
+        "cards"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 102,
+      "character_short_prompt": "Enigmatic illusionist with cards"
+    }
+  ],
+  "scene": {
+    "prompt": "An enigmatic illusionist in a dark cloak performs a card trick, with mysterious symbols glowing on the cards as they float in a semi-circle around him.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "illusionist",
+        "enigmatic",
+        "cards"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "test_case_name": "ds500_1subject_004",
+  "source": {
+    "dataset": "DS-500",
+    "subset": "Synthetic-Cases-400",
+    "category": "1subject",
+    "case_index": 4,
+    "num_subjects": 1,
+    "original_character_indices": [
+      11
+    ]
+  },
+  "subjects": [
+    {
+      "subject_name": "Knight",
+      "prompt": "A valiant knight in shining armor, holding a lance, mounted on a majestic steed.",
+      "subject_detection_keywords": "knight mounted lance",
+      "word_token_idx": {},
+      "subject_word": [
+        "knight",
+        "mounted",
+        "lance"
+      ],
+      "ref_token_idx": [],
+      "source_character_index": 11,
+      "character_short_prompt": "Mounted knight with lance."
+    }
+  ],
+  "scene": {
+    "prompt": "A mounted knight in shining armor, wielding a long lance, gallops across a grassy meadow under a clear blue sky.",
+    "word_token_idx": {},
+    "subject_word": [
+      [
+        "knight",
+        "mounted",
+        "lance"
+      ]
+    ],
+    "ref_token_idx": [
+      []
+    ]
+  }
+}
