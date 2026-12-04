@@ -346,7 +346,6 @@ manifest. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for remaining limitations
 ## Supplementary material
 
 - [Technical supplement](docs/technical_supplement.pdf)
-- [Demonstration video](media/demo.mp4)
 - Saved memory-construction examples are included under `memory/`.
 
 ## License
