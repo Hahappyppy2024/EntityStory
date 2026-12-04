@@ -1,6 +1,7 @@
 # EntityStory
 
-Author: Cheng Cheng.
+EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency
+
 
 EntityStory is an entity-memory-guided framework for scene-dependent entity
 consistency in story visualization. It constructs structured memory from a
