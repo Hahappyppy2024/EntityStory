@@ -13,8 +13,12 @@ regeneration.
 
 **[Browse the DS500 dataset →](https://github.com/Hahappyppy2024/EntityStory/tree/main/datasets/DS500)**
 
-The dataset copy used by EntityStory is included in `datasets/DS500/`.
-See [DATASET.md](DATASET.md) for its contents, source attribution, and preparation details.
+**Dataset source: [DreamStory](https://dream-xyz.github.io/dreamstory).**
+DS-500 was introduced by the DreamStory authors. The dataset copy used by
+EntityStory is included in `datasets/DS500/` and originates from the
+[official DreamStory repository](https://github.com/hehuiguo/DreamStory).
+The original dataset authors retain credit, and the dataset remains subject to
+its original terms. See [DATASET.md](DATASET.md) for contents and preparation details.
 
 ## Method overview
 
