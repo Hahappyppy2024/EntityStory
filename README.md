@@ -9,6 +9,14 @@ complete story, generates one image per scene, verifies required entities and
 relations, and refines failed scenes through targeted editing or complete
 regeneration.
 
+## Method overview
+
+[![EntityStory method overview: entity memory construction, agentic scene planning and generation, and entity consistency verification with feedback.](media/method.png)](media/method.png)
+
+EntityStory combines entity memory construction, agentic scene planning and
+generation, and entity consistency verification with feedback.
+Click the diagram to view it at full resolution.
+
 ## Method-to-code map
 
 | Paper component | Implementation |
