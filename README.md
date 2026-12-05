@@ -9,6 +9,13 @@ complete story, generates one image per scene, verifies required entities and
 relations, and refines failed scenes through targeted editing or complete
 regeneration.
 
+## Dataset
+
+**[Browse the DS500 dataset →](https://github.com/Hahappyppy2024/EntityStory/tree/main/datasets/DS500)**
+
+The dataset copy used by EntityStory is included in `datasets/DS500/`.
+See [DATASET.md](DATASET.md) for its contents, source attribution, and preparation details.
+
 ## Method overview
 
 [![EntityStory method overview: entity memory construction, agentic scene planning and generation, and entity consistency verification with feedback.](media/method.png)](media/method.png)
