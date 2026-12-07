@@ -22,7 +22,8 @@ dist/
 .DS_Store
 Thumbs.db
 # Downloaded data, weights and generated runs (keep source packages tracked)
-/data/
+/data/*
+!/data/DS500/
 /local_models/
 /third_party/
 /checkpoints/

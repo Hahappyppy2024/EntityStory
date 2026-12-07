@@ -11,11 +11,11 @@ regeneration.
 
 ## Dataset
 
-**[Browse the DS500 dataset →](https://github.com/Hahappyppy2024/EntityStory/tree/main/datasets/DS500)**
+**[Browse the DS500 dataset →](https://github.com/Hahappyppy2024/EntityStory/tree/main/data)**
 
 **Dataset source: [DreamStory](https://dream-xyz.github.io/dreamstory).**
 DS-500 was introduced by the DreamStory authors. The dataset copy used by
-EntityStory is included in `datasets/DS500/` and originates from the
+EntityStory is included in `data/DS500/` and originates from the
 [official DreamStory repository](https://github.com/hehuiguo/DreamStory).
 The original dataset authors retain credit, and the dataset remains subject to
 its original terms. See [DATASET.md](DATASET.md) for contents and preparation details.
@@ -71,7 +71,8 @@ Set local model paths in `.env`. The portable default is
 EntityStory/
 ├── agents/                 # EntityStory agents and prompt templates
 ├── configs/                # Ablation configuration examples
-├── datasets/               # Dataset loader and supplied DS500 dataset
+├── data/                   # Supplied DS500 dataset (data/DS500/)
+├── datasets/               # Raw-story dataset loader
 ├── download_model/         # Playground v2.5 downloader
 ├── evaluation/             # Object Presence evaluation
 ├── framework/              # Shared state, messages, and UserInput schema
@@ -131,7 +132,7 @@ python scripts/collect_environment.py \
 
 ## 2. Prepare DS-500
 
-The supplied DS-500 dataset copy is included in [`datasets/DS500/`](datasets/DS500/).
+The supplied DS-500 dataset copy is included in [`data/DS500/`](data/DS500/).
 No separate dataset download is required for the run command below.
 
 The release contains 678 files (about 4.8 MB): 202 text files, four synthetic
@@ -147,7 +148,7 @@ original terms and are not covered by this repository's MIT implementation licen
 The included real-story directory is:
 
 ```text
-datasets/DS500/Real-Stories-100/
+data/DS500/Real-Stories-100/
 ```
 
 See [DATASET.md](DATASET.md) for attribution and the selection rule. The reported
@@ -250,7 +251,7 @@ CUDA_VISIBLE_DEVICES=0,1 python scripts/test_playground_backend.py \
 
 ```bash
 CUDA_VISIBLE_DEVICES=0,1 python scripts/run_pipeline.py \
-  --dataset datasets/DS500/Real-Stories-100 \
+  --dataset data/DS500/Real-Stories-100 \
   --output-root experiment_results/full_entitystory \
   --max-stories 100 \
   --max-scenes 8 \

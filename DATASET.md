@@ -10,20 +10,20 @@ the `DS-500/Real-Stories-100` directory:
 Dataset files are not relicensed under the implementation MIT license.
 Please follow the original dataset and underlying story terms.
 
-The supplied dataset copy is included under `datasets/DS500/`. No separate download
+The supplied dataset copy is included under `data/DS500/`. No separate download
 is needed for the README run command. To prepare a separate 100-story copy
 from an upstream checkout, use a different output directory:
 
 ```bash
 git clone https://github.com/hehuiguo/DreamStory.git third_party/DreamStory
 python scripts/prepare_ds500.py --dreamstory-root third_party/DreamStory \
-  --output datasets/DS500/Real-Stories-100-upstream
+  --output data/DS500/Real-Stories-100-upstream
 ```
 
 The included real-story directory is:
 
 ```text
-datasets/DS500/Real-Stories-100/
+data/DS500/Real-Stories-100/
 ```
 
 The supplied copy contains 202 `.txt` files, four synthetic metadata JSON
