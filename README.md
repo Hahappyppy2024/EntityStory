@@ -1,12 +1,11 @@
-# EntityStory
+# EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency
 
-EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency
+**Cheng Cheng · Concordia University · AAAI 2027 (Accepted)**
 
-
-EntityStory is an entity-memory-guided framework for scene-dependent entity
-consistency in story visualization. It constructs structured memory from a
-complete story, generates one image per scene, verifies required entities and
-relations, and refines failed scenes through targeted editing or complete
+EntityStory formulates story visualization as a **scene-dependent entity
+consistency** problem. Given a complete story, it builds structured entity memory,
+retrieves scene-relevant information, generates candidate images, verifies their
+entities and relationships, and refines failed candidates through editing or
 regeneration.
 
 ## Dataset
@@ -14,44 +13,176 @@ regeneration.
 **[Browse the DS500 dataset →](https://github.com/Hahappyppy2024/EntityStory/tree/main/data)**
 
 **Dataset source: [DreamStory](https://dream-xyz.github.io/dreamstory).**
-DS-500 was introduced by the DreamStory authors. The dataset copy used by
-EntityStory is included in `data/DS500/` and originates from the
+DS-500 was introduced by the DreamStory authors. This repository includes the
+dataset copy and converted inputs used by this project under
+[`data/DS500/`](data/DS500/), originating from the
 [official DreamStory repository](https://github.com/hehuiguo/DreamStory).
-The original dataset authors retain credit, and the dataset remains subject to
-its original terms. See [DATASET.md](DATASET.md) for contents and preparation details.
+The original authors retain credit, and dataset files remain subject to their
+original terms.
+
+The paper selects the **first 80 of the 100 available real stories in the original
+dataset ordering**, independently of generation results. It retains at most eight
+scenes per story and all scenes for shorter stories, yielding **498 target scene
+prompts**. The number of files bundled in this repository is not the number of
+stories or scenes evaluated in the paper.
 
 ## Method overview
 
 [![EntityStory method overview: entity memory construction, agentic scene planning and generation, and entity consistency verification with feedback.](media/method.png)](media/method.png)
 
-EntityStory combines entity memory construction, agentic scene planning and
-generation, and entity consistency verification with feedback.
+The method has three stages: **entity memory construction**, **agentic scene
+planning and generation**, and **entity consistency verification and feedback**.
 Click the diagram to view it at full resolution.
 
-## Method-to-code map
+### Structured entity memory
 
-| Paper component | Implementation |
+Memory is constructed once from the complete story and shared across scenes.
+Characters are classified by narrative role; both human and non-human entities
+can be main or supporting characters.
+
+| Memory component | Information represented |
 | --- | --- |
-| Entity Memory Architect | `agents/memory_architect.py` |
-| Structured Entity Memory | `memory/entity_memory.py`, `memory/components.py` |
-| MLLM Orchestrator | `agents/orchestrator.py` |
-| Prompt Engineer | `agents/prompt_engineer.py` |
-| Tool Adapter | `agents/tool_adapter.py`, `tools/` |
-| Entity Consistency Verifier | `agents/scene_verifier.py` |
-| End-to-end experiment | `scripts/run_pipeline.py` |
-| Generation from saved prompts | `scripts/run_generation_from_prompts.py` |
-| Regeneration-only ablation | `scripts/run_regeneration_ablation_from_prompts.py` |
-| Object Presence metric | `evaluation/object_presence.py` |
+| Main Character Cards | Persistent identities, appearances, narrative roles, and distinctive visual cues. |
+| Supporting Character Cards | Identities and visual attributes needed when supporting characters reappear. |
+| Object Cards | Recurring or narratively important objects and their visual properties. |
+| Entity Relations | Persistent relationships such as ownership, kinship, and association. |
+| Scene Structure | Scene settings, events, temporal context, and visual focus. |
+| Scene–Entity Matrix | Required entities and their scene-dependent actions, states, interactions, and spatial relationships. |
 
-The main loop is:
+### Five specialized agents
 
-1. Construct Structured Entity Memory from the complete story.
-2. Retrieve the current scene and its required entities.
-3. Build the authoritative scene description and generation prompt.
-4. Generate one image with Playground v2.5.
-5. Verify entity identity, presence, attributes, actions, and relations.
-6. If verification fails, apply one combined refinement request. The reported
-   full setting uses no more than two editing rounds.
+The five agents share a foundation model and use task-specific instructions and
+structured input/output schemas.
+
+| Paper component | Responsibility | Implementation |
+| --- | --- | --- |
+| Entity Memory Architect | Decompose the complete story and construct structured entity memory. | `agents/memory_architect.py`, `memory/` |
+| MLLM Orchestrator | Coordinate generation, prioritize corrections, and manage feedback. | `agents/orchestrator.py` |
+| Prompt Engineer | Prompt Writing, Subscene Writing, Prompt Rewriting, and Prompt Selection. | `agents/prompt_engineer.py` |
+| Tool Adapter | Adapt instructions to tool-specific inputs and execute generation or editing. | `agents/tool_adapter.py`, `tools/` |
+| Scene Verifier | Evaluate candidates against scene-relevant memory, scene requirements, and prompts. | `agents/scene_verifier.py` |
+
+The Scene Verifier checks main-character consistency, supporting-character
+consistency, object presence, entity validity, entity completeness, and
+image–text alignment and visual quality. It returns a pass/fail decision and
+structured corrections describing the affected entity or region, detected
+error, required change, and operation type.
+
+### Generation–verification–refinement loop
+
+1. Retrieve the target scene and its required entities from memory.
+2. Construct a scene-specific generation prompt.
+3. Generate an initial candidate through the Tool Adapter.
+4. Verify the candidate against entity memory and scene requirements.
+5. If verification fails, combine and prioritize corrections, removing redundant
+   or conflicting operations. The framework can incorporate applicable user input.
+6. Edit the candidate or regenerate the scene, then verify it again.
+
+The loop stops when verification succeeds and no additional user refinement is
+requested, or when the refinement budget is exhausted. The reported full
+configuration allows **up to two refinement rounds**, using **Playground v2.5**
+for generation/regeneration and **Qwen-Image-Edit-Plus** for editing.
+
+The paper describes an extensible tool pool. The implementation used in the
+reported experiments uses the generation and editing backends above; the pool's
+representative tools should not be interpreted as additional evaluated backends.
+
+## Paper experiments
+
+The settings and tables in this section follow the submitted camera-ready
+paper's main text.
+
+### Experimental protocol
+
+| Item | Paper setting |
+| --- | --- |
+| Evaluation subset | First 80 real stories in original dataset order; 498 target scenes. |
+| Scene limit | At most 8 scenes per story. |
+| Output | One 1024 × 1024 image per target scene. |
+| Agent model | Qwen3.6-27B with task-specific instructions and JSON schemas. |
+| Generation/regeneration | Playground v2.5; 30 inference steps; guidance scale 3.0. |
+| Editing | Qwen-Image-Edit-Plus. |
+| Refinement budget | Up to 2 rounds. |
+| Random seed | 42 when supported. |
+| Baselines | SDXL, Playground v2.5, ConsiStory, and DreamStory. |
+| Baseline input protocol | The same fixed scene-specific prompt for every method; only model-specific formatting changes. |
+
+The comparison evaluates generation and consistency-maintenance mechanisms
+under fixed prompts. It does not give baselines semantically different prompts.
+
+### Evaluation metrics and aggregation
+
+| Metric | Definition in the paper |
+| --- | --- |
+| CLIP-T | Scene–image cosine similarity using CLIP ViT-B/16. |
+| Main-DS | Main-character consistency using pairwise DreamSim similarities between detected character crops. |
+| Supp-DS | The corresponding consistency metric for supporting characters. |
+| Obj-P | Fraction of required objects detected; scenes without required objects are excluded. |
+| Entity-Comp | Fraction of all required entities present, including main characters, supporting characters, and objects. |
+| AES | Improved Aesthetic Predictor applied to normalized CLIP ViT-L/14 image features. |
+
+For character consistency, detected boxes are expanded by 10% before cropping.
+An available image in which a required character is not detected contributes
+zero to the corresponding pair. An unavailable method output is excluded,
+rather than scored as zero.
+
+For Obj-P and Entity-Comp, GroundingDINO uses a box threshold of **0.30** and a
+text threshold of **0.25**. Detections with IoU of at least **0.70** are grouped,
+followed by one-to-one matching between required entities and detection groups.
+
+CLIP-T, Obj-P, Entity-Comp, and AES are averaged within each story and then
+macro-averaged across stories. Main-DS and Supp-DS first average scene pairs per
+entity, then entities of the corresponding role per story, then stories.
+
+### Quantitative comparison
+
+Paper Table 2. Higher is better for every metric; bold denotes the best value.
+
+| Method | CLIP-T ↑ | Main-DS ↑ | Supp-DS ↑ | Obj-P ↑ | Entity-Comp ↑ | AES ↑ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| SDXL | 0.303 | 0.405 | 0.388 | 0.895 | 0.934 | 6.366 |
+| Playground v2.5 | 0.297 | 0.457 | 0.392 | 0.867 | 0.928 | **6.462** |
+| ConsiStory | 0.293 | 0.480 | 0.395 | 0.910 | 0.938 | 6.284 |
+| DreamStory | 0.293 | **0.516** | 0.372 | 0.898 | 0.940 | 6.389 |
+| EntityStory | **0.320** | 0.514 | **0.488** | **0.973** | **0.985** | 6.329 |
+
+Relative to the strongest baseline for each metric, EntityStory improves CLIP-T
+by **5.6%**, Supp-DS by **23.5%**, Obj-P by **6.9%**, and Entity-Comp by **4.8%**.
+Its Main-DS is 0.002 below the best baseline. It does not achieve the highest AES.
+
+### Refinement ablation
+
+Paper Table 3. All variants use Playground v2.5 for initial generation.
+
+| Variant | Verifier | Refinement | CLIP-T ↑ | Main-DS ↑ | Supp-DS ↑ | Obj-P ↑ | Entity-Comp ↑ | AES ↑ |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Playground v2.5 | No | None | 0.297 | 0.457 | 0.392 | 0.867 | 0.928 | **6.462** |
+| w/ Regeneration | Yes | Regeneration | 0.310 | **0.514** | 0.476 | 0.921 | 0.961 | 6.439 |
+| w/ Editing | Yes | Editing, 1 round | 0.312 | 0.511 | 0.481 | 0.966 | **0.985** | 6.344 |
+| EntityStory | Yes | Editing, up to 2 rounds | **0.320** | **0.514** | **0.488** | **0.973** | **0.985** | 6.329 |
+
+The full configuration improves the five task-oriented metrics over unrefined
+Playground v2.5, with an approximately 2.1% decrease in AES.
+
+### Human evaluation
+
+Sixteen participants evaluated four complete stories containing 26 scenes.
+Five methods produced 20 sequences and 130 images. The web interface anonymized
+method identities and randomized story order and method-label mappings.
+Participants rated each sequence on a five-point Likert scale and selected one
+preferred method per story.
+
+| Method | Visual quality | Character consistency | Text alignment | Entity completeness | Preference |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| SDXL | 2.66 | 2.89 | 2.66 | 2.77 | 15/64 (23.4%) |
+| Playground v2.5 | 2.59 | 2.48 | 2.48 | 2.44 | 6/64 (9.4%) |
+| ConsiStory | 2.09 | 2.23 | 2.23 | 2.11 | 0/64 (0.0%) |
+| DreamStory | 2.05 | 2.11 | 2.06 | 2.09 | 0/64 (0.0%) |
+| EntityStory | **3.31** | **3.44** | **3.36** | **3.53** | **43/64 (67.2%)** |
+
+The paper reports Friedman tests with p < 0.001 and Kendall's W = 0.696–0.794.
+Pairwise Wilcoxon signed-rank tests with Holm correction favor EntityStory over
+each baseline (adjusted p < 0.002).
 
 ## Project root
 
@@ -151,9 +282,10 @@ The included real-story directory is:
 data/DS500/Real-Stories-100/
 ```
 
-See [DATASET.md](DATASET.md) for attribution and the selection rule. The reported
-experiment evaluates the first 100 real stories, uses at most eight scenes per
-story, and contains 498 target scenes in total.
+The paper evaluates the first 80 real stories in the original dataset ordering,
+with at most eight scenes per story and 498 target scenes in total. These are
+paper-level selection criteria, not counts inferred from the bundled filenames.
+See the evaluation protocol above for details.
 
 ## 3. Prepare Playground v2.5
 
@@ -249,11 +381,18 @@ CUDA_VISIBLE_DEVICES=0,1 python scripts/test_playground_backend.py \
 
 ## 6. Run EntityStory on the included DS-500 data
 
+The following is a runnable 80-story example. The current raw-story loader sorts
+text filenames before applying `--max-stories`; this alone does not establish the
+paper's original-order subset or its frozen 498-scene decomposition. Exact table
+reproduction requires the selected story list, fixed scene prompts, entity
+annotations, and method outputs used in the paper. Preserve those inputs rather
+than assuming that a new story decomposition reproduces them.
+
 ```bash
 CUDA_VISIBLE_DEVICES=0,1 python scripts/run_pipeline.py \
   --dataset data/DS500/Real-Stories-100 \
   --output-root experiment_results/full_entitystory \
-  --max-stories 100 \
+  --max-stories 80 \
   --max-scenes 8 \
   --max-refinement-rounds 2 \
   --continue-on-error
@@ -274,14 +413,14 @@ CUDA_VISIBLE_DEVICES=0,1 python scripts/run_generation_from_prompts.py \
   --raw-memory-root experiment_results/<memory_run> \
   --output-root experiment_results/from_prompts \
   --story-start 0 \
-  --max-stories 100 \
+  --max-stories 80 \
   --max-scenes 8 \
   --max-refinement-rounds 2 \
   --continue-on-error
 ```
 
-For four non-overlapping workers, use starts `0`, `25`, `50`, and `75`, with
-`--max-stories 25` and a different `--output-root` for each worker.
+For four non-overlapping 20-story workers, use starts `0`, `20`, `40`, and `60`,
+with `--max-stories 20` and a different `--output-root` for each worker.
 
 To generate images without verification:
 
@@ -305,7 +444,7 @@ CUDA_VISIBLE_DEVICES=0,1 python scripts/run_regeneration_ablation_from_prompts.p
   --raw-memory-root experiment_results/<memory_run> \
   --output-root experiment_results/regeneration_ablation \
   --story-start 0 \
-  --max-stories 100 \
+  --max-stories 80 \
   --max-scenes 8 \
   --max-refinement-rounds 2 \
   --continue-on-error
@@ -315,12 +454,10 @@ The wrapper forces `IMAGE_EDITOR=none`, even if `.env` enables Qwen editing.
 
 ## 9. User input support
 
-`framework/user_input.py` defines text, image, reference-image, layout, spatial,
-and generation-constraint fields. The current DS-500 experiment entry point
-creates this object internally with no additional user override. This code
-archive does not contain a separate `run_pipeline_with_user_input.py` command,
-so the README does not claim a command-line user-input workflow that is absent
-from the supplied runnable code.
+The paper's framework supports textual instructions, reference images, and
+spatial constraints during refinement. `framework/user_input.py` defines these
+input fields. The released DS-500 command creates this object internally and
+does not expose a separate user-input command-line workflow.
 
 ## 10. Outputs
 
@@ -356,6 +493,10 @@ python -m evaluation.object_presence \
 ```
 
 ## Evaluation and reproducibility
+
+The experimental settings and reported results above follow the paper's main
+text. Auxiliary files may describe earlier release settings; use the paper's
+80-story, 498-scene protocol when comparing reported results.
 
 The release includes the six-metric evaluator in [`metric/`](metric/README.md),
 including story-level bootstrap confidence intervals. Install its separate
